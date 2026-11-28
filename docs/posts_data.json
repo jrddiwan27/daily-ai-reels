@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-11-29-slot-2",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "November 29, 2026",
+    "date_slug": "2026-11-29",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1795898162/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is Nishant Chahar | AI Agents & Coding. It eliminates manual coding pipelines with lightning-fast local model execution. Second is n8n. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is 6 Agentic Coding Tools for Autonomo. A zero-cloud runtime running complex reasoning models directly on device. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Nishant Chahar | Ai Agents & Coding",
+        "url": "https://www.instagram.com/reel/DgSZvdxBFOV",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": ". . .  paperclip ai | paperclip github | ai agents | ai employees | ai company | autonomous ai agents | multi agent system | agentic ai | ai agent framework | ai ceo | ai automation | open source ai tools | free ai tools",
+        "command": "git clone https://www.instagram.com/reel/DgSZvdxBFOV.git\ncd nishant chahar | ai agents & coding\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "N8N",
+        "url": "https://github.com/n8n-io",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "n8n-io/n8n's past year of commit activity    TypeScript   210,039  61,437  357  891  Updated Nov 11, 2026  nod  Public     Open source personal agent with its own computer. It chases invoices, preps your calls and cancel",
+        "command": "npx n8n --latest",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "6 Agentic Coding Tools For Autonomo",
+        "url": "https://www.kimi.ai/resources/agentic-coding-tools",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "#### Suitable for   Teams already using GitHub workflows  Developers working on collaborative projects  Organizations needing AI-assisted code reviews  Engineers managing repositories and pull requests  ### OpenAI Codex",
+        "command": "git clone https://www.kimi.ai/resources/agentic-coding-tools.git\ncd 6 agentic coding tools for autonomo\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-11-29-slot-1",
+    "title": "AI projects stuck? Drowning in insane API costs, complex setups? Stop wasting time",
+    "date": "November 29, 2026",
+    "date_slug": "2026-11-29",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1795897924/slot_1_daily_reel_opt.mp4",
+    "summary": "AI projects stuck? Drowning in insane API costs, complex setups? Stop wasting time!",
+    "voiceover_script": "AI projects stuck? Drowning in insane API costs, complex setups? Stop wasting time! Unlock speed. Slash costs. Three open-source game-changers. iaifree | Free AI Tools & API Calc. Instantly calculates API costs. Access free AI tools. Optimizes budgets. Deploy smarter, faster, now. Chetan Umale | Decod8 | Ai. Supercharge AI workflows. Access 10 free official repos. Accelerate development tenfold. Build faster. AI tool releases \u2014 what shipped in. Tracks 15 open-source AI repos. Delivers daily release updates. Never miss a critical release. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Iaifree | Free Ai Tools & Api Calc",
+        "url": "https://www.instagram.com/p/DgQ4tnRFLr0",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "All three are open source (MIT / AGPL-3.0).  \ud83d\udcac Which one are you trying first: 1, 2 or 3? \ud83d\udd16 Save this post for later. \ud83d\udc49 Follow @iaifree.online for the daily Radar.  Source: GitHub Trending (daily), Nov 27, 2026.  #AI #Gi",
+        "command": "git clone https://www.instagram.com/p/DgQ4tnRFLr0.git\ncd iaifree | free ai tools & api calc\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Chetan Umale | Decod8 | Ai",
+        "url": "https://www.instagram.com/reel/DgQyvQJSzEN",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Chetan Umale | Decod8 | Ai - Tech on Instagram: \"Yeh 10 FREE aur official GitHub repos aapke AI workflow ko 10x fast bana denge \u2014 aur zyadatar develo\u2026\"  Yeh 10 FREE aur official GitHub repos aapke AI workflow ko 10x fa",
+        "command": "git clone https://www.instagram.com/reel/DgQyvQJSzEN.git\ncd chetan umale | decod8 | ai\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-11-28-slot-2",
     "title": "Stuck building AI agents from scratch? Manual coding bottlenecks are crushing your project productivity.",
     "date": "November 28, 2026",

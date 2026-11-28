@@ -5040,5 +5040,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-11-28T20:32:31.196140+00:00",
+    "date_ist": "2026-11-29 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b0b3a5d5d4376bde3d79373",
+    "channel_results": {
+      "instagram": "6b0b3a5d5d4376bde3d79373",
+      "youtube": "6b0b3a5e6deb644351d8c85d",
+      "twitter": "6b0b3a5f64285fb33735a1a5",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1795897924/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "iaifree | Free AI Tools & API Calc on Instagram: \"\ud83d\ude80 GitHub AI Radar: the 3 AI repos that gained the most stars today (Nov 27, 2026) #01 obra/superpowe\u2026\"",
+        "name": "iaifree | Free AI Tools & API Calc",
+        "description": "All three are open source (MIT / AGPL-3.0).  \ud83d\udcac Which one are you trying first: 1, 2 or 3? \ud83d\udd16 Save this post for later. \ud83d\udc49 Follow @iaifree.online for the daily Radar.  Source: GitHub Trending (daily), Nov 27, 2026.  #AI #Gi",
+        "url": "https://www.instagram.com/p/DgQ4tnRFLr0",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Chetan Umale | Decod8 | Ai - Tech on Instagram: \"Yeh 10 FREE aur official GitHub repos aapke AI workflow ko 10x fast bana denge \u2014 aur zyadatar develo\u2026\"",
+        "name": "Chetan Umale | Decod8 | Ai",
+        "description": "# Chetan Umale | Decod8 | Ai - Tech on Instagram: \"Yeh 10 FREE aur official GitHub repos aapke AI workflow ko 10x fast bana denge \u2014 aur zyadatar develo\u2026\"  Yeh 10 FREE aur official GitHub repos aapke AI workflow ko 10x fa",
+        "url": "https://www.instagram.com/reel/DgQyvQJSzEN",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-11-28T20:36:24.953210+00:00",
+    "date_ist": "2026-11-29 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b0b3b47c2c05b6cf49d83f0",
+    "channel_results": {
+      "instagram": "6b0b3b47c2c05b6cf49d83f0",
+      "youtube": "6b0b3b485d4376bde3d7f2ec",
+      "twitter": "6b0b3b4864285fb33735fbb7",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1795898162/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Nishant Chahar | AI Agents & Coding on Instagram: \"Every billionaire is panicking \ud83d\ude33 because someone just built a GitHub repo that gives you an entire c\u2026\"",
+        "name": "Nishant Chahar | AI Agents & Coding",
+        "description": ". . .  paperclip ai | paperclip github | ai agents | ai employees | ai company | autonomous ai agents | multi agent system | agentic ai | ai agent framework | ai ceo | ai automation | open source ai tools | free ai tools",
+        "url": "https://www.instagram.com/reel/DgSZvdxBFOV",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "n8n - Workflow Automation \u00b7 GitHub",
+        "name": "n8n",
+        "description": "n8n-io/n8n's past year of commit activity    TypeScript   210,039  61,437  357  891  Updated Nov 11, 2026  nod  Public     Open source personal agent with its own computer. It chases invoices, preps your calls and cancel",
+        "url": "https://github.com/n8n-io",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "6 Agentic Coding Tools for Autonomous Coding in 2026",
+        "name": "6 Agentic Coding Tools for Autonomo",
+        "description": "#### Suitable for   Teams already using GitHub workflows  Developers working on collaborative projects  Organizations needing AI-assisted code reviews  Engineers managing repositories and pull requests  ### OpenAI Codex",
+        "url": "https://www.kimi.ai/resources/agentic-coding-tools",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]
