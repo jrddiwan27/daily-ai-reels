@@ -5114,5 +5114,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-11-29T20:50:48.283292+00:00",
+    "date_ist": "2026-11-30 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b0c90267409e3e862aebb11",
+    "channel_results": {
+      "instagram": "6b0c90267409e3e862aebb11",
+      "youtube": "6b0c9027ccd88670282be867",
+      "twitter": "6b0c90287409e3e862aebb5a",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1795985426/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Cyber & Tech Alert on Facebook: \"TOP 4 AI AND AUTOMATION TOOLS ON GITHUB RIGHT NOW News briefing date: 28 November 2026 Category: Lea\u2026\"",
+        "name": "Cyber & Tech Alert on Facebook: \"TO",
+        "description": "# Cyber & Tech Alert on Facebook: \"TOP 4 AI AND AUTOMATION TOOLS ON GITHUB RIGHT NOW News briefing date: 28 November 2026 Category: Lea\u2026\"  TOP 4 AI AND AUTOMATION TOOLS ON GITHUB RIGHT NOW  News briefing date: 28 Novembe",
+        "url": "https://www.facebook.com/groups/1953444125189828/posts/2448845005649735",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "5 New AI Coding Tools - Nov 29, 2026 | ai.dosa.dev",
+        "name": "5 New AI Coding Tools",
+        "description": "5 New AI Coding Tools - Nov 29, 2026 | ai.dosa.dev   Fresh drops \u00b7 Nov 29, 2026   # 5 new AI coding tools  OpenCode Desktop, Unterm, Fleetlayer, 100x Engineer Skill, Dnote.  ## OpenCode Desktop    \u00b7 by OpenCode AI IDEs",
+        "url": "https://ai.dosa.dev/new/2026-11-29",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-11-29T20:54:48.624297+00:00",
+    "date_ist": "2026-11-30 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b0c9117ccd88670282c31f7",
+    "channel_results": {
+      "instagram": "6b0c9117ccd88670282c31f7",
+      "youtube": "6b0c9117ccd88670282c325a",
+      "twitter": "6b0c9118fdca5b489401aaad",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1795985667/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "sdlc-automation \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "sdlc-automation",
+        "description": "Open-source AI agent framework for automating the software development lifecycle (SDLC). Multi-agent orchestration for requirements, design, implementation, and QA.  - Updated Nov 28, 2026 - Rust  Autonomous AI Agent orc",
+        "url": "https://github.com/topics/sdlc-automation?o=desc&s=forks",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI Tools This Week: Verified Workflows That Matter | Elma",
+        "name": "AI Tools This Week: Verified Workfl",
+        "description": "AI Tools This Week: Verified Workflows That Matter | Elma  # AI Tools This Week: Why Verified Workflows Matter More Than Flashy Demos  This week\u2019s AI releases point to a more consequential shift than any individual model",
+        "url": "https://elma.sh/blog/ai-tools-this-week-verified-workflows",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Sort a hundred emails in seconds",
+        "name": "Sort a hundred emails in seconds",
+        "description": "Sort a hundred emails in seconds  # Sort a hundred emails in seconds  Alter can now read, sort and act on hundreds of items across your tools, and finds the right tool in under a second.  #### Samuel ROY, Olivier Legris",
+        "url": "https://list.alterhq.com/sort-a-hundred-emails-in-seconds/",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]
