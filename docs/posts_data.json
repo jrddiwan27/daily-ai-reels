@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-01-slot-2",
+    "title": "AI development bottlenecks? Endless repo searches and painful mainframe migrations killing your speed?",
+    "date": "December 01, 2026",
+    "date_slug": "2026-12-01",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796068214/slot_2_daily_reel_opt.mp4",
+    "summary": "AI development bottlenecks? Endless repo searches and painful mainframe migrations killing your speed?",
+    "voiceover_script": "AI development bottlenecks? Endless repo searches and painful mainframe migrations killing your speed? Break free. Three game-changing tools instantly upgrade your entire workflow. AI | Artificial Intelligence on Ins reveals viral GitHub AI repos. Discover breakthrough research, integrate powerful models. Instantly supercharge your toolkit. Boomi Autopilot Sets a New Standard delivers autonomous integration. It connects diverse systems, streamlines data flows, eliminating manual configuration. Integrate instantly. AWS Transform for mainframe introdu deploys a modernization build agent. It accelerates legacy system migration, automates code refactoring. Unlock cloud power. Modernize now. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ai | Artificial Intelligence On Ins",
+        "url": "https://www.instagram.com/p/DgV0IflEcxv",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# AI | Artificial Intelligence on Instagram: \"5 GitHub repositories worth adding to your AI toolkit that are blowing up this week! From researchin\u2026\"  5 GitHub repositories worth adding to your AI toolkit that are blowing",
+        "command": "git clone https://www.instagram.com/p/DgV0IflEcxv.git\ncd ai | artificial intelligence on ins\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Boomi Autopilot Sets A New Standard",
+        "url": "https://boomi.com/resources/resources-library/boomi-brings-autonomous-integration-autopilot/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Boomi Autopilot Sets a New Standard With Industry-First Autonomous Integration  # Boomi Autopilot Sets a New Standard With Industry-First Autonomous Integration   Published Nov 30, 2026   ### Key Takeaways  - Boomi Autop",
+        "command": "git clone https://boomi.com/resources/resources-library/boomi-brings-autonomous-integration-autopilot/.git\ncd boomi autopilot sets a new standard\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Aws Transform For Mainframe Introdu",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AWS Transform for mainframe introduces a modernization build agent (preview) - AWS  # AWS Transform for mainframe introduces a modernization build agent (preview)   Posted on: Nov 29, 2026   AWS Transform for mainframe n",
+        "command": "git clone https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/.git\ncd aws transform for mainframe introdu\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-01-slot-1",
+    "title": "Struggling to find cutting-edge AI agent repos? Overwhelmed by endless, outdated tech?",
+    "date": "December 01, 2026",
+    "date_slug": "2026-12-01",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796067866/slot_1_daily_reel_opt.mp4",
+    "summary": "Struggling to find cutting-edge AI agent repos? Overwhelmed by endless, outdated tech?",
+    "voiceover_script": "Struggling to find cutting-edge AI agent repos? Overwhelmed by endless, outdated tech? Stop scrolling! These three AI agent powerhouses revolutionize your workflow. Medium uncovers cutting-edge AI agent repos. REA reverse engineers software, REM tears down marketing, rea-video analyzes video. Best AI Coding Agents: IDE, Termina feature Jules. It fixes bugs, handles upkeep. OpenHands writes code, executes commands autonomously. AI Artificial Intelligence on Ins highlights 5 blowing-up GitHub repos. Elevate your AI toolkit, discover trending research. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Medium",
+        "url": "https://medium.com/@kevinmenesesgonzalez/i-tested-100-github-repos-for-ai-agents-these-are-the-5-best-af44b4bafdbf",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "## FAQ  ### What are the best GitHub repos for AI agents in 2026?  From my tests: REA for reverse engineering software, REM for marketing teardowns, rea-video for video breakdowns, Agent Reach for reading social platform",
+        "command": "git clone https://medium.com/@kevinmenesesgonzalez/i-tested-100-github-repos-for-ai-agents-these-are-the-5-best-af44b4bafdbf.git\ncd medium\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Best Ai Coding Agents: Ide, Termina",
+        "url": "https://theaiagentindex.com/resources/guides/best-ai-coding-agents",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Among autonomous agents, Jules is a Google Labs agent that works in a cloud VM and opens GitHub pull requests, suited to bug fixes, upkeep and scheduled tasks. OpenHands is an open-source agent that writes code, runs com",
+        "command": "git clone https://theaiagentindex.com/resources/guides/best-ai-coding-agents.git\ncd best ai coding agents: ide, termina\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai | Artificial Intelligence On Ins",
+        "url": "https://www.instagram.com/p/DgV0IflEcxv",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# AI | Artificial Intelligence on Instagram: \"5 GitHub repositories worth adding to your AI toolkit that are blowing up this week! From researchin\u2026\"  5 GitHub repositories worth adding to your AI toolkit that are blowing",
+        "command": "git clone https://www.instagram.com/p/DgV0IflEcxv.git\ncd ai | artificial intelligence on ins\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-11-30-slot-2",
     "title": "Still manually slogging through dev cycles? Requirements, design, QA draining your soul?",
     "date": "November 30, 2026",

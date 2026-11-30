@@ -5188,5 +5188,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-11-30T19:44:58.330897+00:00",
+    "date_ist": "2026-12-01 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b0dd238c28125b0ae8ff956",
+    "channel_results": {
+      "instagram": "6b0dd238c28125b0ae8ff956",
+      "youtube": "6b0dd239bc4a143a84a3eb06",
+      "twitter": "6b0dd23a062c171fc0ac1d34",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796067866/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Medium",
+        "name": "Medium",
+        "description": "## FAQ  ### What are the best GitHub repos for AI agents in 2026?  From my tests: REA for reverse engineering software, REM for marketing teardowns, rea-video for video breakdowns, Agent Reach for reading social platform",
+        "url": "https://medium.com/@kevinmenesesgonzalez/i-tested-100-github-repos-for-ai-agents-these-are-the-5-best-af44b4bafdbf",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Best AI Coding Agents: IDE, Terminal and Autonomous (2026)",
+        "name": "Best AI Coding Agents: IDE, Termina",
+        "description": "Among autonomous agents, Jules is a Google Labs agent that works in a cloud VM and opens GitHub pull requests, suited to bug fixes, upkeep and scheduled tasks. OpenHands is an open-source agent that writes code, runs com",
+        "url": "https://theaiagentindex.com/resources/guides/best-ai-coding-agents",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI | Artificial Intelligence on Instagram: \"5 GitHub repositories worth adding to your AI toolkit that are blowing up this week! From researchin\u2026\"",
+        "name": "AI | Artificial Intelligence on Ins",
+        "description": "# AI | Artificial Intelligence on Instagram: \"5 GitHub repositories worth adding to your AI toolkit that are blowing up this week! From researchin\u2026\"  5 GitHub repositories worth adding to your AI toolkit that are blowing",
+        "url": "https://www.instagram.com/p/DgV0IflEcxv",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-11-30T19:50:49.460843+00:00",
+    "date_ist": "2026-12-01 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b0dd397bc4a143a84a49941",
+    "channel_results": {
+      "instagram": "6b0dd397bc4a143a84a49941",
+      "youtube": "6b0dd398fc91ebcfead8f205",
+      "twitter": "6b0dd39994bdb4cca7a47a36",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796068214/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "AI | Artificial Intelligence on Instagram: \"5 GitHub repositories worth adding to your AI toolkit that are blowing up this week! From researchin\u2026\"",
+        "name": "AI | Artificial Intelligence on Ins",
+        "description": "# AI | Artificial Intelligence on Instagram: \"5 GitHub repositories worth adding to your AI toolkit that are blowing up this week! From researchin\u2026\"  5 GitHub repositories worth adding to your AI toolkit that are blowing",
+        "url": "https://www.instagram.com/p/DgV0IflEcxv",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Boomi Autopilot Sets a New Standard With Industry-First Autonomous Integration",
+        "name": "Boomi Autopilot Sets a New Standard",
+        "description": "Boomi Autopilot Sets a New Standard With Industry-First Autonomous Integration  # Boomi Autopilot Sets a New Standard With Industry-First Autonomous Integration   Published Nov 30, 2026   ### Key Takeaways  - Boomi Autop",
+        "url": "https://boomi.com/resources/resources-library/boomi-brings-autonomous-integration-autopilot/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "AWS Transform for mainframe introduces a modernization build agent (preview) - AWS",
+        "name": "AWS Transform for mainframe introdu",
+        "description": "AWS Transform for mainframe introduces a modernization build agent (preview) - AWS  # AWS Transform for mainframe introduces a modernization build agent (preview)   Posted on: Nov 29, 2026   AWS Transform for mainframe n",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]
