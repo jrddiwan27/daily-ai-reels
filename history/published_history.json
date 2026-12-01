@@ -5262,5 +5262,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-01T19:54:24.920111+00:00",
+    "date_ist": "2026-12-02 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b0f25efdd1e5b8284abcf77",
+    "channel_results": {
+      "instagram": "6b0f25efdd1e5b8284abcf77",
+      "youtube": "6b0f25f0786142508d67cace",
+      "twitter": "6b0f25f0786142508d67cb42",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796154832/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "AI Tools I Discovered This Week (Dec 1, 2026): Kagi Mail, Magnitude",
+        "name": "AI Tools I Discovered This Week (De",
+        "description": "- Who it\u2019s for: developers who want a private, free local model for their coding agent, and anyone with a decent Mac or gaming PC who\u2019s tired of paying per token. - Pricing: free. - Open source: Apache 2.0, 9,277 GitHub",
+        "url": "https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-1-2026",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Now open source: the Oracle Generative AI Multi-Agent Reasoning Orchestrator SDK, an agentic harness for OCI Generative AI and Oracle AI Database 26ai | ai-data-science",
+        "name": "Now open source: the Oracle Generat",
+        "description": "Now open source: the Oracle Generative AI Multi-Agent Reasoning Orchestrator SDK, an agentic harness for OCI Generative AI and Oracle AI Database 26ai | ai-data-science  # Now open source: the Oracle Generative AI Multi-",
+        "url": "https://blogs.oracle.com/ai-and-datascience/oracle-generative-ai-multi-agent-locus-sdk",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-01T19:59:53.665377+00:00",
+    "date_ist": "2026-12-02 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b0f2738786142508d6845eb",
+    "channel_results": {
+      "instagram": "6b0f2738786142508d6845eb",
+      "youtube": "6b0f2738e5673466dbbf4e3b",
+      "twitter": "6b0f2739786142508d684633",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796155160/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Agent-Built Zaps Are Now in Public Beta: Your Agent Builds It, Zapier Keeps It Running",
+        "name": "Agent-Built Zaps Are Now in Public",
+        "description": "Agent-Built Zaps Are Now in Public Beta: Your Agent Builds It, Zapier Keeps It Running  # Your agent builds it. Zapier keeps it running. Agent-built Zaps are now in public beta.  ## You can now build Zaps straight from y",
+        "url": "https://zapier.com/blog/agent-built-zaps/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Google Antigravity: Agentic Scientific Literature Workflows \u2014 Google DeepMind",
+        "name": "Google Antigravity: Agentic Scienti",
+        "description": "Google Antigravity: Agentic Scientific Literature Workflows \u2014 Google DeepMind   December 1, 2026 Science  # Accurate scientific data curation and citation verification with Google Antigravity  Anoushka Mazumdar, Lindsay",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Introducing Self-healing workflows \u2013 n8n Blog",
+        "name": "Introducing Self-healing workflows",
+        "description": "Introducing Self-healing workflows \u2013 n8n Blog # Introducing Self-healing workflows Paul Gordon, n8n December 1, 2026 \u2219 4-minute read If you run workflows in production, you know how this goes. An error notification lands",
+        "url": "https://blog.n8n.io/introducing-self-healing-workflows/",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

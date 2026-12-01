@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-02-slot-2",
+    "title": "Your automation breaks constantly. Debugging consumes your entire week. It's a nightmare.",
+    "date": "December 02, 2026",
+    "date_slug": "2026-12-02",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796155160/slot_2_daily_reel_opt.mp4",
+    "summary": "Your automation breaks constantly. Debugging consumes your entire week. It's a nightmare.",
+    "voiceover_script": "Your automation breaks constantly. Debugging consumes your entire week. It's a nightmare. AI now builds, verifies, and fixes your complex workflows autonomously. Agent-Built Zaps Are Now in Public: Agents instantly build, deploy, and maintain Zapier automations. Automate everything, hands-free. It's public. Google Antigravity: Agentic Scienti: AI agents curate scientific data, verify citations, and accelerate research. Master complex literature instantly. Introducing Self-healing workflows: Workflows now detect, diagnose, and fix their own errors. Eliminate downtime. Stay production-ready always. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Agent Built Zaps Are Now In Public",
+        "url": "https://zapier.com/blog/agent-built-zaps/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Agent-Built Zaps Are Now in Public Beta: Your Agent Builds It, Zapier Keeps It Running  # Your agent builds it. Zapier keeps it running. Agent-built Zaps are now in public beta.  ## You can now build Zaps straight from y",
+        "command": "git clone https://zapier.com/blog/agent-built-zaps/.git\ncd agent-built zaps are now in public\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Google Antigravity: Agentic Scienti",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Google Antigravity: Agentic Scientific Literature Workflows \u2014 Google DeepMind   December 1, 2026 Science  # Accurate scientific data curation and citation verification with Google Antigravity  Anoushka Mazumdar, Lindsay",
+        "command": "git clone https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/.git\ncd google antigravity: agentic scienti\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Introducing Self Healing Workflows",
+        "url": "https://blog.n8n.io/introducing-self-healing-workflows/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Introducing Self-healing workflows \u2013 n8n Blog # Introducing Self-healing workflows Paul Gordon, n8n December 1, 2026 \u2219 4-minute read If you run workflows in production, you know how this goes. An error notification lands",
+        "command": "git clone https://blog.n8n.io/introducing-self-healing-workflows/.git\ncd introducing self-healing workflows\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-02-slot-1",
+    "title": "Paying huge for AI tokens? Your code\u2019s privacy at risk with cloud models?",
+    "date": "December 02, 2026",
+    "date_slug": "2026-12-02",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796154832/slot_1_daily_reel_opt.mp4",
+    "summary": "Paying huge for AI tokens? Your code\u2019s privacy at risk with cloud models?",
+    "voiceover_script": "Paying huge for AI tokens? Your code\u2019s privacy at risk with cloud models? Stop paying. Go local. Unleash powerful, free, open-source AI agents. AI Tools I Discovered This Week (De delivers a private, free, local coding agent. Run powerful models on your Mac or PC, ditch fees. AI tool releases \u2014 what shipped in tracks 15 top open-source AI and ML repo updates. Discover critical new tools instantly. Now open source: the Oracle Generat SDK orchestrates multi-agent reasoning. Harness OCI Generative AI and Oracle AI Database 26ai. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ai Tools I Discovered This Week (De",
+        "url": "https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-1-2026",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "- Who it\u2019s for: developers who want a private, free local model for their coding agent, and anyone with a decent Mac or gaming PC who\u2019s tired of paying per token. - Pricing: free. - Open source: Apache 2.0, 9,277 GitHub",
+        "command": "git clone https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-1-2026.git\ncd ai tools i discovered this week (de\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Now Open Source: The Oracle Generat",
+        "url": "https://blogs.oracle.com/ai-and-datascience/oracle-generative-ai-multi-agent-locus-sdk",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Now open source: the Oracle Generative AI Multi-Agent Reasoning Orchestrator SDK, an agentic harness for OCI Generative AI and Oracle AI Database 26ai | ai-data-science  # Now open source: the Oracle Generative AI Multi-",
+        "command": "git clone https://blogs.oracle.com/ai-and-datascience/oracle-generative-ai-multi-agent-locus-sdk.git\ncd now open source: the oracle generat\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-01-slot-2",
     "title": "AI development bottlenecks? Endless repo searches and painful mainframe migrations killing your speed?",
     "date": "December 01, 2026",
