@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-03-slot-2",
+    "title": "Stop wasting hours coding repetitive integrations and struggling with broken workflows right now.",
+    "date": "December 03, 2026",
+    "date_slug": "2026-12-03",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796259942/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding repetitive integrations and struggling with broken workflows right now.",
+    "voiceover_script": "Stop wasting hours coding repetitive integrations and struggling with broken workflows right now. Three insane new AI releases automate your entire developer pipeline instantly. CosmoX Origin on Facebook: 7 GitHu drops seven elite daily frameworks combining over seven hundred forty thousand stars to supercharge your code. Agent-Built Zaps Are Now in Public beta lets your autonomous agent build custom integrations while Zapier keeps them running flawlessly. Snowflake CoCo Bots: Always-On Agen deploy tireless autonomous data agents that execute complex queries and manage your pipelines twenty four seven. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Cosmox Origin On Facebook: \"7 Githu",
+        "url": "https://www.facebook.com/cosmoxorigin/posts/7-github-repos-to-build-ai-agents-all-free-all-open-source-from-autogpts-autonom/1871527041043060",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "[Image: May be an image of text]  - Author: CosmoX Origin - Posted: 2026-12-02T05:14:37+00:00 - Reactions: 0 - Comment count: 1 - Shares: 0 - Privacy: Public  ## Comments  - GitHub Daily: Seven frameworks, 740K combined",
+        "command": "git clone https://www.facebook.com/cosmoxorigin/posts/7-github-repos-to-build-ai-agents-all-free-all-open-source-from-autogpts-autonom/1871527041043060.git\ncd cosmox origin on facebook: \"7 githu\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Agent Built Zaps Are Now In Public",
+        "url": "https://zapier.com/blog/agent-built-zaps/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Agent-Built Zaps Are Now in Public Beta: Your Agent Builds It, Zapier Keeps It Running  # Your agent builds it. Zapier keeps it running. Agent-built Zaps are now in public beta.  ## You can now build Zaps straight from y",
+        "command": "git clone https://zapier.com/blog/agent-built-zaps/.git\ncd agent-built zaps are now in public\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Snowflake Coco Bots: Always On Agen",
+        "url": "https://www.snowflake.com/en/blog/introducing-snowflake-coco-bots/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Snowflake CoCo Bots: Always-On Agents for Data Teams  Dec 1, 2026/ 1 min read Product and Technology  # Introducing Snowflake CoCo Bots  Arun Agarwal +1   CoCo Bots, now in private preview, are always-on autonomous agent",
+        "command": "git clone https://www.snowflake.com/en/blog/introducing-snowflake-coco-bots/.git\ncd snowflake coco bots: always-on agen\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-03-slot-1",
+    "title": "Stop wasting hours coding manually while AI agents build everything in seconds.",
+    "date": "December 03, 2026",
+    "date_slug": "2026-12-03",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796259707/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding manually while AI agents build everything in seconds.",
+    "voiceover_script": "Stop wasting hours coding manually while AI agents build everything in seconds. Upgrade your workflow immediately with these three insanely powerful repositories. developer-tools-ai-agents executes policy-driven code reviews and builds apps directly inside your local terminal instantly. Nishant Chahar | AI Agents & Coding curates trending open-source architectures to supercharge your daily developer workflow. AI tool releases \u2014 what shipped in tracks every single update published across top machine learning repositories. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Developer Tools Ai Agents",
+        "url": "https://github.com/topics/developer-tools-ai-agents",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Policy-driven code review skills for coding agents \u2014 local changes and GitHub pull requests.  - Updated Nov 17, 2026 - Python  Free, open-source AI coding agent for your terminal. Describe what you want in plain English",
+        "command": "pip install developer-tools-ai-agents",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Nishant Chahar | Ai Agents & Coding",
+        "url": "https://www.instagram.com/reel/DgceoEsB8sg",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "\ud83d\udcac Comment \"STARS\" and I'll DM you all 9 links \u26a0\ufe0f Follow first, because Instagram only lets me DM followers \ud83d\udccc Save this so you don't lose it  . . .  free github repos | best github repos 2026 | trending github repos | ope",
+        "command": "git clone https://www.instagram.com/reel/DgceoEsB8sg.git\ncd nishant chahar | ai agents & coding\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-02-slot-2",
     "title": "Your automation breaks constantly. Debugging consumes your entire week. It's a nightmare.",
     "date": "December 02, 2026",
