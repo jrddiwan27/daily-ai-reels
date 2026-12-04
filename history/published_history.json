@@ -5484,5 +5484,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-04T21:09:59.348951+00:00",
+    "date_ist": "2026-12-05 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b132c256a4ff8487fb8b9ea",
+    "channel_results": {
+      "instagram": "6b132c256a4ff8487fb8b9ea",
+      "youtube": "6b132c26eeb274c85c0d070c",
+      "twitter": "6b132c27eeb274c85c0d08b6",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796418570/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Top 10 AI Agents Changing How Developers Code - YouTube",
+        "name": "Top 10 AI Agents Changing How Devel",
+        "description": "These 10 free, open-source AI tools and developer frameworks ... Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026).",
+        "url": "https://www.youtube.com/watch?v=GThxfLAvFdc",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Muhammad Asad Ghouri | AI, Tech & Code on Instagram: \"10 GitHub repos that get more powerful with every step. Climb them in order \ud83d\udc47 Level 1 \u00b7 Start here (\u2026\"",
+        "name": "Muhammad Asad Ghouri | AI, Tech & C",
+        "description": "All open source on GitHub, all updated this month. Do one rung a week and in 10 weeks you know the AI developer stack.  Comment \"REPOS\" and I'll DM you all 10 links, the install commands and a 4-week climb plan \ud83d\udce9 (follow",
+        "url": "https://www.instagram.com/p/DghUCMeEsvC",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "bitsdown.dev | CS & Systems on Instagram: \"5 GitHub repos that blew up this week \ud83d\udd25 1. An AI agent with its own computer that chases invoices an\u2026\"",
+        "name": "bitsdown.dev | CS & Systems on Inst",
+        "description": "[Image: Video by bitsdown.dev | CS & Systems on December 03, 2026. May be a graphic of crossword puzzle, poster and text.]  - Author: @bitsdown.dev (bitsdown.dev | CS & Systems) - Posted: 2026-12-04T04:10:56+00:00 - Type",
+        "url": "https://www.instagram.com/reel/DggznQNBQKF",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-04T21:14:39.240146+00:00",
+    "date_ist": "2026-12-05 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b132d3dd295acd3383fa643",
+    "channel_results": {
+      "instagram": "6b132d3dd295acd3383fa643",
+      "youtube": "6b132d3e1925655da3c734e0",
+      "twitter": "6b132d3ee6d8f4e4b9ae619d",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796418849/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet",
+        "name": "Trumpet launches Agentic Workflows:",
+        "description": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet  December 3, 2026  # Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving  The",
+        "url": "https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Autonomous Codebase Optimization with Antigravity & Gemini | Google Antigravity Blog",
+        "name": "Autonomous Codebase Optimization wi",
+        "description": "Autonomous Codebase Optimization with Antigravity & Gemini | Google Antigravity Blog  # Autonomous Codebase Optimization with Antigravity & Gemini  The Antigravity & Google Research Team  \u00b7 Dec 3, 2026\u00b7 15 min read  Agen",
+        "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Alibaba Cloud Community",
+        "name": "Introducing QBot: An AI Team That K",
+        "description": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Alibaba Cloud Community  # Introducing QBot: An AI Team That Keeps Your Next Task Moving    Alibaba Cloud Community December 4, 2026 478 0   QBot is an alwa",
+        "url": "https://www.alibabacloud.com/blog/introducing-qbot-an-ai-team-that-keeps-your-next-task-moving_603850",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

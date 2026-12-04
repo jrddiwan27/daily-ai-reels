@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-05-slot-2",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 05, 2026",
+    "date_slug": "2026-12-05",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796418849/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is Trumpet launches Agentic Workflows:. It eliminates manual coding pipelines with lightning-fast local model execution. Second is Autonomous Codebase Optimization wi. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is Introducing QBot: An AI Team That K. A zero-cloud runtime running complex reasoning models directly on device. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Trumpet Launches Agentic Workflows:",
+        "url": "https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet  December 3, 2026  # Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving  The",
+        "command": "git clone https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows.git\ncd trumpet launches agentic workflows:\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Autonomous Codebase Optimization Wi",
+        "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Autonomous Codebase Optimization with Antigravity & Gemini | Google Antigravity Blog  # Autonomous Codebase Optimization with Antigravity & Gemini  The Antigravity & Google Research Team  \u00b7 Dec 3, 2026\u00b7 15 min read  Agen",
+        "command": "git clone https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork/.git\ncd autonomous codebase optimization wi\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Introducing Qbot: An Ai Team That K",
+        "url": "https://www.alibabacloud.com/blog/introducing-qbot-an-ai-team-that-keeps-your-next-task-moving_603850",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Alibaba Cloud Community  # Introducing QBot: An AI Team That Keeps Your Next Task Moving    Alibaba Cloud Community December 4, 2026 478 0   QBot is an alwa",
+        "command": "git clone https://www.alibabacloud.com/blog/introducing-qbot-an-ai-team-that-keeps-your-next-task-moving_603850.git\ncd introducing qbot: an ai team that k\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-05-slot-1",
+    "title": "Stop wasting time searching GitHub because these ten hidden developer tools are completely insane.",
+    "date": "December 05, 2026",
+    "date_slug": "2026-12-05",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796418570/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting time searching GitHub because these ten hidden developer tools are completely insane.",
+    "voiceover_script": "Stop wasting time searching GitHub because these ten hidden developer tools are completely insane. Everything changed instantly with these brand new open source frameworks. Top 10 AI Agents Changing How Devel automates complex coding workflows and builds your apps instantly. Muhammad Asad Ghouri | AI, Tech & C masters the complete engineering stack in just ten weeks flat. bitsdown.dev | CS & Systems on Inst delivers advanced computer science systems directly to your workflow daily. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Top 10 Ai Agents Changing How Devel",
+        "url": "https://www.youtube.com/watch?v=GThxfLAvFdc",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "These 10 free, open-source AI tools and developer frameworks ... Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026).",
+        "command": "git clone https://www.youtube.com/watch?v=GThxfLAvFdc.git\ncd top 10 ai agents changing how devel\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Muhammad Asad Ghouri | Ai, Tech & C",
+        "url": "https://www.instagram.com/p/DghUCMeEsvC",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "All open source on GitHub, all updated this month. Do one rung a week and in 10 weeks you know the AI developer stack.  Comment \"REPOS\" and I'll DM you all 10 links, the install commands and a 4-week climb plan \ud83d\udce9 (follow",
+        "command": "git clone https://www.instagram.com/p/DghUCMeEsvC.git\ncd muhammad asad ghouri | ai, tech & c\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Bitsdown.Dev | Cs & Systems On Inst",
+        "url": "https://www.instagram.com/reel/DggznQNBQKF",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "[Image: Video by bitsdown.dev | CS & Systems on December 03, 2026. May be a graphic of crossword puzzle, poster and text.]  - Author: @bitsdown.dev (bitsdown.dev | CS & Systems) - Posted: 2026-12-04T04:10:56+00:00 - Type",
+        "command": "git clone https://www.instagram.com/reel/DggznQNBQKF.git\ncd bitsdown.dev | cs & systems on inst\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-04-slot-2",
     "title": "Manual coding is totally dead right now and you are wasting hours.",
     "date": "December 04, 2026",
