@@ -5410,5 +5410,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-04T03:34:33.085461+00:00",
+    "date_ist": "2026-12-04 9:00 AM IST (Immediate / Makeup)",
+    "buffer_post_id": "6b1234ae2171fcbd6b07d743",
+    "channel_results": {
+      "instagram": "6b1234ae2171fcbd6b07d743",
+      "youtube": "6b1234b9714919c4a8641373",
+      "twitter": "6b1234be5d26d3b54cfe53f3",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796355225/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "agentic \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "agentic",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take",
+        "url": "https://github.com/topics/agentic",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "0xMarioNawfal on X: \"OpenSRE is an open-source framework for building AI agents that investigate infrastructure issues an\u2026\"",
+        "name": "0xMarioNawfal on X: \"OpenSRE is an",
+        "description": "Repo:   - Author: @RoundtableSpace (0xMarioNawfal) - Posted: 2026-12-03T23:15:00+00:00 - Views: 14680 - Likes: 9 - Reposts: 1 - Replies: 1 - Quotes: 0 - Bookmarks: 2 - Links:  - Card: GitHub - Tracer-Cloud/opensre: The o",
+        "url": "https://x.com/RoundtableSpace/status/2128629100705423401",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-04T03:37:48.963761+00:00",
+    "date_ist": "2026-12-04 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b12358b714919c4a86460a5",
+    "channel_results": {
+      "instagram": "6b12358b714919c4a86460a5",
+      "youtube": "6b12358ca1170022f5b8f51f",
+      "twitter": "6b12358c714919c4a8646128",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796355449/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "agentic \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "agentic",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take",
+        "url": "https://github.com/topics/agentic",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet",
+        "name": "Trumpet launches Agentic Workflows:",
+        "description": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet  December 3, 2026  # Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving  The",
+        "url": "https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
+        "name": "Rockwell Automation Demonstrates Se",
+        "description": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA  # Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA   Rockwel",
+        "url": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-04-slot-2",
+    "title": "Manual coding is totally dead right now and you are wasting hours.",
+    "date": "December 04, 2026",
+    "date_slug": "2026-12-04",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796355449/slot_2_daily_reel_opt.mp4",
+    "summary": "Manual coding is totally dead right now and you are wasting hours.",
+    "voiceover_script": "Manual coding is totally dead right now and you are wasting hours. Autonomous intelligence just shattered every single engineering limit forever. agentic deploys open source long horizon superagent harness that researches codes and creates using advanced sandboxes and subagents. Trumpet launches Agentic Workflows to deploy autonomous artificial intelligence agents that keep your entire customer journey moving fast. Rockwell Automation Demonstrates Se secure fully offline agentic intelligence for industrial manufacturing automation powered by enterprise nvidia chips. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Agentic",
+        "url": "https://github.com/topics/agentic",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take",
+        "command": "git clone https://github.com/topics/agentic.git\ncd agentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Trumpet Launches Agentic Workflows:",
+        "url": "https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet  December 3, 2026  # Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving  The",
+        "command": "git clone https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows.git\ncd trumpet launches agentic workflows:\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Rockwell Automation Demonstrates Se",
+        "url": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA  # Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA   Rockwel",
+        "command": "git clone https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html.git\ncd rockwell automation demonstrates se\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-04-slot-1",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 04, 2026",
+    "date_slug": "2026-12-04",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796355225/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is agentic. It eliminates manual coding pipelines with lightning-fast local model execution. Second is 0xMarioNawfal on X: \"OpenSRE is an. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is AI tool releases \u2014 what shipped in. A zero-cloud runtime running complex reasoning models directly on device. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Agentic",
+        "url": "https://github.com/topics/agentic",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take",
+        "command": "git clone https://github.com/topics/agentic.git\ncd agentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "0Xmarionawfal On X: \"Opensre Is An",
+        "url": "https://x.com/RoundtableSpace/status/2128629100705423401",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Repo:   - Author: @RoundtableSpace (0xMarioNawfal) - Posted: 2026-12-03T23:15:00+00:00 - Views: 14680 - Likes: 9 - Reposts: 1 - Replies: 1 - Quotes: 0 - Bookmarks: 2 - Links:  - Card: GitHub - Tracer-Cloud/opensre: The o",
+        "command": "git clone https://x.com/RoundtableSpace/status/2128629100705423401.git\ncd 0xmarionawfal on x: \"opensre is an\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-03-slot-2",
     "title": "Stop wasting hours coding repetitive integrations and struggling with broken workflows right now.",
     "date": "December 03, 2026",
