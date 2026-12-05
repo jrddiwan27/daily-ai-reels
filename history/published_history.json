@@ -5558,5 +5558,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-05T20:50:14.635104+00:00",
+    "date_ist": "2026-12-06 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b1479046f7991d6c5dff81c",
+    "channel_results": {
+      "instagram": "6b1479046f7991d6c5dff81c",
+      "youtube": "6b1479058f3fff7d72899306",
+      "twitter": "6b1479066f7991d6c5dffad1",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796503795/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "11 best no-code AI agent builders in 2026",
+        "name": "11 best no-code AI agent builders i",
+        "description": "### Langflow pros  - Open-source and free to self-host \u2013 no licensing fees, full access to the codebase, and complete control over your deployment. - Model-agnostic \u2013 works with every major LLM provider and open-source m",
+        "url": "https://www.hostinger.com/au/tutorials/no-code-ai-agent-builder",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Tools This Week - Tech AI Wire",
+        "name": "Tools This Week",
+        "description": "Tools This Week - Tech AI Wire  # Tools This Week  Every Friday: the developer and AI tools that launched or shipped a major version this week, with what each one does, what it costs and a link to its own site.  ## Tools",
+        "url": "https://techaiwire.com/tools-this-week/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-05T20:53:31.229828+00:00",
+    "date_ist": "2026-12-06 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b1479c9b4760ec00e156710",
+    "channel_results": {
+      "instagram": "6b1479c9b4760ec00e156710",
+      "youtube": "6b1479ca8f3fff7d7289f18c",
+      "twitter": "6b1479cbb4760ec00e1568d9",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796503991/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Agent Zero on RepoCloud: Autonomous Agentic AI Framework | RepoCloud",
+        "name": "Agent Zero on RepoCloud: Autonomous",
+        "description": "DeepSeek Harness gained over 60,000 GitHub stars within hours of its August 2026 launch, establishing itself as the first fully modular open-source agent runtime where literally every component is a swappable plugin. Bui",
+        "url": "https://repocloud.io/details/agent-zero",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet",
+        "name": "Trumpet launches Agentic Workflows:",
+        "description": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet  December 3, 2026  # Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving  The",
+        "url": "https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Alibaba Cloud Community",
+        "name": "Introducing QBot: An AI Team That K",
+        "description": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Alibaba Cloud Community  # Introducing QBot: An AI Team That Keeps Your Next Task Moving    Alibaba Cloud Community December 4, 2026 1,757 0   QBot is an al",
+        "url": "https://www.alibabacloud.com/blog/introducing-qbot-an-ai-team-that-keeps-your-next-task-moving_603850",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

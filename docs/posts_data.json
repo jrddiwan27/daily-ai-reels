@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-06-slot-2",
+    "title": "Stop wasting hours coding repetitive tasks manually while your competitors build faster today.",
+    "date": "December 06, 2026",
+    "date_slug": "2026-12-06",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796503991/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding repetitive tasks manually while your competitors build faster today.",
+    "voiceover_script": "Stop wasting hours coding repetitive tasks manually while your competitors build faster today. Three new autonomous systems just dropped to automate your entire software engineering pipeline. Agent Zero on RepoCloud: Autonomous swappable plugins build features instantly inside your cloud workspace without human intervention. Trumpet launches Agentic Workflows: Intelligent agents orchestrate your entire customer journey and keep deals moving forward. Introducing QBot: An AI Team That K eeps your next development task moving smoothly without delays. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Agent Zero On Repocloud: Autonomous",
+        "url": "https://repocloud.io/details/agent-zero",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "DeepSeek Harness gained over 60,000 GitHub stars within hours of its August 2026 launch, establishing itself as the first fully modular open-source agent runtime where literally every component is a swappable plugin. Bui",
+        "command": "git clone https://repocloud.io/details/agent-zero.git\ncd agent zero on repocloud: autonomous\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Trumpet Launches Agentic Workflows:",
+        "url": "https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving | trumpet  December 3, 2026  # Trumpet launches Agentic Workflows: AI agents that keep your entire customer journey moving  The",
+        "command": "git clone https://www.sendtrumpet.com/blog-posts/trumpet-launches-agentic-workflows.git\ncd trumpet launches agentic workflows:\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Introducing Qbot: An Ai Team That K",
+        "url": "https://www.alibabacloud.com/blog/introducing-qbot-an-ai-team-that-keeps-your-next-task-moving_603850",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Alibaba Cloud Community  # Introducing QBot: An AI Team That Keeps Your Next Task Moving    Alibaba Cloud Community December 4, 2026 1,757 0   QBot is an al",
+        "command": "git clone https://www.alibabacloud.com/blog/introducing-qbot-an-ai-team-that-keeps-your-next-task-moving_603850.git\ncd introducing qbot: an ai team that k\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-06-slot-1",
+    "title": "Stop wasting months writing custom code when better shortcuts exist.",
+    "date": "December 06, 2026",
+    "date_slug": "2026-12-06",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796503795/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting months writing custom code when better shortcuts exist.",
+    "voiceover_script": "Stop wasting months writing custom code when better shortcuts exist. Automate your entire stack instantly using these hidden developer weapons. 11 best no-code AI agent builders i let you self-host open-source models and control every single deployment. AI tool releases \u2014 what shipped in tracks every single repository update across open-source machine learning pipelines daily. Tools This Week delivers every major software launch pricing tier and official link straight to your inbox. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "11 Best No Code Ai Agent Builders I",
+        "url": "https://www.hostinger.com/au/tutorials/no-code-ai-agent-builder",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "### Langflow pros  - Open-source and free to self-host \u2013 no licensing fees, full access to the codebase, and complete control over your deployment. - Model-agnostic \u2013 works with every major LLM provider and open-source m",
+        "command": "git clone https://www.hostinger.com/au/tutorials/no-code-ai-agent-builder.git\ncd 11 best no-code ai agent builders i\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Tools This Week",
+        "url": "https://techaiwire.com/tools-this-week/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Tools This Week - Tech AI Wire  # Tools This Week  Every Friday: the developer and AI tools that launched or shipped a major version this week, with what each one does, what it costs and a link to its own site.  ## Tools",
+        "command": "git clone https://techaiwire.com/tools-this-week/.git\ncd tools this week\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-05-slot-2",
     "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
     "date": "December 05, 2026",
