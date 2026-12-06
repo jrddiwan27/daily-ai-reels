@@ -5632,5 +5632,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-06T20:51:37.061678+00:00",
+    "date_ist": "2026-12-07 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b15cad747f48793951beb55",
+    "channel_results": {
+      "instagram": "6b15cad747f48793951beb55",
+      "youtube": "6b15cad847f48793951beb80",
+      "twitter": "6b15cad85a62e4e01aeb4b47",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796590277/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Agent Hub Unifies Codex, Claude and OpenCode in One Chat",
+        "name": "Agent Hub Unifies Codex, Claude and",
+        "description": "Agent Hub, an open-source project posted to GitHub, aims to collapse three popular coding agents into one conversation. According to its listing, the tool offers a single chat for Codex, Claude and OpenCode, with a host",
+        "url": "https://emergent.sh/news/agent-hub-unifies-codex-claude-opencode-one",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "agentic-coding \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "agentic-coding",
+        "description": "Experience-Driven Black-Box Cost Control for Coding Agents  productivity open-source artificial-intelligence openai developer-tools codex cost-optimization github-copilot llm cost-reduction anthropic coding-agents agenti",
+        "url": "https://github.com/topics/agentic-coding",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-06T20:54:35.084945+00:00",
+    "date_ist": "2026-12-07 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b15cb89083dff6f3f70f837",
+    "channel_results": {
+      "instagram": "6b15cb89083dff6f3f70f837",
+      "youtube": "6b15cb8a5a62e4e01aeb9bf2",
+      "twitter": "6b15cb8a47f48793951c2c4c",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796590455/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Daily AI & Tech Digest \u2014 What Shipped Today | NICgulf",
+        "name": "Daily AI & Tech Digest \u2014 What Shipp",
+        "description": "# AI agent workflows, design patterns, and open-source tools dominating December 5, 2026  Here is your curated intelligence briefing for Saturday, December 5, 2026. We look at fresh developer tooling, open-source reposit",
+        "url": "https://www.nicgulf.com/digest",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Best Orca Alternatives (2026): 66 Tools Compared",
+        "name": "Best Orca Alternatives (2026): 66 T",
+        "description": "### PochiTabbyML  Pochi is an open-source AI-powered coding agent designed as a VS Code extension that automates development workflows by reading files, executing shell commands, and performing refactoring. It utilizes G",
+        "url": "https://ai.dosa.dev/tools/orca/alternatives",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Qoder Blog",
+        "name": "Introducing QBot: An AI Team That K",
+        "description": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Qoder Blog  # Introducing QBot: An AI Team That Keeps Your Next Task Moving  QBot is an always-on AI team that coordinates work in the cloud and brings deci",
+        "url": "https://blog.qoder.com/qbot-launch",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-07-slot-2",
+    "title": "Stop wasting hours coding repetitive boilerplates when elite developers ship products instantly.",
+    "date": "December 07, 2026",
+    "date_slug": "2026-12-07",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796590455/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding repetitive boilerplates when elite developers ship products instantly.",
+    "voiceover_script": "Stop wasting hours coding repetitive boilerplates when elite developers ship products instantly. Master these three insane tools dropping right now to explode your output. Daily AI & Tech Digest \u2014 What Shipp uncovers secret open-source agent patterns dominating the landscape. Best Orca Alternatives (2026): 66 T automates complex coding workflows directly inside your editor effortlessly. Introducing QBot: An AI Team That K deploys autonomous cloud teams keeping every task moving. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Daily Ai & Tech Digest \u2014 What Shipp",
+        "url": "https://www.nicgulf.com/digest",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# AI agent workflows, design patterns, and open-source tools dominating December 5, 2026  Here is your curated intelligence briefing for Saturday, December 5, 2026. We look at fresh developer tooling, open-source reposit",
+        "command": "git clone https://www.nicgulf.com/digest.git\ncd daily ai & tech digest \u2014 what shipp\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Best Orca Alternatives (2026): 66 T",
+        "url": "https://ai.dosa.dev/tools/orca/alternatives",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "### PochiTabbyML  Pochi is an open-source AI-powered coding agent designed as a VS Code extension that automates development workflows by reading files, executing shell commands, and performing refactoring. It utilizes G",
+        "command": "git clone https://ai.dosa.dev/tools/orca/alternatives.git\ncd best orca alternatives (2026): 66 t\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Introducing Qbot: An Ai Team That K",
+        "url": "https://blog.qoder.com/qbot-launch",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Qoder Blog  # Introducing QBot: An AI Team That Keeps Your Next Task Moving  QBot is an always-on AI team that coordinates work in the cloud and brings deci",
+        "command": "git clone https://blog.qoder.com/qbot-launch.git\ncd introducing qbot: an ai team that k\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-07-slot-1",
+    "title": "Stop wasting hours switching between coding agents while your productivity absolutely dies.",
+    "date": "December 07, 2026",
+    "date_slug": "2026-12-07",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796590277/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours switching between coding agents while your productivity absolutely dies.",
+    "voiceover_script": "Stop wasting hours switching between coding agents while your productivity absolutely dies. Three secret open source tools just merged every single workflow instantly. Agent Hub Unifies Codex, Claude and OpenCode into one single chat interface to completely eliminate context switching. agentic-coding enforces black box cost control so you stop bleeding money on runaway llm api tokens. AI tool releases what shipped in open source digests every single major update from fifteen top repositories automatically. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Agent Hub Unifies Codex, Claude And",
+        "url": "https://emergent.sh/news/agent-hub-unifies-codex-claude-opencode-one",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Agent Hub, an open-source project posted to GitHub, aims to collapse three popular coding agents into one conversation. According to its listing, the tool offers a single chat for Codex, Claude and OpenCode, with a host",
+        "command": "git clone https://emergent.sh/news/agent-hub-unifies-codex-claude-opencode-one.git\ncd agent hub unifies codex, claude and\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Agentic Coding",
+        "url": "https://github.com/topics/agentic-coding",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Experience-Driven Black-Box Cost Control for Coding Agents  productivity open-source artificial-intelligence openai developer-tools codex cost-optimization github-copilot llm cost-reduction anthropic coding-agents agenti",
+        "command": "git clone https://github.com/topics/agentic-coding.git\ncd agentic-coding\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-06-slot-2",
     "title": "Stop wasting hours coding repetitive tasks manually while your competitors build faster today.",
     "date": "December 06, 2026",
