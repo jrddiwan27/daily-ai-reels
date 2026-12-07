@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-08-slot-2",
+    "title": "Stop wasting thousands on closed AI wrappers that leak your sensitive corporate data instantly.",
+    "date": "December 08, 2026",
+    "date_slug": "2026-12-08",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796674550/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting thousands on closed AI wrappers that leak your sensitive corporate data instantly.",
+    "voiceover_script": "Stop wasting thousands on closed AI wrappers that leak your sensitive corporate data instantly. Deploy these three open source powerhouses locally and take back full control right now. AutoGPT delivers a battle tested autonomous agent platform to execute complex multi step tasks locally on your hardware. OpenClaw acts as your universal personal AI assistant across every operating system with zero data leakage. Dynamic Workflow provides a robust graph engineering runtime that orchestrates typescript logic and agent delegation effortlessly. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Best Open Source And Self Hosted Ai",
+        "url": "https://agpt.co/compare/best-open-source-ai-agent-platforms",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "### AutoGPT  AutoGPT launched in 2023 as the open-source autonomous agent project that helped start this category, and it's still one of the most-starred AI repositories on GitHub. Today's AutoGPT platform gives you a te",
+        "command": "git clone https://agpt.co/compare/best-open-source-ai-agent-platforms.git\ncd best open-source and self-hosted ai\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Openclaw",
+        "url": "https://github.com/topics/openclaw",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e  - Updated Dec 4, 2026 - TypeScript  OpenClaw is an open source personal AI assistant created by Peter Steinberger. Designed to run across differen",
+        "command": "npx openclaw --latest",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Dynamic Workflow",
+        "url": "https://github.com/topics/dynamic-workflow",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "An open-source graph engineering runtime that keeps orchestration in TypeScript and delegates semantic work to replaceable Agent runtimes.  - Updated Aug 9, 2026 - TypeScript  AI Agent Skills, Goals and Dynamic Workflows",
+        "command": "npx dynamic-workflow --latest",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-08-slot-1",
+    "title": "Stop wasting hours coding AI workflows manually when better systems exist right now.",
+    "date": "December 08, 2026",
+    "date_slug": "2026-12-08",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796674308/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding AI workflows manually when better systems exist right now.",
+    "voiceover_script": "Stop wasting hours coding AI workflows manually when better systems exist right now. Three elite developer repositories instantly automate your entire infrastructure. Best Open-Source and Self-Hosted AI deploys visual agents rapidly, scaling your complex multi-agent pipelines with zero friction. EL KHOMSSI ABDERRAHIM\u23f3 on X: \"4 Git unlocks hidden automation tricks to supercharge your daily coding speed. AI tool releases \u2014 what shipped in tracks every single open-source machine learning update automatically. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Best Open Source And Self Hosted Ai",
+        "url": "https://agpt.co/compare/best-open-source-ai-agent-platforms",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "| Project | What it is | License | GitHub stars | ------| | Dify | Visual platform for agents and agentic workflows | Apache 2.0 with added conditions | 158k | | Langflow | Visual builder for AI agents and MCP servers |",
+        "command": "git clone https://agpt.co/compare/best-open-source-ai-agent-platforms.git\ncd best open-source and self-hosted ai\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "El Khomssi Abderrahim\u23f3 On X: \"4 Git",
+        "url": "https://x.com/AKhomssi/status/2129694873682841760",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "#AI #OpenSource #GitHub #AIAgents #BuildInPublic  - Author: @AKhomssi (EL KHOMSSI ABDERRAHIM\u23f3) - Posted: 2026-12-06T21:50:00+00:00 - Views: 68 - Likes: 0 - Reposts: 0 - Replies: 0 - Quotes: 0 - Bookmarks: 0 - Hashtags: #",
+        "command": "git clone https://x.com/AKhomssi/status/2129694873682841760.git\ncd el khomssi abderrahim\u23f3 on x: \"4 git\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-07-slot-2",
     "title": "Stop wasting hours coding repetitive boilerplates when elite developers ship products instantly.",
     "date": "December 07, 2026",

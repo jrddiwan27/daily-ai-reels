@@ -5706,5 +5706,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-07T20:12:13.415573+00:00",
+    "date_ist": "2026-12-08 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b17131b6932b341b172b2fa",
+    "channel_results": {
+      "instagram": "6b17131b6932b341b172b2fa",
+      "youtube": "6b17131c6932b341b172b34f",
+      "twitter": "6b17131d64e2a390e596431c",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796674308/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Best Open-Source and Self-Hosted AI Agent Platforms (2026)",
+        "name": "Best Open-Source and Self-Hosted AI",
+        "description": "| Project | What it is | License | GitHub stars | ------| | Dify | Visual platform for agents and agentic workflows | Apache 2.0 with added conditions | 158k | | Langflow | Visual builder for AI agents and MCP servers |",
+        "url": "https://agpt.co/compare/best-open-source-ai-agent-platforms",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "EL KHOMSSI ABDERRAHIM\u23f3 on X: \"4 GitHub projects worth exploring if you\u2019re building AI agents. Not every agent needs a 12-repo stac\u2026\"",
+        "name": "EL KHOMSSI ABDERRAHIM\u23f3 on X: \"4 Git",
+        "description": "#AI #OpenSource #GitHub #AIAgents #BuildInPublic  - Author: @AKhomssi (EL KHOMSSI ABDERRAHIM\u23f3) - Posted: 2026-12-06T21:50:00+00:00 - Views: 68 - Likes: 0 - Reposts: 0 - Replies: 0 - Quotes: 0 - Bookmarks: 0 - Hashtags: #",
+        "url": "https://x.com/AKhomssi/status/2129694873682841760",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 15 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-07T20:16:14.403873+00:00",
+    "date_ist": "2026-12-08 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b17140d5a5ef561f9893679",
+    "channel_results": {
+      "instagram": "6b17140d5a5ef561f9893679",
+      "youtube": "6b17140df7feee742bc58aaf",
+      "twitter": "6b17140ef7feee742bc58ad9",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796674550/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Best Open-Source and Self-Hosted AI Agent Platforms (2026)",
+        "name": "Best Open-Source and Self-Hosted AI",
+        "description": "### AutoGPT  AutoGPT launched in 2023 as the open-source autonomous agent project that helped start this category, and it's still one of the most-starred AI repositories on GitHub. Today's AutoGPT platform gives you a te",
+        "url": "https://agpt.co/compare/best-open-source-ai-agent-platforms",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "openclaw \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "openclaw",
+        "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e  - Updated Dec 4, 2026 - TypeScript  OpenClaw is an open source personal AI assistant created by Peter Steinberger. Designed to run across differen",
+        "url": "https://github.com/topics/openclaw",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "dynamic-workflow \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "dynamic-workflow",
+        "description": "An open-source graph engineering runtime that keeps orchestration in TypeScript and delegates semantic work to replaceable Agent runtimes.  - Updated Aug 9, 2026 - TypeScript  AI Agent Skills, Goals and Dynamic Workflows",
+        "url": "https://github.com/topics/dynamic-workflow",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]
