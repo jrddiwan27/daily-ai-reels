@@ -5780,5 +5780,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-08T19:04:08.233319+00:00",
+    "date_ist": "2026-12-09 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b1854a65c20a29e3c5c543d",
+    "channel_results": {
+      "instagram": "6b1854a65c20a29e3c5c543d",
+      "youtube": "6b1854a77c0d254cb12564b6",
+      "twitter": "6b1854a8a80e1f4a25d12443",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796756622/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Top 10 Developer Productivity Tools Every Coder Needs - Top 10 GitHub Repos (2026)",
+        "name": "Top 10 Developer Productivity Tools",
+        "description": "# Top 10 Developer Productivity Tools Every Coder Needs - Top 10 GitHub Repos (2026) These 10 free, open-source AI tools and developer frameworks can replace expensive paid software subscriptions for coding, automation,",
+        "url": "https://www.youtube.com/watch?v=-IkSXDLIDIM",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "5 Best Open-Source AI Agent Integration Platforms (2027)",
+        "name": "5 Best Open-Source AI Agent Integra",
+        "description": "Maintenance and community. OpenConnector has 6,300+ GitHub stars, 160 contributors and 36 releases since the repository opened in June 2026. The last four weeks brought about 190 commits, and security fixes go to the lat",
+        "url": "https://www.scalekit.com/blog/open-source-ai-agent-integration-platforms",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 16 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-08T19:07:48.378027+00:00",
+    "date_ist": "2026-12-09 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b18558256c11c3c1a43ece3",
+    "channel_results": {
+      "instagram": "6b18558256c11c3c1a43ece3",
+      "youtube": "6b18558392559be292950a34",
+      "twitter": "6b185584a80e1f4a25d1e727",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796756845/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Daily AI & Tech Digest \u2014 What Shipped Today | NICgulf",
+        "name": "Daily AI & Tech Digest \u2014 What Shipp",
+        "description": "# AI agent workflows, design patterns, and open-source tools dominating December 5, 2026 Here is your curated intelligence briefing for Saturday, December 5, 2026. We look at fresh developer tooling, open-source reposito",
+        "url": "https://www.nicgulf.com/digest",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "No-Code AI Agents: 6 Best Builders Compared (2026)",
+        "name": "No-Code AI Agents: 6 Best Builders",
+        "description": "You set up a no-code AI agent by describing a goal and connecting your apps, and the software then decides its own steps to reach that goal.  The right one depends on the job, so the picks below group the tools by buyer,",
+        "url": "https://www.activepieces.com/blog/no-code-ai-agents-6-best-builders-compared-2026",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
+        "name": "UiPath Brings Enterprise Agentic AI",
+        "description": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610  UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610  The",
+        "url": "https://www.businesswire.com/news/home/20261207768617/en/UiPath-Brings-Enterprise-Agentic-AI-Across-All-Self-Hosted-Deployment-Options-with-Automation-Suite-2.2610",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]
