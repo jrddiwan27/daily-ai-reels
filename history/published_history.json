@@ -5854,5 +5854,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-09T21:39:22.019338+00:00",
+    "date_ist": "2026-12-10 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b19ca8874b9be563c30ff20",
+    "channel_results": {
+      "instagram": "6b19ca8874b9be563c30ff20",
+      "youtube": "6b19ca897643e7e67e372195",
+      "twitter": "6b19ca896d01b5c615ebf851",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796852331/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Ditto: Open-Source Mac App for Claude Code, Codex, OpenCode",
+        "name": "Ditto: Open-Source Mac App for Clau",
+        "description": "# Ditto: Open-Source Mac App for Claude Code, Codex, OpenCode Ditto: Open-Source Mac App for Claude Code, Codex, OpenCode  A new open-source project called Ditto has appeared on GitHub, pitched as a Mac app for working w",
+        "url": "https://emergent.sh/news/ditto-open-source-mac-app-claude-code-codex",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "N8nstack | AI Automation on Instagram: \"4 GitHub projects worth exploring if you're building with AI. \ud83d\udc40 From coding agents and voice cloning\u2026\"",
+        "name": "N8nstack | AI Automation on Instagr",
+        "description": "One thing to remember: Open source doesn't always mean completely free. Model usage, APIs, hardware and licensing can involve additional costs.  \ud83d\udcac Want the official GitHub links and quick-start notes for all four?  Comme",
+        "url": "https://www.instagram.com/p/DgsCKaDk0cQ",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools \u2014 GitHub Weekly Roundup",
+        "name": "Dec 1\u20138: SGLang 1.0, new audio supp",
+        "description": "Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools \u2014 GitHub Weekly Roundup  # Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools   The Dec 1\u20138 window brought SGLang\u2019s first 1.0 release and a Tra",
+        "url": "https://rohansweblog.com/digests/github-weekly/2026-12-08/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-09T21:43:33.424756+00:00",
+    "date_ist": "2026-12-10 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b19cb8374b9be563c3156bc",
+    "channel_results": {
+      "instagram": "6b19cb8374b9be563c3156bc",
+      "youtube": "6b19cb846d01b5c615ec329a",
+      "twitter": "6b19cb856d01b5c615ec329c",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796852585/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "AI Agent vs Chatbot: Pick the Best AI Agents in 2026",
+        "name": "AI Agent vs Chatbot: Pick the Best",
+        "description": "# 2. CrewAI: best for multi-agent orchestration ## AI agent frameworks and deployment platforms - CrewAI is an open-source Python framework that treats agents as \"employees\" with specific roles, backstories, and the abil",
+        "url": "https://www.activepieces.com/blog/best-ai-agents",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Iru Introduces Agent Loops: Agentic Workflows for IT, Security, and GRC teams",
+        "name": "Iru Introduces Agent Loops: Agentic",
+        "description": "Iru Introduces Agent Loops: Agentic Workflows for IT, Security, and GRC teams  # Iru Introduces Agent Loops: Agentic Workflows for IT, Security, and GRC teams   Iru   Dec 09, 2026, 10:00 ET  Agent Loops, now in Early Acc",
+        "url": "https://www.prnewswire.com/news-releases/iru-introduces-agent-loops-agentic-workflows-for-it-security-and-grc-teams-302961220.html",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
+        "name": "UiPath Brings Enterprise Agentic AI",
+        "description": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610  UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610  The",
+        "url": "https://www.businesswire.com/news/home/20261207768617/en/UiPath-Brings-Enterprise-Agentic-AI-Across-All-Self-Hosted-Deployment-Options-with-Automation-Suite-2.2610",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

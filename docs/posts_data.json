@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-10-slot-2",
+    "title": "Stop building dumb chatbots that break the second a user types something weird.",
+    "date": "December 10, 2026",
+    "date_slug": "2026-12-10",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796852585/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop building dumb chatbots that break the second a user types something weird.",
+    "voiceover_script": "Stop building dumb chatbots that break the second a user types something weird. Enterprise AI agents just leveled up completely. AI Agent vs Chatbot Pick the Best deploys open source Python frameworks to orchestrate multi agent employees effortlessly. Iru Introduces Agent Loops Agentic automates complex IT and security workflows inside your core infrastructure instantly. UiPath Brings Enterprise Agentic AI across self hosted deployment options to scale your entire automation suite. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ai Agent Vs Chatbot: Pick The Best",
+        "url": "https://www.activepieces.com/blog/best-ai-agents",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# 2. CrewAI: best for multi-agent orchestration ## AI agent frameworks and deployment platforms - CrewAI is an open-source Python framework that treats agents as \"employees\" with specific roles, backstories, and the abil",
+        "command": "pip install ai agent vs chatbot: pick the best",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Iru Introduces Agent Loops: Agentic",
+        "url": "https://www.prnewswire.com/news-releases/iru-introduces-agent-loops-agentic-workflows-for-it-security-and-grc-teams-302961220.html",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Iru Introduces Agent Loops: Agentic Workflows for IT, Security, and GRC teams  # Iru Introduces Agent Loops: Agentic Workflows for IT, Security, and GRC teams   Iru   Dec 09, 2026, 10:00 ET  Agent Loops, now in Early Acc",
+        "command": "git clone https://www.prnewswire.com/news-releases/iru-introduces-agent-loops-agentic-workflows-for-it-security-and-grc-teams-302961220.html.git\ncd iru introduces agent loops: agentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Uipath Brings Enterprise Agentic Ai",
+        "url": "https://www.businesswire.com/news/home/20261207768617/en/UiPath-Brings-Enterprise-Agentic-AI-Across-All-Self-Hosted-Deployment-Options-with-Automation-Suite-2.2610",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610  UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610  The",
+        "command": "git clone https://www.businesswire.com/news/home/20261207768617/en/UiPath-Brings-Enterprise-Agentic-AI-Across-All-Self-Hosted-Deployment-Options-with-Automation-Suite-2.2610.git\ncd uipath brings enterprise agentic ai\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-10-slot-1",
+    "title": "Stop wasting hours coding manually when these three open source tools exist right now",
+    "date": "December 10, 2026",
+    "date_slug": "2026-12-10",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796852331/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding manually when these three open source tools exist right now",
+    "voiceover_script": "Stop wasting hours coding manually when these three open source tools exist right now Everything changed this week for developers and AI builders shipping fast Ditto: Open-Source Mac App for Clau gives you a native macOS interface to run advanced coding models seamlessly N8nstack | AI Automation on Instagr automates your social media workflows instantly using powerful self hosted node pipelines Dec 1\u20138: SGLang 1.0, new audio supp delivers blazing fast inference speeds and native audio support for modern agents Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ditto: Open Source Mac App For Clau",
+        "url": "https://emergent.sh/news/ditto-open-source-mac-app-claude-code-codex",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Ditto: Open-Source Mac App for Claude Code, Codex, OpenCode Ditto: Open-Source Mac App for Claude Code, Codex, OpenCode  A new open-source project called Ditto has appeared on GitHub, pitched as a Mac app for working w",
+        "command": "git clone https://emergent.sh/news/ditto-open-source-mac-app-claude-code-codex.git\ncd ditto: open-source mac app for clau\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "N8Nstack | Ai Automation On Instagr",
+        "url": "https://www.instagram.com/p/DgsCKaDk0cQ",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "One thing to remember: Open source doesn't always mean completely free. Model usage, APIs, hardware and licensing can involve additional costs.  \ud83d\udcac Want the official GitHub links and quick-start notes for all four?  Comme",
+        "command": "git clone https://www.instagram.com/p/DgsCKaDk0cQ.git\ncd n8nstack | ai automation on instagr\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Dec 1\u20138: Sglang 1.0, New Audio Supp",
+        "url": "https://rohansweblog.com/digests/github-weekly/2026-12-08/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools \u2014 GitHub Weekly Roundup  # Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools   The Dec 1\u20138 window brought SGLang\u2019s first 1.0 release and a Tra",
+        "command": "git clone https://rohansweblog.com/digests/github-weekly/2026-12-08/.git\ncd dec 1\u20138: sglang 1.0, new audio supp\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-09-slot-2",
     "title": "Stop wasting hours manually chaining your broken AI workflows together.",
     "date": "December 09, 2026",
