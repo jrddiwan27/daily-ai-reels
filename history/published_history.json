@@ -5928,5 +5928,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-10T18:45:29.988477+00:00",
+    "date_ist": "2026-12-11 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b1af3487542fe63e3b897a6",
+    "channel_results": {
+      "instagram": "6b1af3487542fe63e3b897a6",
+      "youtube": "6b1af349852692b83dfec6c9",
+      "twitter": "6b1af349f45da9b16e70a7f2",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796928307/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "ai-coding-assistant \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-coding-assistant",
+        "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place - Updated Nov 27, 2026 - TypeScript Experience-Driven Black-Box Cost Control for Coding Agents  A curated list of vib",
+        "url": "https://github.com/topics/ai-coding-assistant",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 16 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools \u2014 GitHub Weekly Roundup",
+        "name": "Dec 1\u20138: SGLang 1.0, new audio supp",
+        "description": "Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools \u2014 GitHub Weekly Roundup  # Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools   The Dec 1\u20138 window brought SGLang\u2019s first 1.0 release and a Tra",
+        "url": "https://rohansweblog.com/digests/github-weekly/2026-12-08/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-10T18:48:46.332975+00:00",
+    "date_ist": "2026-12-11 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b1af40c7542fe63e3b8c985",
+    "channel_results": {
+      "instagram": "6b1af40c7542fe63e3b8c985",
+      "youtube": "6b1af40d852692b83dff0527",
+      "twitter": "6b1af40e200229e2e5b302bb",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796928493/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "AI Agent vs Chatbot: Pick the Best AI Agents in 2026",
+        "name": "AI Agent vs Chatbot: Pick the Best",
+        "description": "# 2. CrewAI: best for multi-agent orchestration ## AI agent frameworks and deployment platforms - CrewAI is an open-source Python framework that treats agents as \"employees\" with specific roles, backstories, and the abil",
+        "url": "https://www.activepieces.com/blog/best-ai-agents",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Jentic \u00b7 GitHub",
+        "name": "Jentic",
+        "description": "# Jentic ## \ud83e\udd16 Agent Platform   + `jentic` \u2013 Core Jentic skill for self-hosted Jentic Mini   + `jentic-v1` \u2013 Skill for hosted Jentic (jentic.com)   + `jentic-workflows` \u2013 Generates Arazzo workflow YAML from a natural-lang",
+        "url": "https://github.com/jentic",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Iru introduces Agent Loops: Agentic workflows for IT, security, and GRC teams",
+        "name": "Iru introduces Agent Loops: Agentic",
+        "description": "Iru introduces Agent Loops: Agentic workflows for IT, security, and GRC teams  # Iru introduces Agent Loops: Agentic workflows for IT, security, and GRC teams   Agent Loops, now in Early Access, allows teams to build and",
+        "url": "https://www.iru.com/newsroom/agent-loops",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

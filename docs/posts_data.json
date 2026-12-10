@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-11-slot-2",
+    "title": "Stop building basic chatbots that fail at complex tasks right now.",
+    "date": "December 11, 2026",
+    "date_slug": "2026-12-11",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796928493/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop building basic chatbots that fail at complex tasks right now.",
+    "voiceover_script": "Stop building basic chatbots that fail at complex tasks right now. Upgrade your architecture instantly with these three agent frameworks. AI Agent vs Chatbot: Pick the Best leverages CrewAI to orchestrate multi agent systems seamlessly for advanced Python developers. Jentic generates Arazzo workflow YAML from natural language while powering self hosted mini platforms and cloud services. Iru introduces Agent Loops: Agentic workflows to automate complex IT tasks and security operations securely and fast. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ai Agent Vs Chatbot: Pick The Best",
+        "url": "https://www.activepieces.com/blog/best-ai-agents",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# 2. CrewAI: best for multi-agent orchestration ## AI agent frameworks and deployment platforms - CrewAI is an open-source Python framework that treats agents as \"employees\" with specific roles, backstories, and the abil",
+        "command": "pip install ai agent vs chatbot: pick the best",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Jentic",
+        "url": "https://github.com/jentic",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Jentic ## \ud83e\udd16 Agent Platform   + `jentic` \u2013 Core Jentic skill for self-hosted Jentic Mini   + `jentic-v1` \u2013 Skill for hosted Jentic (jentic.com)   + `jentic-workflows` \u2013 Generates Arazzo workflow YAML from a natural-lang",
+        "command": "git clone https://github.com/jentic.git\ncd jentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Iru Introduces Agent Loops: Agentic",
+        "url": "https://www.iru.com/newsroom/agent-loops",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Iru introduces Agent Loops: Agentic workflows for IT, security, and GRC teams  # Iru introduces Agent Loops: Agentic workflows for IT, security, and GRC teams   Agent Loops, now in Early Access, allows teams to build and",
+        "command": "git clone https://www.iru.com/newsroom/agent-loops.git\ncd iru introduces agent loops: agentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-11-slot-1",
+    "title": "Stop wasting hours debugging broken code when top AI builders deploy autonomous agents instantly.",
+    "date": "December 11, 2026",
+    "date_slug": "2026-12-11",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1796928307/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours debugging broken code when top AI builders deploy autonomous agents instantly.",
+    "voiceover_script": "Stop wasting hours debugging broken code when top AI builders deploy autonomous agents instantly. Everything changed with these three insane open source releases dropping right now. ai-coding-assistant provides source control for agents, letting you run multiple coders and track all changes seamlessly. AI tool releases what shipped in tracks every single open source machine learning drop from the past forty five days. Dec 1 8 SGLang 1 0 new audio supp delivers massive speed boosts and tighter agent tooling for your stack. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ai Coding Assistant",
+        "url": "https://github.com/topics/ai-coding-assistant",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place - Updated Nov 27, 2026 - TypeScript Experience-Driven Black-Box Cost Control for Coding Agents  A curated list of vib",
+        "command": "npx ai-coding-assistant --latest",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 16 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Dec 1\u20138: Sglang 1.0, New Audio Supp",
+        "url": "https://rohansweblog.com/digests/github-weekly/2026-12-08/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools \u2014 GitHub Weekly Roundup  # Dec 1\u20138: SGLang 1.0, new audio support, and tighter agent tools   The Dec 1\u20138 window brought SGLang\u2019s first 1.0 release and a Tra",
+        "command": "git clone https://rohansweblog.com/digests/github-weekly/2026-12-08/.git\ncd dec 1\u20138: sglang 1.0, new audio supp\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-10-slot-2",
     "title": "Stop building dumb chatbots that break the second a user types something weird.",
     "date": "December 10, 2026",
