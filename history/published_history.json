@@ -6002,5 +6002,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-11T18:38:27.662456+00:00",
+    "date_ist": "2026-12-12 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b1c43212db604a508974e1f",
+    "channel_results": {
+      "instagram": "6b1c43212db604a508974e1f",
+      "youtube": "6b1c4322b64bd9c0f1ddfde7",
+      "twitter": "6b1c4323f0acc85badd92ca9",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797014286/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "ai-clipping \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-clipping",
+        "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP s",
+        "url": "https://github.com/topics/ai-clipping",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest",
+        "name": "AI tool releases \u2014 what shipped in",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 16 open-source AI and ML reposito",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "We just open-sourced cocomem (Apache 2.0), a local...",
+        "name": "We just open-sourced cocomem (Apach",
+        "description": "We just open-sourced cocomem (Apache 2.0), a local...  LJ@badmonster0\u2022 Yesterday  We just open-sourced cocomem (Apache 2.0), a local search tool for Claude Code and Codex session history. It uses SQLite FTS5 and incremen",
+        "url": "https://daily.dev/posts/we-just-open-sourced-cocomem-apache-2-0-a-local-search-tool-for-claude-code-and-codex-session-his-vb4jxeuzb",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-11T18:41:30.920924+00:00",
+    "date_ist": "2026-12-12 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b1c43d9a005c256b6088378",
+    "channel_results": {
+      "instagram": "6b1c43d9a005c256b6088378",
+      "youtube": "6b1c43daa005c256b6088379",
+      "twitter": "6b1c43daa005c256b608837a",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797014470/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "blog-automation \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "blog-automation",
+        "description": "ViruAgent Automation CLI: AI agent-powered command-line system for streamlined workflow automation a - Updated Dec 9, 2026 - HTML Free SEO autopilot: researched articles published to your site, for any site in a GitHub r",
+        "url": "https://github.com/topics/blog-automation",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "multi-agent-orchestrator \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "multi-agent-orchestrator",
+        "description": "Claude Code, Codex CLI, Gemini CLI ve di\u011fer yapay zek\u00e2 destekli coding agent\u2019lar\u0131n\u0131 tek merkezden y\u00f6neten a\u00e7\u0131k kaynakl\u0131 bir multi-agent orchestration arac\u0131d\u0131r. G\u00f6revleri agent\u2019lara da\u011f\u0131t\u0131r, paralel \u00e7al\u0131\u015fmalar\u0131n\u0131 koordine",
+        "url": "https://github.com/topics/multi-agent-orchestrator",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Build persistent agents with LangSmith Managed Agents",
+        "name": "Build persistent agents with LangSm",
+        "description": "Build persistent agents with LangSmith Managed Agents  # Introducing LangSmith Managed Agents  Nathan Drezner  December 9, 2026  Over the last few months, agent assistants like Meta's Muse, Grok Bot, and Instinct have ex",
+        "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

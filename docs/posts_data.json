@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-12-slot-2",
+    "title": "Stop wasting hours coding repetitive blogs and disjointed AI workflows manually right now.",
+    "date": "December 12, 2026",
+    "date_slug": "2026-12-12",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797014470/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding repetitive blogs and disjointed AI workflows manually right now.",
+    "voiceover_script": "Stop wasting hours coding repetitive blogs and disjointed AI workflows manually right now. Three secret open source AI tools automate your entire developer stack instantly. blog-automation runs a free SEO autopilot that researches and publishes fully optimized articles straight to your GitHub repository. multi-agent-orchestrator unifies Claude Code, Codex, and Gemini CLI to distribute tasks and coordinate parallel coding agents seamlessly. Build persistent agents with LangSm to deploy advanced production ready assistants with built in long term memory easily. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Blog Automation",
+        "url": "https://github.com/topics/blog-automation",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "ViruAgent Automation CLI: AI agent-powered command-line system for streamlined workflow automation a - Updated Dec 9, 2026 - HTML Free SEO autopilot: researched articles published to your site, for any site in a GitHub r",
+        "command": "git clone https://github.com/topics/blog-automation.git\ncd blog-automation\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Multi Agent Orchestrator",
+        "url": "https://github.com/topics/multi-agent-orchestrator",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Claude Code, Codex CLI, Gemini CLI ve di\u011fer yapay zek\u00e2 destekli coding agent\u2019lar\u0131n\u0131 tek merkezden y\u00f6neten a\u00e7\u0131k kaynakl\u0131 bir multi-agent orchestration arac\u0131d\u0131r. G\u00f6revleri agent\u2019lara da\u011f\u0131t\u0131r, paralel \u00e7al\u0131\u015fmalar\u0131n\u0131 koordine",
+        "command": "git clone https://github.com/topics/multi-agent-orchestrator.git\ncd multi-agent-orchestrator\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Build Persistent Agents With Langsm",
+        "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Build persistent agents with LangSmith Managed Agents  # Introducing LangSmith Managed Agents  Nathan Drezner  December 9, 2026  Over the last few months, agent assistants like Meta's Muse, Grok Bot, and Instinct have ex",
+        "command": "git clone https://www.langchain.com/blog/langsmith-managed-agents.git\ncd build persistent agents with langsm\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-12-slot-1",
+    "title": "Stop wasting hours manually cutting long videos into viral shorts right now.",
+    "date": "December 12, 2026",
+    "date_slug": "2026-12-12",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797014286/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours manually cutting long videos into viral shorts right now.",
+    "voiceover_script": "Stop wasting hours manually cutting long videos into viral shorts right now. Open source AI tools automate your entire video pipeline instantly. ai-clipping turns long videos into viral shorts using smart moment detection, face tracking, dynamic subtitles, and fast self hosted docker setups. AI tool releases what shipped in tracks every single open source machine learning drop and daily neural digest update published over the last forty five days. We just open sourced cocomem Apach providing a local search tool for claude code and codex session history using sqlite search and incremental indexing. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ai Clipping",
+        "url": "https://github.com/topics/ai-clipping",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP s",
+        "command": "docker run -d -p 8080:8080 ai-clipping",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Ai Tool Releases \u2014 What Shipped In",
+        "url": "https://www.dailyneuraldigest.com/releases/releases/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI tool releases \u2014 what shipped in open-source AI and ML | Daily Neural Digest  # AI tool releases \u2014 what shipped in open-source AI and ML  Every release published in the last 45 days by 16 open-source AI and ML reposito",
+        "command": "git clone https://www.dailyneuraldigest.com/releases/releases/.git\ncd ai tool releases \u2014 what shipped in\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "We Just Open Sourced Cocomem (Apach",
+        "url": "https://daily.dev/posts/we-just-open-sourced-cocomem-apache-2-0-a-local-search-tool-for-claude-code-and-codex-session-his-vb4jxeuzb",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "We just open-sourced cocomem (Apache 2.0), a local...  LJ@badmonster0\u2022 Yesterday  We just open-sourced cocomem (Apache 2.0), a local search tool for Claude Code and Codex session history. It uses SQLite FTS5 and incremen",
+        "command": "git clone https://daily.dev/posts/we-just-open-sourced-cocomem-apache-2-0-a-local-search-tool-for-claude-code-and-codex-session-his-vb4jxeuzb.git\ncd we just open-sourced cocomem (apach\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-11-slot-2",
     "title": "Stop building basic chatbots that fail at complex tasks right now.",
     "date": "December 11, 2026",
