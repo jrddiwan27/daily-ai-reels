@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-13-slot-2",
+    "title": "Your AI agents are failing in production and wasting your massive GPU budget.",
+    "date": "December 13, 2026",
+    "date_slug": "2026-12-13",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797101325/slot_2_daily_reel_opt.mp4",
+    "summary": "Your AI agents are failing in production and wasting your massive GPU budget.",
+    "voiceover_script": "Your AI agents are failing in production and wasting your massive GPU budget. Stop debugging manually because three open source tools instantly fix your workflow. Future AGI provides an end to end open source platform for evaluating, tracing, and improving LLM applications. nanobot Review acts as a powerful orchestration framework to build and host self-governing autonomous AI agents locally. video-workflow leverages automated AI to generate high definition short videos from a single keyword instantly. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Future Agi",
+        "url": "https://github.com/future-agi",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Future AGI ## Pinned Loading ### Repositories Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing \u00b7 Evals \u00b7 Simulations \u00b7 Datasets \u00b7 Gateway \u00b7 Guardrails. Se",
+        "command": "git clone https://github.com/future-agi.git\ncd future agi\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Nanobot Review : Agent Ia Auto H\u00e9be",
+        "url": "https://www.promptquorum.com/power-local-llm/nanobot-review",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Qu'est-ce que nanobot ? - Type de produit : un framework d'agent / une couche d'orchestration, pas une application grand public packag\u00e9e ni un mod\u00e8le - Cr\u00e9ateur : HKUDS (organisation GitHub) - D\u00e9p\u00f4t : github.com/HKUDS/",
+        "command": "git clone https://www.promptquorum.com/power-local-llm/nanobot-review.git\ncd nanobot review : agent ia auto-h\u00e9be\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Video Workflow",
+        "url": "https://github.com/topics/video-workflow",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow. - Updated Dec 8, 2026 - Python Local-first AI video recasting with draft review, explicit HD approval, an",
+        "command": "pip install video-workflow",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-13-slot-1",
+    "title": "Stop wasting hours debugging broken code when top developers use these secret agent tools.",
+    "date": "December 13, 2026",
+    "date_slug": "2026-12-13",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797101141/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours debugging broken code when top developers use these secret agent tools.",
+    "voiceover_script": "Stop wasting hours debugging broken code when top developers use these secret agent tools. Everything changed overnight with these elite repositories dropping right now. Five Open Source Agent Tools for Co instantly slashes context bloat, stops memory loss, and fixes security blind spots. 2026 delivers three hundred elite resources across twenty categories to completely automate your entire development workflow instantly. 5 New AI Coding Tools drops async agents, instant code reviews, and memory managers right into your terminal. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Five Open Source Agent Tools For Co",
+        "url": "https://dev.to/karleeov/five-open-source-agent-tools-for-copilot-mcp-and-azure-2n52",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Five open-source projects in this week\u2019s snapshot address five distinct operational problems in coding-agent workflows: consuming too much context, forgetting previous decisions, producing unverifiable security findings,",
+        "command": "git clone https://dev.to/karleeov/five-open-source-agent-tools-for-copilot-mcp-and-azure-2n52.git\ncd five open source agent tools for co\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "2026",
+        "url": "https://github.com/topics/2026",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "\ud83e\udd16 The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources \u00b7 20+ categories \u00b7 Updated monthly. - Updated Jun 10, 2026 [...]  Accepted GSoC 2026 proposals archive for reference and inspiration",
+        "command": "git clone https://github.com/topics/2026.git\ncd 2026\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "5 New Ai Coding Tools",
+        "url": "https://ai.dosa.dev/new/2026-12-10",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "5 New AI Coding Tools - Dec 10, 2026 | ai.dosa.dev  \u00a9 dosa.dev   Fresh drops \u00b7 Dec 10, 2026   # 5 new AI coding tools  DAIV, LaReview, Nanolize, Doan, shmem.   DA   ## DAIV    \u00b7 by srtab Async Agents    DAIV is an open-s",
+        "command": "git clone https://ai.dosa.dev/new/2026-12-10.git\ncd 5 new ai coding tools\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-12-slot-2",
     "title": "Stop wasting hours coding repetitive blogs and disjointed AI workflows manually right now.",
     "date": "December 12, 2026",
