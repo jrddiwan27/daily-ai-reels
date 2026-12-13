@@ -6150,5 +6150,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-13T22:11:31.281736+00:00",
+    "date_ist": "2026-12-14 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b1f18115f81751efe320e89",
+    "channel_results": {
+      "instagram": "6b1f18115f81751efe320e89",
+      "youtube": "6b1f1812409ff95798975a89",
+      "twitter": "6b1f1813cc218f1d97cf331e",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797199862/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Jentic \u00b7 GitHub",
+        "name": "Jentic",
+        "description": "# Jentic ## Popular repositories Loading ### Repositories Self-hosted execution layer for AI agents: connect any agent to real APIs, scope exactly what it can touch, and keep credentials out of the agent's hands.    jent",
+        "url": "https://github.com/jentic",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Superagentic AI \u00b7 GitHub",
+        "name": "Superagentic AI",
+        "description": "# \ud83d\udee0\ufe0f Superagentic AI (\ud83c\uddec\ud83c\udde7\ud83c\uddfa\ud83c\uddf8) ## \ud83d\udce6 What We Build ### \ud83d\udd39 Open Source Projects Explore our community-driven repositories below \u2014 tools for building, optimizing, and integrating agentic systems. | Project | Description | | ---",
+        "url": "https://github.com/superagenticAI",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Open-source AI tools go from gaming hacks to dev utilities \u00b7 Early Signal weekly",
+        "name": "Open-source AI tools go from gaming",
+        "description": "Open-source AI tools go from gaming hacks to dev utilities \u00b7 Early Signal weekly  The week in AI launches \u00b7 December 13, 2026  # Open-source AI tools go from gaming hacks to dev utilities  This week\u2019s star-burst shows th",
+        "url": "https://earlysignal.news/weekly/2026-w50",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-13T22:15:35.432751+00:00",
+    "date_ist": "2026-12-14 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b1f19055764005428a41885",
+    "channel_results": {
+      "instagram": "6b1f19055764005428a41885",
+      "youtube": "6b1f19065764005428a41888",
+      "twitter": "6b1f19075764005428a4188a",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797200106/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "D A L L A Y \u00b7 GitHub",
+        "name": "D A L L A Y",
+        "description": "| Project | What it is | Why it matters | |---|---|---| | `corvus` | An always-on AI agent platform for long-running orchestration workloads. | This is the bigger platform direction: autonomous systems that can run with",
+        "url": "https://github.com/dallay",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Jentic \u00b7 GitHub",
+        "name": "Jentic",
+        "description": "# Jentic ## \ud83e\udd16 Agent Platform   + `jentic` \u2013 Core Jentic skill for self-hosted Jentic Mini   + `jentic-v1` \u2013 Skill for hosted Jentic (jentic.com)   + `jentic-workflows` \u2013 Generates Arazzo workflow YAML from a natural-lang",
+        "url": "https://github.com/jentic",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Announcing Mastra Workers | Mastra Blog",
+        "name": "Announcing Mastra Workers | Mastra",
+        "description": "Announcing Mastra Workers | Mastra Blog  # Announcing Mastra Workers  Workflows and tool calls that survive network disruptions and server crashes.  Paul Scanlon\u00b7  Dec 11, 2026  On this page  Your workflows and tools can",
+        "url": "https://mastra.ai/blog/announcing-mastra-workers",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

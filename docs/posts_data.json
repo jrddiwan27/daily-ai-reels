@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-14-slot-2",
+    "title": "Stop writing brittle backend code while your autonomous AI agents keep crashing.",
+    "date": "December 14, 2026",
+    "date_slug": "2026-12-14",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797200106/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop writing brittle backend code while your autonomous AI agents keep crashing.",
+    "voiceover_script": "Stop writing brittle backend code while your autonomous AI agents keep crashing. Three new orchestration frameworks just changed production engineering forever. D A L L A Y deploys an always-on agent platform to execute complex long-running orchestration workloads autonomously without breaking. Jentic builds self-hosted agent skills and instantly generates Arazzo workflow YAML straight from raw natural language. Announcing Mastra Workers | Mastra powers workflows and tool calls that survive network disruptions and server crashes completely intact. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "D A L L A Y",
+        "url": "https://github.com/dallay",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "| Project | What it is | Why it matters | |---|---|---| | `corvus` | An always-on AI agent platform for long-running orchestration workloads. | This is the bigger platform direction: autonomous systems that can run with",
+        "command": "git clone https://github.com/dallay.git\ncd d a l l a y\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Jentic",
+        "url": "https://github.com/jentic",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Jentic ## \ud83e\udd16 Agent Platform   + `jentic` \u2013 Core Jentic skill for self-hosted Jentic Mini   + `jentic-v1` \u2013 Skill for hosted Jentic (jentic.com)   + `jentic-workflows` \u2013 Generates Arazzo workflow YAML from a natural-lang",
+        "command": "git clone https://github.com/jentic.git\ncd jentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Announcing Mastra Workers | Mastra",
+        "url": "https://mastra.ai/blog/announcing-mastra-workers",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Announcing Mastra Workers | Mastra Blog  # Announcing Mastra Workers  Workflows and tool calls that survive network disruptions and server crashes.  Paul Scanlon\u00b7  Dec 11, 2026  On this page  Your workflows and tools can",
+        "command": "git clone https://mastra.ai/blog/announcing-mastra-workers.git\ncd announcing mastra workers | mastra\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-14-slot-1",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 14, 2026",
+    "date_slug": "2026-12-14",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797199862/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is Jentic. It eliminates manual coding pipelines with lightning-fast local model execution. Second is Superagentic AI. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is Open-source AI tools go from gaming. A zero-cloud runtime running complex reasoning models directly on device. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Jentic",
+        "url": "https://github.com/jentic",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Jentic ## Popular repositories Loading ### Repositories Self-hosted execution layer for AI agents: connect any agent to real APIs, scope exactly what it can touch, and keep credentials out of the agent's hands.    jent",
+        "command": "git clone https://github.com/jentic.git\ncd jentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Superagentic Ai",
+        "url": "https://github.com/superagenticAI",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# \ud83d\udee0\ufe0f Superagentic AI (\ud83c\uddec\ud83c\udde7\ud83c\uddfa\ud83c\uddf8) ## \ud83d\udce6 What We Build ### \ud83d\udd39 Open Source Projects Explore our community-driven repositories below \u2014 tools for building, optimizing, and integrating agentic systems. | Project | Description | | ---",
+        "command": "git clone https://github.com/superagenticAI.git\ncd superagentic ai\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Open Source Ai Tools Go From Gaming",
+        "url": "https://earlysignal.news/weekly/2026-w50",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Open-source AI tools go from gaming hacks to dev utilities \u00b7 Early Signal weekly  The week in AI launches \u00b7 December 13, 2026  # Open-source AI tools go from gaming hacks to dev utilities  This week\u2019s star-burst shows th",
+        "command": "git clone https://earlysignal.news/weekly/2026-w50.git\ncd open-source ai tools go from gaming\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-13-slot-2",
     "title": "Your AI agents are failing in production and wasting your massive GPU budget.",
     "date": "December 13, 2026",
