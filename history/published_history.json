@@ -6224,5 +6224,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-14T19:52:51.222956+00:00",
+    "date_ist": "2026-12-15 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b20491137086d87090feae4",
+    "channel_results": {
+      "instagram": "6b20491137086d87090feae4",
+      "youtube": "6b2049121d2db747878b01ce",
+      "twitter": "6b20491337086d87090feaec",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797277946/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Fresh AI agent repos are climbing fast. sleepytoken leads this week's new ...",
+        "name": "Fresh AI agent repos are climbing f",
+        "description": "Weventures R&D (@weventures.ai). November 15, 2026 at 8:11 AM. OpenClaw, an open-source AI agent, now has more GitHub stars than React. 391K and counting.",
+        "url": "https://www.threads.com/@botpool.ai/post/Dg736sqEQSQ/fresh-ai-agent-repos-are-climbing-fast-sleepytoken-leads-this-weeks-new-git-hub",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "no-code \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "no-code",
+        "description": "# No-code ## Here are 3,005 public repositories matching this topic... ### FlowiseAI / Flowise ToolJet  ### ToolJet / ToolJet  Sponsor   Star  41k  Open-source foundation of ToolJet AI - the enterprise app generation pla",
+        "url": "https://github.com/topics/no-code",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "agent-builder \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "agent-builder",
+        "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents. - Updated Dec 7, 2026 - Python [...]  Agen",
+        "url": "https://github.com/topics/agent-builder",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-14T19:56:25.216897+00:00",
+    "date_ist": "2026-12-15 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b2049e737086d87091031cc",
+    "channel_results": {
+      "instagram": "6b2049e737086d87091031cc",
+      "youtube": "6b2049e89e1f579e622d5f44",
+      "twitter": "6b2049e99e1f579e622d5f45",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797278160/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "no-code \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "no-code",
+        "description": "# No-code ## Here are 3,005 public repositories matching this topic... ### n8n-io / n8n dify  ### langgenius / dify  Star  158k  Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collabor",
+        "url": "https://github.com/topics/no-code",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Future AGI \u00b7 GitHub",
+        "name": "Future AGI",
+        "description": "# Future AGI ## Pinned Loading ### Repositories Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing \u00b7 Evals \u00b7 Simulations \u00b7 Datasets \u00b7 Gateway \u00b7 Guardrails. Se",
+        "url": "https://github.com/future-agi",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Superagentic AI \u00b7 GitHub",
+        "name": "Superagentic AI",
+        "description": "# Superagentic AI README.md  # \ud83d\udee0\ufe0f Superagentic AI (\ud83c\uddec\ud83c\udde7\ud83c\uddfa\ud83c\uddf8)  Full-Stack Agentic AI Tools and Frameworks    Building the open infrastructure for intelligent, production-grade AI agents.Superagentic AI is company based in the",
+        "url": "https://github.com/superagenticAI",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]

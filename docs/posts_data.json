@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-15-slot-2",
+    "title": "Stop writing boilerplate backend code manually right now because you are wasting hundreds of precious hours.",
+    "date": "December 15, 2026",
+    "date_slug": "2026-12-15",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797278160/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop writing boilerplate backend code manually right now because you are wasting hundreds of precious hours.",
+    "voiceover_script": "Stop writing boilerplate backend code manually right now because you are wasting hundreds of precious hours. Automate your entire software development lifecycle using these three insane tools. no-code builds advanced agentic workflows and complex retrieval pipelines instantly with rich multi-model tool support collaboratively. Future AGI provides an open-source platform for evaluating, observing, tracing, and improving production language model applications seamlessly. Superagentic AI delivers full-stack agentic developer frameworks building robust open infrastructure for intelligent production-grade artificial intelligence agents. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "No Code",
+        "url": "https://github.com/topics/no-code",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# No-code ## Here are 3,005 public repositories matching this topic... ### n8n-io / n8n dify  ### langgenius / dify  Star  158k  Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collabor",
+        "command": "pip install no-code",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Future Agi",
+        "url": "https://github.com/future-agi",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Future AGI ## Pinned Loading ### Repositories Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing \u00b7 Evals \u00b7 Simulations \u00b7 Datasets \u00b7 Gateway \u00b7 Guardrails. Se",
+        "command": "git clone https://github.com/future-agi.git\ncd future agi\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Superagentic Ai",
+        "url": "https://github.com/superagenticAI",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Superagentic AI README.md  # \ud83d\udee0\ufe0f Superagentic AI (\ud83c\uddec\ud83c\udde7\ud83c\uddfa\ud83c\uddf8)  Full-Stack Agentic AI Tools and Frameworks    Building the open infrastructure for intelligent, production-grade AI agents.Superagentic AI is company based in the",
+        "command": "git clone https://github.com/superagenticAI.git\ncd superagentic ai\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-15-slot-1",
+    "title": "Stop writing basic code. Open source AI agents just overtook React in stars.",
+    "date": "December 15, 2026",
+    "date_slug": "2026-12-15",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797277946/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop writing basic code. Open source AI agents just overtook React in stars.",
+    "voiceover_script": "Stop writing basic code. Open source AI agents just overtook React in stars. Three new platforms let you deploy production AI infrastructure in minutes. Fresh AI agent repos are climbing fast, featuring OpenClaw crushing records with massive github stars and autonomous execution. no-code tools like Flowise and ToolJet instantly generate powerful enterprise applications without writing a single line. agent-builder platforms deliver private infrastructure with deep research, document analysis, and native python API connectivity. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Fresh Ai Agent Repos Are Climbing F",
+        "url": "https://www.threads.com/@botpool.ai/post/Dg736sqEQSQ/fresh-ai-agent-repos-are-climbing-fast-sleepytoken-leads-this-weeks-new-git-hub",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Weventures R&D (@weventures.ai). November 15, 2026 at 8:11 AM. OpenClaw, an open-source AI agent, now has more GitHub stars than React. 391K and counting.",
+        "command": "git clone https://www.threads.com/@botpool.ai/post/Dg736sqEQSQ/fresh-ai-agent-repos-are-climbing-fast-sleepytoken-leads-this-weeks-new-git-hub.git\ncd fresh ai agent repos are climbing f\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "No Code",
+        "url": "https://github.com/topics/no-code",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# No-code ## Here are 3,005 public repositories matching this topic... ### FlowiseAI / Flowise ToolJet  ### ToolJet / ToolJet  Sponsor   Star  41k  Open-source foundation of ToolJet AI - the enterprise app generation pla",
+        "command": "git clone https://github.com/topics/no-code.git\ncd no-code\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Agent Builder",
+        "url": "https://github.com/topics/agent-builder",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents. - Updated Dec 7, 2026 - Python [...]  Agen",
+        "command": "pip install agent-builder",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-14-slot-2",
     "title": "Stop writing brittle backend code while your autonomous AI agents keep crashing.",
     "date": "December 14, 2026",
