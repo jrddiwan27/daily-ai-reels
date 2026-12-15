@@ -6298,5 +6298,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-15T22:05:43.435523+00:00",
+    "date_ist": "2026-12-16 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b21b9b5ebcb59f2d879e1b8",
+    "channel_results": {
+      "instagram": "6b21b9b5ebcb59f2d879e1b8",
+      "youtube": "6b21b9b6c41b29785c5a4535",
+      "twitter": "6b21b9b7ebcb59f2d879e50a",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797372319/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Andreas Kling: Rust, AI Agents & the End of the GitHub Era \u2014 Building a Browser in 2026",
+        "name": "Andreas Kling: Rust, AI Agents & th",
+        "description": "# Andreas Kling: Rust, AI Agents & the End of the GitHub Era \u2014 Building a Browser in 2026 180 likes  ### Description 6,387 views Posted: 2026-12-15 Former Apple Safari engineer Andreas Kling released his browser Ladybird",
+        "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers - KDnuggets",
+        "name": "5 Self-Hosted AI Agents You Can Run",
+        "description": "Join Newsletter  Image 7: Search  # 5 Self-Hosted AI Agents You Can Run on Free Tiers  Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a p",
+        "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Sakana AI Open-Sources Sakana Code, Launches Fugu Max v2",
+        "name": "Sakana AI Open-Sources Sakana Code,",
+        "description": "Sakana AI Open-Sources Sakana Code, Launches Fugu Max v2  # Sakana AI Open-Sources the Core and CLI of Sakana Code, a Coding Agent Built Around Its New Fugu Max v2 Model   Sakana AI released Sakana Code on December 15, 2",
+        "url": "https://ailerondaily.com/sakana-ai-open-sources-the-core-and-cli-of-sakana-code-a-coding-agent-built-around-its-new-fugu-max-v2-model/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-15T22:08:27.625834+00:00",
+    "date_ist": "2026-12-16 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b21ba5ad284ad0ae0b8f050",
+    "channel_results": {
+      "instagram": "6b21ba5ad284ad0ae0b8f050",
+      "youtube": null,
+      "twitter": "6b21ba5bd284ad0ae0b8f051",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797372485/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "harness-engineering \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "harness-engineering",
+        "description": "# harness-engineering ## Here are 1,509 public repositories matching this topic... ### aden-hive / hive Star  11.2k  Multi-Agent Harness for Production AI  python agent automation self-hosted openai harness autonomous-ag",
+        "url": "https://github.com/topics/harness-engineering",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Jentic \u00b7 GitHub",
+        "name": "Jentic",
+        "description": "# Jentic ## \ud83e\udd16 Agent Platform   + `jentic` \u2013 Core Jentic skill for self-hosted Jentic Mini   + `jentic-v1` \u2013 Skill for hosted Jentic (jentic.com)   + `jentic-workflows` \u2013 Generates Arazzo workflow YAML from a natural-lang",
+        "url": "https://github.com/jentic",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Outcomes and Budgets | Devin",
+        "name": "Outcomes and Budgets | Devin",
+        "description": "Outcomes and Budgets | Devin  # Outcomes and Budgets  Cognition| December 14, 2026| 7 min read  Today, we\u2019re introducing Outcomes and Budgets for Devin Bots. You can now give a Bot an Outcome to own like \u201cget our median",
+        "url": "https://devin.ai/blog/outcomes-and-budgets",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

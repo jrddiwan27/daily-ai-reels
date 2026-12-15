@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-16-slot-2",
+    "title": "Stop wasting hours debugging broken AI workflows that constantly crash in production.",
+    "date": "December 16, 2026",
+    "date_slug": "2026-12-16",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797372485/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours debugging broken AI workflows that constantly crash in production.",
+    "voiceover_script": "Stop wasting hours debugging broken AI workflows that constantly crash in production. Three elite engineering tools instantly automate your entire development pipeline today. Harness engineering deploys a multi-agent harness for production AI, automating complex Python tasks safely. Jentic acts as a core agent platform generating Arazzo workflow yaml directly from natural language. Outcomes and budgets for Devin lets you assign exact goals to bots and track execution budgets. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Harness Engineering",
+        "url": "https://github.com/topics/harness-engineering",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# harness-engineering ## Here are 1,509 public repositories matching this topic... ### aden-hive / hive Star  11.2k  Multi-Agent Harness for Production AI  python agent automation self-hosted openai harness autonomous-ag",
+        "command": "pip install harness-engineering",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Jentic",
+        "url": "https://github.com/jentic",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Jentic ## \ud83e\udd16 Agent Platform   + `jentic` \u2013 Core Jentic skill for self-hosted Jentic Mini   + `jentic-v1` \u2013 Skill for hosted Jentic (jentic.com)   + `jentic-workflows` \u2013 Generates Arazzo workflow YAML from a natural-lang",
+        "command": "git clone https://github.com/jentic.git\ncd jentic\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Outcomes And Budgets | Devin",
+        "url": "https://devin.ai/blog/outcomes-and-budgets",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Outcomes and Budgets | Devin  # Outcomes and Budgets  Cognition| December 14, 2026| 7 min read  Today, we\u2019re introducing Outcomes and Budgets for Devin Bots. You can now give a Bot an Outcome to own like \u201cget our median",
+        "command": "git clone https://devin.ai/blog/outcomes-and-budgets.git\ncd outcomes and budgets | devin\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-16-slot-1",
+    "title": "Traditional coding is dead because autonomous developer agents now write entire codebases.",
+    "date": "December 16, 2026",
+    "date_slug": "2026-12-16",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797372319/slot_1_daily_reel_opt.mp4",
+    "summary": "Traditional coding is dead because autonomous developer agents now write entire codebases.",
+    "voiceover_script": "Traditional coding is dead because autonomous developer agents now write entire codebases. Three massive open source agent tools just dropped to automate your entire workflow. Andreas Kling: Rust, AI Agents & th builds revolutionary browser engines instantly using advanced autonomous agent workflows. 5 Self-Hosted AI Agents You Can Run deploys powerful local automation stacks on free cloud tiers. Sakana AI Open-Sources Sakana Code, launches next gen coding agents powered by the new Fugu Max model. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Andreas Kling: Rust, Ai Agents & Th",
+        "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Andreas Kling: Rust, AI Agents & the End of the GitHub Era \u2014 Building a Browser in 2026 180 likes  ### Description 6,387 views Posted: 2026-12-15 Former Apple Safari engineer Andreas Kling released his browser Ladybird",
+        "command": "git clone https://www.youtube.com/watch?v=-2K4OPYI3Ho.git\ncd andreas kling: rust, ai agents & th\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "5 Self Hosted Ai Agents You Can Run",
+        "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Join Newsletter  Image 7: Search  # 5 Self-Hosted AI Agents You Can Run on Free Tiers  Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a p",
+        "command": "git clone https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers.git\ncd 5 self-hosted ai agents you can run\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Sakana Ai Open Sources Sakana Code,",
+        "url": "https://ailerondaily.com/sakana-ai-open-sources-the-core-and-cli-of-sakana-code-a-coding-agent-built-around-its-new-fugu-max-v2-model/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Sakana AI Open-Sources Sakana Code, Launches Fugu Max v2  # Sakana AI Open-Sources the Core and CLI of Sakana Code, a Coding Agent Built Around Its New Fugu Max v2 Model   Sakana AI released Sakana Code on December 15, 2",
+        "command": "git clone https://ailerondaily.com/sakana-ai-open-sources-the-core-and-cli-of-sakana-code-a-coding-agent-built-around-its-new-fugu-max-v2-model/.git\ncd sakana ai open-sources sakana code,\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-15-slot-2",
     "title": "Stop writing boilerplate backend code manually right now because you are wasting hundreds of precious hours.",
     "date": "December 15, 2026",
