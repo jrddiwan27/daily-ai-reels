@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-17-slot-2",
+    "title": "Stop wasting hours building fragile AI agent pipelines from scratch right now.",
+    "date": "December 17, 2026",
+    "date_slug": "2026-12-17",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797449851/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours building fragile AI agent pipelines from scratch right now.",
+    "voiceover_script": "Stop wasting hours building fragile AI agent pipelines from scratch right now. Three elite systems completely automate your entire developer workflow instantly. Harness engineering deploys scalable multi agent python harnesses for production grade autonomous artificial intelligence automation seamlessly. Cezar docs reference md chains complex workflows into robust pipelines using bounded retry loops. Automation consultant builds custom systems connecting modern tools to completely eliminate all manual busywork. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Harness Engineering",
+        "url": "https://github.com/topics/harness-engineering",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# harness-engineering ## Here are 1,509 public repositories matching this topic... ### aden-hive / hive Star  11.2k  Multi-Agent Harness for Production AI  python agent automation self-hosted openai harness autonomous-ag",
+        "command": "pip install harness-engineering",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Cezar/Docs/Reference.Md At Main",
+        "url": "https://github.com/open-mercato/cezar/blob/main/docs/reference.md",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Three words, no jargon \u2014 task, skill, chain: - \ud83d\udd17 Chains (workflows) stitch steps into a pipeline: agent steps plus shell checks, with bounded `onFail` retry loops. Write the YAML yourself, build one by drag-ordering skil",
+        "command": "pip install cezar/docs/reference.md at main",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Automation Consultant",
+        "url": "https://github.com/topics/automation-consultant",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI Workflow Automation Portfolio \u2014 Custom automation systems built with n8n, Zapier, and AI. Showcasing scalable workflows that eliminate manual work, connect tools, and optimize business operations across industries.  Z",
+        "command": "git clone https://github.com/topics/automation-consultant.git\ncd automation-consultant\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-17-slot-1",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 17, 2026",
+    "date_slug": "2026-12-17",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797449691/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is Comment HERD and I'll send you all. It eliminates manual coding pipelines with lightning-fast local model execution. Second is Andreas Kling: Rust, AI Agents & th. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is OpenAgentCore v0.9.0: Self-hosted |. A zero-cloud runtime running complex reasoning models directly on device. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Comment Herd And I'Ll Send You All",
+        "url": "https://www.instagram.com/p/Dg-hpqbDVkj",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Hermes Agent is a free, open-source (MIT) AI agent by Nous Research, with over 265,000 stars on GitHub (as of 23 Nov 2026).",
+        "command": "git clone https://www.instagram.com/p/Dg-hpqbDVkj.git\ncd comment herd and i'll send you all\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Andreas Kling: Rust, Ai Agents & Th",
+        "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Andreas Kling: Rust, AI Agents & the End of the GitHub Era \u2014 Building a Browser in 2026 180 likes  ### Description 6,387 views Posted: 2026-12-15 Former Apple Safari engineer Andreas Kling released his browser Ladybird",
+        "command": "git clone https://www.youtube.com/watch?v=-2K4OPYI3Ho.git\ncd andreas kling: rust, ai agents & th\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Openagentcore V0.9.0: Self Hosted |",
+        "url": "https://freshweights.com/launch/openagentcore-v0-9-0-minimax-s-open-source-managed-agent-runtime-adds/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "OpenAgentCore v0.9.0: Self-hosted | Fresh Weights  # OpenAgentCore v0.9.0: MiniMax's open-source managed-agent runtime adds catalog sync and dollar cost caps  MiniMax's open-source Managed Agents runtime adds models.dev",
+        "command": "git clone https://freshweights.com/launch/openagentcore-v0-9-0-minimax-s-open-source-managed-agent-runtime-adds/.git\ncd openagentcore v0.9.0: self-hosted |\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-16-slot-2",
     "title": "Stop wasting hours debugging broken AI workflows that constantly crash in production.",
     "date": "December 16, 2026",

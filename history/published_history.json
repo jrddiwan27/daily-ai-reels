@@ -6372,5 +6372,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-16T19:35:14.175448+00:00",
+    "date_ist": "2026-12-17 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b22e7f073b7df8d08958106",
+    "channel_results": {
+      "instagram": "6b22e7f073b7df8d08958106",
+      "youtube": "6b22e7f16cc3958aef066d7b",
+      "twitter": "6b22e7f273b7df8d089581e5",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797449691/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Comment HERD and I'll send you all 33 open source AI agents ...",
+        "name": "Comment HERD and I'll send you all",
+        "description": "Hermes Agent is a free, open-source (MIT) AI agent by Nous Research, with over 265,000 stars on GitHub (as of 23 Nov 2026).",
+        "url": "https://www.instagram.com/p/Dg-hpqbDVkj",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Andreas Kling: Rust, AI Agents & the End of the GitHub Era \u2014 Building a Browser in 2026",
+        "name": "Andreas Kling: Rust, AI Agents & th",
+        "description": "# Andreas Kling: Rust, AI Agents & the End of the GitHub Era \u2014 Building a Browser in 2026 180 likes  ### Description 6,387 views Posted: 2026-12-15 Former Apple Safari engineer Andreas Kling released his browser Ladybird",
+        "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "OpenAgentCore v0.9.0: Self-hosted | Fresh Weights",
+        "name": "OpenAgentCore v0.9.0: Self-hosted |",
+        "description": "OpenAgentCore v0.9.0: Self-hosted | Fresh Weights  # OpenAgentCore v0.9.0: MiniMax's open-source managed-agent runtime adds catalog sync and dollar cost caps  MiniMax's open-source Managed Agents runtime adds models.dev",
+        "url": "https://freshweights.com/launch/openagentcore-v0-9-0-minimax-s-open-source-managed-agent-runtime-adds/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-16T19:37:52.123171+00:00",
+    "date_ist": "2026-12-17 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b22e88ec1701d6494a18ee7",
+    "channel_results": {
+      "instagram": "6b22e88ec1701d6494a18ee7",
+      "youtube": null,
+      "twitter": "6b22e890c1701d6494a18ee9",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797449851/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "harness-engineering \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "harness-engineering",
+        "description": "# harness-engineering ## Here are 1,509 public repositories matching this topic... ### aden-hive / hive Star  11.2k  Multi-Agent Harness for Production AI  python agent automation self-hosted openai harness autonomous-ag",
+        "url": "https://github.com/topics/harness-engineering",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "cezar/docs/reference.md at main \u00b7 open-mercato/cezar \u00b7 GitHub",
+        "name": "cezar/docs/reference.md at main",
+        "description": "Three words, no jargon \u2014 task, skill, chain: - \ud83d\udd17 Chains (workflows) stitch steps into a pipeline: agent steps plus shell checks, with bounded `onFail` retry loops. Write the YAML yourself, build one by drag-ordering skil",
+        "url": "https://github.com/open-mercato/cezar/blob/main/docs/reference.md",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "automation-consultant \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "automation-consultant",
+        "description": "AI Workflow Automation Portfolio \u2014 Custom automation systems built with n8n, Zapier, and AI. Showcasing scalable workflows that eliminate manual work, connect tools, and optimize business operations across industries.  Z",
+        "url": "https://github.com/topics/automation-consultant",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]
