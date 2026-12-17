@@ -6446,5 +6446,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-17T20:02:16.944352+00:00",
+    "date_ist": "2026-12-18 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b243fc680d995fd03b2e94d",
+    "channel_results": {
+      "instagram": "6b243fc680d995fd03b2e94d",
+      "youtube": "6b243fc7b196dd4b84fb544d",
+      "twitter": "6b243fc8b196dd4b84fb544f",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797537716/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Build Your Own Software Factory with Mastra Factory (November 25, 2026)",
+        "name": "Build Your Own Software Factory wit",
+        "description": "17 Dec\u2022Build, Deploy, Observe TypeScript Agents on Mastra17 Dec\u2022Build, Deploy, Observe TypeScript Agents on Mastra * 30K * Get Demo [...]  Back to all workshops  # Build Your Own Software Factory with Mastra Factory  Nov",
+        "url": "https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "89 hand-checked AI providers and 458 free models, most with no ...",
+        "name": "89 hand-checked AI providers and 45",
+        "description": "awesome free ai apis, ai tools, machine learning, llm, ai developer, open source, github trending, self hosted. 3 days ago \u00b7 gittrend.io's",
+        "url": "https://www.instagram.com/reel/DhCV7qsuRCh",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Open-source AI agent that brings the power of ...",
+        "name": "Open-source AI agent that brings th",
+        "description": "Open-source AI agent that brings the power of open models directly into your terminal. OpenAgent plans, uses tools, and delivers \u2014 with free, local, and BYOK",
+        "url": "https://github.com/aimlapi/open-agent-aimlapi",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-17T20:05:06.460932+00:00",
+    "date_ist": "2026-12-18 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b24406feea9b0b50bee4db8",
+    "channel_results": {
+      "instagram": "6b24406feea9b0b50bee4db8",
+      "youtube": null,
+      "twitter": "6b244072bf4d51cafd6f02b9",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797537883/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "ai-coworker \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-coworker",
+        "description": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval",
+        "url": "https://github.com/topics/ai-coworker",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Build Your Own Software Factory with Mastra Factory (November 25, 2026)",
+        "name": "Build Your Own Software Factory wit",
+        "description": "Back to all workshops  # Build Your Own Software Factory with Mastra Factory  November 25, 2026\u20225:00 PM UTC\u202260 minutes  A software factory coordinates agents across the software development lifecycle\u2014not just code genera",
+        "url": "https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "n8n Assistant for Enterprise: more builders, same governance \u2013 n8n Blog",
+        "name": "n8n Assistant for Enterprise: more",
+        "description": "n8n Assistant for Enterprise: more builders, same governance \u2013 n8n Blog  # n8n Assistant for Enterprise: more builders, same governance  n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in publ",
+        "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

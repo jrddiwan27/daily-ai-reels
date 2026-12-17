@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-18-slot-2",
+    "title": "Stop wasting hours coding solo while elite AI agents build entire apps instantly.",
+    "date": "December 18, 2026",
+    "date_slug": "2026-12-18",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797537883/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding solo while elite AI agents build entire apps instantly.",
+    "voiceover_script": "Stop wasting hours coding solo while elite AI agents build entire apps instantly. The game shifted. Now you orchestrate autonomous software factories. ai-coworker deploys self-hosted agents with isolated computers, persistent memory, custom routines, and human approval workflows for maximum development speed. Build Your Own Software Factory wit coordinates multi-agent systems across the complete software development lifecycle beyond simple code generation. n8n Assistant for Enterprise: more builds, runs, and fixes complex enterprise workflows instantly using plain language under strict governance. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Ai Coworker",
+        "url": "https://github.com/topics/ai-coworker",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval",
+        "command": "git clone https://github.com/topics/ai-coworker.git\ncd ai-coworker\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Build Your Own Software Factory Wit",
+        "url": "https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Back to all workshops  # Build Your Own Software Factory with Mastra Factory  November 25, 2026\u20225:00 PM UTC\u202260 minutes  A software factory coordinates agents across the software development lifecycle\u2014not just code genera",
+        "command": "git clone https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17.git\ncd build your own software factory wit\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "N8N Assistant For Enterprise: More",
+        "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "n8n Assistant for Enterprise: more builders, same governance \u2013 n8n Blog  # n8n Assistant for Enterprise: more builders, same governance  n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in publ",
+        "command": "git clone https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/.git\ncd n8n assistant for enterprise: more\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-18-slot-1",
+    "title": "Stop wasting hours coding manually while top AI builders ship apps instantly.",
+    "date": "December 18, 2026",
+    "date_slug": "2026-12-18",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797537716/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding manually while top AI builders ship apps instantly.",
+    "voiceover_script": "Stop wasting hours coding manually while top AI builders ship apps instantly. Three secret open source repos are changing software development right now. Build Your Own Software Factory wit to deploy autonomous typescript agents and observe production workflows effortlessly. 89 hand checked AI providers and 45 free tools to power your next big machine learning project. Open source AI agent that brings the power of open models directly into your terminal for local execution. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Build Your Own Software Factory Wit",
+        "url": "https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "17 Dec\u2022Build, Deploy, Observe TypeScript Agents on Mastra17 Dec\u2022Build, Deploy, Observe TypeScript Agents on Mastra * 30K * Get Demo [...]  Back to all workshops  # Build Your Own Software Factory with Mastra Factory  Nov",
+        "command": "npx build your own software factory wit --latest",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "89 Hand Checked Ai Providers And 45",
+        "url": "https://www.instagram.com/reel/DhCV7qsuRCh",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "awesome free ai apis, ai tools, machine learning, llm, ai developer, open source, github trending, self hosted. 3 days ago \u00b7 gittrend.io's",
+        "command": "git clone https://www.instagram.com/reel/DhCV7qsuRCh.git\ncd 89 hand-checked ai providers and 45\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Open Source Ai Agent That Brings Th",
+        "url": "https://github.com/aimlapi/open-agent-aimlapi",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Open-source AI agent that brings the power of open models directly into your terminal. OpenAgent plans, uses tools, and delivers \u2014 with free, local, and BYOK",
+        "command": "git clone https://github.com/aimlapi/open-agent-aimlapi.git\ncd open-source ai agent that brings th\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-17-slot-2",
     "title": "Stop wasting hours building fragile AI agent pipelines from scratch right now.",
     "date": "December 17, 2026",
