@@ -6520,5 +6520,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-18T19:58:22.535162+00:00",
+    "date_ist": "2026-12-19 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": null,
+    "channel_results": {
+      "instagram": null,
+      "youtube": null,
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797623881/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Which Agentic AI Repos Held Up in 2026? - Open Data Science - Your News Source for AI, Machine Learning & more",
+        "name": "Which Agentic AI Repos Held Up in 2",
+        "description": "# Which Agentic AI Repos Held Up in 2026? In June, ODSC published Top Agentic AI GitHub Repos in 2026\u2026So Far, a list of nine open-source projects for building and running agents. On December 16, 2026, we decided to check",
+        "url": "https://opendatascience.com/agentic-ai-github-repos-2026-review",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Best Open-Source AI Agent Skills on GitHub in 2026: 20 Skill Packs by Type | Notion Tech",
+        "name": "Best Open-Source AI Agent Skills on",
+        "description": "By the Notion Tech team \u00b7 Published 22 November 2026 \u00b7 GitHub star counts and licences fetched from the GitHub API on 22 November 2026 (about 9pm Sydney time)  A year or two ago, getting an AI coding agent to follow your",
+        "url": "https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "TrueForge \u2014 agent harness and runtime layer - TolsAI",
+        "name": "TrueForge \u2014 agent harness and runti",
+        "description": "As of 2026-12-18, the repository has over 7,200 GitHub stars and is actively trending among open-source AI infrastructure projects.",
+        "url": "https://www.tolsai.com/tools/trueforge-open-source-ai-agent-harness-runtime",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-18T20:00:54.864265+00:00",
+    "date_ist": "2026-12-19 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": null,
+    "channel_results": {
+      "instagram": null,
+      "youtube": null,
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797624034/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Build Your Own Software Factory with Mastra Factory (November 25, 2026)",
+        "name": "Build Your Own Software Factory wit",
+        "description": "Back to all workshops  # Build Your Own Software Factory with Mastra Factory  November 25, 2026\u20225:00 PM UTC\u202260 minutes  A software factory coordinates agents across the software development lifecycle\u2014not just code genera",
+        "url": "https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "ai-code-review \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-code-review",
+        "description": "Free, Micro AI Code Reviews That Run on Git Commit  Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor  TypeScript AI platform with AI chat, Autonom",
+        "url": "https://github.com/topics/ai-code-review",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "n8n Assistant for Enterprise: more builders, same governance \u2013 n8n Blog",
+        "name": "n8n Assistant for Enterprise: more",
+        "description": "n8n Assistant for Enterprise: more builders, same governance \u2013 n8n Blog  # n8n Assistant for Enterprise: more builders, same governance  n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in publ",
+        "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]

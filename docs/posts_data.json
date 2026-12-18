@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-19-slot-2",
+    "title": "Stop wasting hours coding manually while AI automates your entire development pipeline today.",
+    "date": "December 19, 2026",
+    "date_slug": "2026-12-19",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797624034/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hours coding manually while AI automates your entire development pipeline today.",
+    "voiceover_script": "Stop wasting hours coding manually while AI automates your entire development pipeline today. Deploy these three insane developer agents right now. Build Your Own Software Factory wit coordinates intelligent autonomous agents across your entire software development lifecycle seamlessly. ai-code-review executes instant micro code reviews directly on every git commit to catch bugs. n8n Assistant for Enterprise: more builds runs and fixes complex automation workflows using plain language. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Build Your Own Software Factory Wit",
+        "url": "https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Back to all workshops  # Build Your Own Software Factory with Mastra Factory  November 25, 2026\u20225:00 PM UTC\u202260 minutes  A software factory coordinates agents across the software development lifecycle\u2014not just code genera",
+        "command": "git clone https://mastra.ai/workshops/build-your-own-software-factory-with-mastra-factory-2026-12-17.git\ncd build your own software factory wit\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Ai Code Review",
+        "url": "https://github.com/topics/ai-code-review",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Free, Micro AI Code Reviews That Run on Git Commit  Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor  TypeScript AI platform with AI chat, Autonom",
+        "command": "npx ai-code-review --latest",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "N8N Assistant For Enterprise: More",
+        "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "n8n Assistant for Enterprise: more builders, same governance \u2013 n8n Blog  # n8n Assistant for Enterprise: more builders, same governance  n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in publ",
+        "command": "git clone https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/.git\ncd n8n assistant for enterprise: more\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-19-slot-1",
+    "title": "Stop wasting months writing custom agent code when elite builders use these three hidden repositories.",
+    "date": "December 19, 2026",
+    "date_slug": "2026-12-19",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797623881/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop wasting months writing custom agent code when elite builders use these three hidden repositories.",
+    "voiceover_script": "Stop wasting months writing custom agent code when elite builders use these three hidden repositories. Everything changed overnight once these open source tools dropped. Which Agentic AI Repos Held Up in 2 dominates production by orchestrating complex multi agent workflows instantly. Best Open-Source AI Agent Skills on revolutionizes development by giving your models advanced web browsing capabilities automatically. TrueForge \u2014 agent harness and runti destroys latency barriers by executing secure sandboxed code generation locally. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Which Agentic Ai Repos Held Up In 2",
+        "url": "https://opendatascience.com/agentic-ai-github-repos-2026-review",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Which Agentic AI Repos Held Up in 2026? In June, ODSC published Top Agentic AI GitHub Repos in 2026\u2026So Far, a list of nine open-source projects for building and running agents. On December 16, 2026, we decided to check",
+        "command": "git clone https://opendatascience.com/agentic-ai-github-repos-2026-review.git\ncd which agentic ai repos held up in 2\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Best Open Source Ai Agent Skills On",
+        "url": "https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "By the Notion Tech team \u00b7 Published 22 November 2026 \u00b7 GitHub star counts and licences fetched from the GitHub API on 22 November 2026 (about 9pm Sydney time)  A year or two ago, getting an AI coding agent to follow your",
+        "command": "git clone https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026.git\ncd best open-source ai agent skills on\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Trueforge \u2014 Agent Harness And Runti",
+        "url": "https://www.tolsai.com/tools/trueforge-open-source-ai-agent-harness-runtime",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "As of 2026-12-18, the repository has over 7,200 GitHub stars and is actively trending among open-source AI infrastructure projects.",
+        "command": "git clone https://www.tolsai.com/tools/trueforge-open-source-ai-agent-harness-runtime.git\ncd trueforge \u2014 agent harness and runti\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-18-slot-2",
     "title": "Stop wasting hours coding solo while elite AI agents build entire apps instantly.",
     "date": "December 18, 2026",
