@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-20-slot-2",
+    "title": "Your coding agents keep failing because you are missing the absolute best open source stack.",
+    "date": "December 20, 2026",
+    "date_slug": "2026-12-20",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797707970/slot_2_daily_reel_opt.mp4",
+    "summary": "Your coding agents keep failing because you are missing the absolute best open source stack.",
+    "voiceover_script": "Your coding agents keep failing because you are missing the absolute best open source stack. Stop wasting hours debugging. Use these three hidden repos right now. The Open-Source AI Tools That Chang gives you autonomous personal agents backed by a powerful independent foundation. Best Open-Source AI Agent Skills on lets your coding agent strictly follow your exact rules every single time. ai-agent is the ultimate adaptive software system that scales and grows continuously alongside your development workflow. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "The Open Source Ai Tools That Chang",
+        "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# OpenClaw The project\u2019s traction caught OpenAI\u2019s attention in February, when creator Peter Steinberger joined the company to build personal agents. OpenClaw subsequently transitioned to an independent foundation backed",
+        "command": "git clone https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026.git\ncd the open-source ai tools that chang\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Best Open Source Ai Agent Skills On",
+        "url": "https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "By the Notion Tech team \u00b7 Published 22 November 2026 \u00b7 GitHub star counts and licences fetched from the GitHub API on 22 November 2026 (about 9pm Sydney time)  A year or two ago, getting an AI coding agent to follow your",
+        "command": "git clone https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026.git\ncd best open-source ai agent skills on\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Agent",
+        "url": "https://github.com/topics/ai-agent",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "The agent that grows with you  ai  openai  hermes  codex  ai-agents  claude  ai-agent  llm  chatgpt  anthropic  claude-code  hermes-agent  nous-research - Updated Dec 16, 2026 - Python [...]  An AI agent is a software sy",
+        "command": "pip install ai-agent",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-20-slot-1",
+    "title": "Your coding agents are bleeding tokens and wasting hours on setup right now.",
+    "date": "December 20, 2026",
+    "date_slug": "2026-12-20",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797707757/slot_1_daily_reel_opt.mp4",
+    "summary": "Your coding agents are bleeding tokens and wasting hours on setup right now.",
+    "voiceover_script": "Your coding agents are bleeding tokens and wasting hours on setup right now. Three new open source breakthroughs just completely fix this bottleneck instantly. The Open-Source AI Tools That Chang lets you build personal agents seamlessly after transitioning to an independent foundation. Best Open-Source AI Agent Skills on helps your coding agent follow instructions accurately by leveraging top GitHub repositories. Google open-sources SpannerCG, says agents use fifty percent fewer tokens to slash your cloud infrastructure costs. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "The Open Source Ai Tools That Chang",
+        "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# OpenClaw The project\u2019s traction caught OpenAI\u2019s attention in February, when creator Peter Steinberger joined the company to build personal agents. OpenClaw subsequently transitioned to an independent foundation backed",
+        "command": "git clone https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026.git\ncd the open-source ai tools that chang\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Best Open Source Ai Agent Skills On",
+        "url": "https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "By the Notion Tech team \u00b7 Published 22 November 2026 \u00b7 GitHub star counts and licences fetched from the GitHub API on 22 November 2026 (about 9pm Sydney time)  A year or two ago, getting an AI coding agent to follow your",
+        "command": "git clone https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026.git\ncd best open-source ai agent skills on\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Google Open Sources Spannercg, Says",
+        "url": "https://aiweekly.co/alerts/google-open-sources-spannercg-says-agents-use-50-fewer-tokens",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Google open-sources SpannerCG, says agents use 50% fewer tokens | AI Weekly   cloud.google.com via Hacker News   # Google open-sources SpannerCG, says agents use 50% fewer tokens    By Alexis \u00b7 Published December 19, 202",
+        "command": "git clone https://aiweekly.co/alerts/google-open-sources-spannercg-says-agents-use-50-fewer-tokens.git\ncd google open-sources spannercg, says\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-19-slot-2",
     "title": "Stop wasting hours coding manually while AI automates your entire development pipeline today.",
     "date": "December 19, 2026",

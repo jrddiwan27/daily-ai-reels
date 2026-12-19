@@ -6594,5 +6594,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-19T19:16:27.151637+00:00",
+    "date_ist": "2026-12-20 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b26d809c7a6e541bde3e740",
+    "channel_results": {
+      "instagram": "6b26d809c7a6e541bde3e740",
+      "youtube": "6b26d80a544619e160b7c98f",
+      "twitter": "6b26d80bcdca2b4c2a327763",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797707757/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
+        "name": "The Open-Source AI Tools That Chang",
+        "description": "# OpenClaw The project\u2019s traction caught OpenAI\u2019s attention in February, when creator Peter Steinberger joined the company to build personal agents. OpenClaw subsequently transitioned to an independent foundation backed",
+        "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Best Open-Source AI Agent Skills on GitHub in 2026: 20 Skill Packs by Type | Notion Tech",
+        "name": "Best Open-Source AI Agent Skills on",
+        "description": "By the Notion Tech team \u00b7 Published 22 November 2026 \u00b7 GitHub star counts and licences fetched from the GitHub API on 22 November 2026 (about 9pm Sydney time)  A year or two ago, getting an AI coding agent to follow your",
+        "url": "https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Google open-sources SpannerCG, says agents use 50% fewer tokens | AI Weekly",
+        "name": "Google open-sources SpannerCG, says",
+        "description": "Google open-sources SpannerCG, says agents use 50% fewer tokens | AI Weekly   cloud.google.com via Hacker News   # Google open-sources SpannerCG, says agents use 50% fewer tokens    By Alexis \u00b7 Published December 19, 202",
+        "url": "https://aiweekly.co/alerts/google-open-sources-spannercg-says-agents-use-50-fewer-tokens",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-19T19:19:58.779507+00:00",
+    "date_ist": "2026-12-20 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b26d8ddc7a6e541bde427eb",
+    "channel_results": {
+      "instagram": "6b26d8ddc7a6e541bde427eb",
+      "youtube": null,
+      "twitter": "6b26d8deba690c34a1f38eb4",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797707970/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
+        "name": "The Open-Source AI Tools That Chang",
+        "description": "# OpenClaw The project\u2019s traction caught OpenAI\u2019s attention in February, when creator Peter Steinberger joined the company to build personal agents. OpenClaw subsequently transitioned to an independent foundation backed",
+        "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Best Open-Source AI Agent Skills on GitHub in 2026: 20 Skill Packs by Type | Notion Tech",
+        "name": "Best Open-Source AI Agent Skills on",
+        "description": "By the Notion Tech team \u00b7 Published 22 November 2026 \u00b7 GitHub star counts and licences fetched from the GitHub API on 22 November 2026 (about 9pm Sydney time)  A year or two ago, getting an AI coding agent to follow your",
+        "url": "https://notiontech.com.au/best-open-source-ai-agent-skills-github-2026",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "ai-agent \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-agent",
+        "description": "The agent that grows with you  ai  openai  hermes  codex  ai-agents  claude  ai-agent  llm  chatgpt  anthropic  claude-code  hermes-agent  nous-research - Updated Dec 16, 2026 - Python [...]  An AI agent is a software sy",
+        "url": "https://github.com/topics/ai-agent",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]
