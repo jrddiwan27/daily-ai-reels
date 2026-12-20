@@ -6668,5 +6668,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-20T19:29:39.897456+00:00",
+    "date_ist": "2026-12-21 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b282ca21ade8fa540baf498",
+    "channel_results": {
+      "instagram": "6b282ca21ade8fa540baf498",
+      "youtube": "6b282ca2f2c012c1b77768fe",
+      "twitter": "6b282ca3544619e16031dc1e",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797794951/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "ai-team \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-team",
+        "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with proj",
+        "url": "https://github.com/topics/ai-team",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
+        "name": "The Open-Source AI Tools That Chang",
+        "description": "The Open-Source AI Tools That Changed How Developers Built in 2026  # The Open-Source AI Tools That Changed How Developers Built in 2026  From autonomous agents and coding assistants to inference engines, persistent memo",
+        "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Agent Studio Is Now Open Source \u2014 a2sys",
+        "name": "Agent Studio Is Now Open Source \u2014 a",
+        "description": "Agent Studio Is Now Open Source \u2014 a2sys   Announcement 2026.12.18   # Agent Studio Is Now Open Source  The open source edition of Agent Studio, v0.1.0, is out under the Apache License 2.0. Self-host it to evaluate agents",
+        "url": "https://a2sys.ai/news/agent-studio-open-source/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-20T19:33:43.431812+00:00",
+    "date_ist": "2026-12-21 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b282d95544619e16032469c",
+    "channel_results": {
+      "instagram": "6b282d95544619e16032469c",
+      "youtube": null,
+      "twitter": "6b282d970a2e7b2b42900e6b",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797795192/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Nainsi Dwivedi on X: \"10 Open-Source GitHub Repositories for Building Smarter AI Agents and Automation Systems AI agents a\u2026\"",
+        "name": "Nainsi Dwivedi on X: \"10 Open-Sourc",
+        "description": "# Nainsi Dwivedi on X: \"10 Open-Source GitHub Repositories for Building Smarter AI Agents and Automation Systems AI agents a\u2026\"  10 Open-Source GitHub Repositories for Building Smarter AI Agents and Automation Systems  AI",
+        "url": "https://x.com/NainsiDwiv50980/status/2134281452716167569",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Version 1.1.80 | ZeroWork",
+        "name": "Version 1.1.80 | ZeroWork",
+        "description": "Version 1.1.80 | ZeroWork  # Version 1.1.80  Scheduled to go live on December 18 between 5 and 9 AM CT.  This release introduces AI Agent, which brings autonomous AI agents directly into your TaskBots, combining agentic",
+        "url": "https://docs.zerowork.io/release-notes/version-1.1.80",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "n8n opens its workflow assistant to self-hosted teams",
+        "name": "n8n opens its workflow assistant to",
+        "description": "n8n opens its workflow assistant to self-hosted teams  # n8n opens its workflow assistant to self-hosted teams  Published on AgentenCode: 18 Dec 2026  Editorial team: AgentenCode Redaktion \u00b7 AI-assisted research and sour",
+        "url": "https://agentencode.de/en/news/n8n-assistant-self-hosted-business-enterprise-beta/",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]
