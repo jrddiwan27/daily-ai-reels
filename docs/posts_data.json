@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-22-slot-2",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 22, 2026",
+    "date_slug": "2026-12-22",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797880949/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is Best AI Agent Frameworks in 2026: L. It eliminates manual coding pipelines with lightning-fast local model execution. Second is Top 10 Local & Offline AI Tools for. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is Agent Orchestration Planning Mode I. A zero-cloud runtime running complex reasoning models directly on device. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Best Ai Agent Frameworks In 2026: L",
+        "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Comparison table: the 10 best AI agent frameworks in 2026 | \\# | Framework | Best for | Languages | License | Latest release | GitHub stars | Durable state / HITL | MCP | A2A | |---|---|---|---|---|---|---|---|---|---|",
+        "command": "git clone https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks.git\ncd best ai agent frameworks in 2026: l\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Top 10 Local & Offline Ai Tools For",
+        "url": "https://www.youtube.com/watch?v=ssAeQNY6glY",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Top 10 Local & Offline AI Tools for Total Privacy - Top 10 GitHub Repos (2026) These 10 free, open-source AI tools and developer frameworks can replace expensive paid software subscriptions for coding, automation, work",
+        "command": "git clone https://www.youtube.com/watch?v=ssAeQNY6glY.git\ncd top 10 local & offline ai tools for\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Agent Orchestration Planning Mode I",
+        "url": "https://www.ardoq.com/blog/agent-orchestration-planning-mode",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Agent Orchestration Planning Mode Is Live  # Agent Orchestration Planning Mode Is Live: Delegate Multi-Step Work to the Ardoq AI Assistant  21 Dec 2026  by Ashima Bhatt  Agent Orchestration Planning Mode now reads and wr",
+        "command": "git clone https://www.ardoq.com/blog/agent-orchestration-planning-mode.git\ncd agent orchestration planning mode i\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-22-slot-1",
+    "title": "Stop writing basic code. The top builders are already using these secret repositories.",
+    "date": "December 22, 2026",
+    "date_slug": "2026-12-22",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797880758/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop writing basic code. The top builders are already using these secret repositories.",
+    "voiceover_script": "Stop writing basic code. The top builders are already using these secret repositories. Here are three elite tools scaling your stack instantly today. Best AI Agent Frameworks in 2026: L delivers unmatched multi-agent orchestration, native protocol support, and lightning-fast execution. NEW VIDEO: Top 10 Local & Offline A unlocks secure local models, zero latency, and complete privacy on your device. Daily AI & Open-Source Radar (2026- tracks breaking repositories, trending architectures, and hidden developer gems before anyone else. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Best Ai Agent Frameworks In 2026: L",
+        "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Comparison table: the 10 best AI agent frameworks in 2026 | \\# | Framework | Best for | Languages | License | Latest release | GitHub stars | Durable state / HITL | MCP | A2A | |---|---|---|---|---|---|---|---|---|---|",
+        "command": "git clone https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks.git\ncd best ai agent frameworks in 2026: l\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "New Video: Top 10 Local & Offline A",
+        "url": "https://www.instagram.com/p/DhMOn86Gg-r",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "NEW VIDEO: Top 10 Open-Source AI Tools You're Missing Out On - Top 10 GitHub Repos (2026) Full 10-repo countdown with clickable chapters is live on our",
+        "command": "git clone https://www.instagram.com/p/DhMOn86Gg-r.git\ncd new video: top 10 local & offline a\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Daily Ai & Open Source Radar (2026 ",
+        "url": "https://dev.to/williamchen12340/daily-ai-open-source-radar-2026-12-21-pretrain-index-9-rising-tools-stories-3nb7",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Daily AI & Open-Source Radar (2026-12-21): pretrain-index + 9 Rising Tools & Stories - DEV Community     WilliamChen12340   Posted on Dec 21   # Daily AI & Open-Source Radar (2026-12-21): pretrain-index + 9 Rising Tools",
+        "command": "git clone https://dev.to/williamchen12340/daily-ai-open-source-radar-2026-12-21-pretrain-index-9-rising-tools-stories-3nb7.git\ncd daily ai & open-source radar (2026-\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-21-slot-2",
     "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
     "date": "December 21, 2026",

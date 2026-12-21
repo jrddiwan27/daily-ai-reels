@@ -6742,5 +6742,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-21T19:19:47.538363+00:00",
+    "date_ist": "2026-12-22 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b297bd03a7452f35c578137",
+    "channel_results": {
+      "instagram": "6b297bd03a7452f35c578137",
+      "youtube": "6b297bd298a1fe2d5a741a66",
+      "twitter": "6b297bd309c616b361b22e20",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797880758/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
+        "name": "Best AI Agent Frameworks in 2026: L",
+        "description": "# Comparison table: the 10 best AI agent frameworks in 2026 | \\# | Framework | Best for | Languages | License | Latest release | GitHub stars | Durable state / HITL | MCP | A2A | |---|---|---|---|---|---|---|---|---|---|",
+        "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "NEW VIDEO: Top 10 Local & Offline AI Tools for Total Privacy",
+        "name": "NEW VIDEO: Top 10 Local & Offline A",
+        "description": "NEW VIDEO: Top 10 Open-Source AI Tools You're Missing Out On - Top 10 GitHub Repos (2026) Full 10-repo countdown with clickable chapters is live on our",
+        "url": "https://www.instagram.com/p/DhMOn86Gg-r",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Daily AI & Open-Source Radar (2026-12-21): pretrain-index + 9 Rising Tools & Stories - DEV Community",
+        "name": "Daily AI & Open-Source Radar (2026-",
+        "description": "Daily AI & Open-Source Radar (2026-12-21): pretrain-index + 9 Rising Tools & Stories - DEV Community     WilliamChen12340   Posted on Dec 21   # Daily AI & Open-Source Radar (2026-12-21): pretrain-index + 9 Rising Tools",
+        "url": "https://dev.to/williamchen12340/daily-ai-open-source-radar-2026-12-21-pretrain-index-9-rising-tools-stories-3nb7",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-21T19:22:54.487550+00:00",
+    "date_ist": "2026-12-22 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b297c8c09c616b361b271cc",
+    "channel_results": {
+      "instagram": "6b297c8c09c616b361b271cc",
+      "youtube": null,
+      "twitter": "6b297c8ee90806719673bb06",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797880949/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
+        "name": "Best AI Agent Frameworks in 2026: L",
+        "description": "# Comparison table: the 10 best AI agent frameworks in 2026 | \\# | Framework | Best for | Languages | License | Latest release | GitHub stars | Durable state / HITL | MCP | A2A | |---|---|---|---|---|---|---|---|---|---|",
+        "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Top 10 Local & Offline AI Tools for Total Privacy - Top 10 GitHub Repos (2026)",
+        "name": "Top 10 Local & Offline AI Tools for",
+        "description": "# Top 10 Local & Offline AI Tools for Total Privacy - Top 10 GitHub Repos (2026) These 10 free, open-source AI tools and developer frameworks can replace expensive paid software subscriptions for coding, automation, work",
+        "url": "https://www.youtube.com/watch?v=ssAeQNY6glY",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Agent Orchestration Planning Mode Is Live",
+        "name": "Agent Orchestration Planning Mode I",
+        "description": "Agent Orchestration Planning Mode Is Live  # Agent Orchestration Planning Mode Is Live: Delegate Multi-Step Work to the Ardoq AI Assistant  21 Dec 2026  by Ashima Bhatt  Agent Orchestration Planning Mode now reads and wr",
+        "url": "https://www.ardoq.com/blog/agent-orchestration-planning-mode",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]
