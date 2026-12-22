@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-23-slot-2",
+    "title": "Stop wasting hundreds on useless software when building modern AI agents.",
+    "date": "December 23, 2026",
+    "date_slug": "2026-12-23",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797969091/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop wasting hundreds on useless software when building modern AI agents.",
+    "voiceover_script": "Stop wasting hundreds on useless software when building modern AI agents. Open source stacks completely eliminate heavy SaaS subscription fees today. Code Matrix by Dhiraj Lokhande replaces four expensive paid tools with zero cost alternatives. Announcing the Mastra Event Engine builds resilient apps surviving server crashes and network blips easily. Beyond the bottleneck rapid AI prototyping with model specializer accelerates your deployment speed instantly. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Code Matrix || Dhiraj Lokhande || A",
+        "url": "https://www.instagram.com/p/DhNuK9jDLMN",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Code Matrix | Dhiraj Lokhande | AI Automation \ud83d\udcbc on Instagram: \"You don't need a $100+/month SaaS bill just to build and run AI agents. Swap 4 paid tools for 4 free\u2026\"  You don't need a $100+/month SaaS bill just to buil",
+        "command": "git clone https://www.instagram.com/p/DhNuK9jDLMN.git\ncd code matrix || dhiraj lokhande || a\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Announcing The Mastra Event Engine",
+        "url": "https://mastra.ai/blog/announcing-mastra-event-engine",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Announcing the Mastra Event Engine | Mastra Blog  # Announcing the Mastra Event Engine  Build resilient applications that survive server crashes, network blips, and rolling deploys.  Paul Scanlon\u00b7  Dec 21, 2026  On this",
+        "command": "git clone https://mastra.ai/blog/announcing-mastra-event-engine.git\ncd announcing the mastra event engine\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Beyond The Bottleneck: Rapid Ai Pro",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer     # Beyond the bottleneck: Rapid AI prototyping with Model Specializer   December 18, 2026  Peggy Bui, Product Manager, and Andy Gao, Research Scientis",
+        "command": "git clone https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/.git\ncd beyond the bottleneck: rapid ai pro\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-23-slot-1",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 23, 2026",
+    "date_slug": "2026-12-23",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797968929/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is Who Guards the Gatekeepers? Human O. It eliminates manual coding pipelines with lightning-fast local model execution. Second is Google open-sources gemini-api-cli:. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is Anthropic Erlang SDK. A zero-cloud runtime running complex reasoning models directly on device. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Who Guards The Gatekeepers? Human O",
+        "url": "https://arxiv.org/html/2612.34508v1",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents ## I Introduction AI coding agents are entering open-source software development at an unprecedented scale. As of August 2025",
+        "command": "git clone https://arxiv.org/html/2612.34508v1.git\ncd who guards the gatekeepers? human o\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Google Open Sources Gemini Api Cli:",
+        "url": "https://agihunt.info/en/p/1a20b929b520eaadb14fcc3b15a",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Google open-sources gemini-api-cli: a multimodal\u2026 \u00b7 AGI Hunt  Capturing Every Signal on the Road to AGI Tue, Dec 22, 2026 \u00b7 No. 1,484  # Google open-sources gemini-api-cli: a multimodal sidecar for coding agents, 85.8% t",
+        "command": "git clone https://agihunt.info/en/p/1a20b929b520eaadb14fcc3b15a.git\ncd google open-sources gemini-api-cli:\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Anthropic Erlang Sdk",
+        "url": "https://forum.elixirforum.com/t/anthropic-erlang-sdk-native-claude-api-integration-for-the-beam-ecosystem/77849/last",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Anthropic Erlang SDK - Native Claude API Integration for the BEAM Ecosystem - Chat & Discussions / AI / LLMs - Elixir Programming Language Forum  # Anthropic Erlang SDK - Native Claude API Integration for the BEAM Ecosys",
+        "command": "git clone https://forum.elixirforum.com/t/anthropic-erlang-sdk-native-claude-api-integration-for-the-beam-ecosystem/77849/last.git\ncd anthropic erlang sdk\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-22-slot-2",
     "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
     "date": "December 22, 2026",

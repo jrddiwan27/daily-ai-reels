@@ -6816,5 +6816,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-22T19:49:14.883343+00:00",
+    "date_ist": "2026-12-23 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b2ad4398eb991d929743bff",
+    "channel_results": {
+      "instagram": "6b2ad4398eb991d929743bff",
+      "youtube": "6b2ad43a686d599fa873f7ef",
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797968929/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents",
+        "name": "Who Guards the Gatekeepers? Human O",
+        "description": "# Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents ## I Introduction AI coding agents are entering open-source software development at an unprecedented scale. As of August 2025",
+        "url": "https://arxiv.org/html/2612.34508v1",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Google open-sources gemini-api-cli: a multimodal sidecar for coding agents, 85.8% token savings \u00b7 AGI Hunt",
+        "name": "Google open-sources gemini-api-cli:",
+        "description": "Google open-sources gemini-api-cli: a multimodal\u2026 \u00b7 AGI Hunt  Capturing Every Signal on the Road to AGI Tue, Dec 22, 2026 \u00b7 No. 1,484  # Google open-sources gemini-api-cli: a multimodal sidecar for coding agents, 85.8% t",
+        "url": "https://agihunt.info/en/p/1a20b929b520eaadb14fcc3b15a",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Anthropic Erlang SDK - Native Claude API Integration for the BEAM Ecosystem - Chat & Discussions / AI / LLMs - Elixir Programming Language Forum",
+        "name": "Anthropic Erlang SDK",
+        "description": "Anthropic Erlang SDK - Native Claude API Integration for the BEAM Ecosystem - Chat & Discussions / AI / LLMs - Elixir Programming Language Forum  # Anthropic Erlang SDK - Native Claude API Integration for the BEAM Ecosys",
+        "url": "https://forum.elixirforum.com/t/anthropic-erlang-sdk-native-claude-api-integration-for-the-beam-ecosystem/77849/last",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-22T19:51:54.383742+00:00",
+    "date_ist": "2026-12-23 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b2ad4d997b6cc5521547bba",
+    "channel_results": {
+      "instagram": "6b2ad4d997b6cc5521547bba",
+      "youtube": null,
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1797969091/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Code Matrix || Dhiraj Lokhande || AI Automation \ud83d\udcbc on Instagram: \"You don't need a $100+/month SaaS bill just to build and run AI agents. Swap 4 paid tools for 4 free\u2026\"",
+        "name": "Code Matrix || Dhiraj Lokhande || A",
+        "description": "# Code Matrix | Dhiraj Lokhande | AI Automation \ud83d\udcbc on Instagram: \"You don't need a $100+/month SaaS bill just to build and run AI agents. Swap 4 paid tools for 4 free\u2026\"  You don't need a $100+/month SaaS bill just to buil",
+        "url": "https://www.instagram.com/p/DhNuK9jDLMN",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Announcing the Mastra Event Engine | Mastra Blog",
+        "name": "Announcing the Mastra Event Engine",
+        "description": "Announcing the Mastra Event Engine | Mastra Blog  # Announcing the Mastra Event Engine  Build resilient applications that survive server crashes, network blips, and rolling deploys.  Paul Scanlon\u00b7  Dec 21, 2026  On this",
+        "url": "https://mastra.ai/blog/announcing-mastra-event-engine",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+        "name": "Beyond the bottleneck: Rapid AI pro",
+        "description": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer     # Beyond the bottleneck: Rapid AI prototyping with Model Specializer   December 18, 2026  Peggy Bui, Product Manager, and Andy Gao, Research Scientis",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]
