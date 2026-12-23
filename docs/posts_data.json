@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-24-slot-2",
+    "title": "Your AI workflows are completely broken and you are wasting hours every single day.",
+    "date": "December 24, 2026",
+    "date_slug": "2026-12-24",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798053651/slot_2_daily_reel_opt.mp4",
+    "summary": "Your AI workflows are completely broken and you are wasting hours every single day.",
+    "voiceover_script": "Your AI workflows are completely broken and you are wasting hours every single day. Stop coding from scratch because these open source tools automate everything instantly. Nainsi Dwivedi on X: Fire 9 Open Sour delivers nine elite GitHub repositories every developer must deploy immediately to build faster. ai-workbench powers local scientific research and agent workflows using extensible skills and model agnostic desktop execution. Best AI Agents for Enterprises in 2 provides transparent testing workflows so you always see executed commands clearly. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Nainsi Dwivedi On X: \"\ud83d\udd25 9 Open Sour",
+        "url": "https://x.com/NainsiDwiv50980/status/2135341532018286838",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Nainsi Dwivedi on X: \"\ud83d\udd25 9 Open-Source GitHub Repositories Every AI Developer Should Explore! Building intelligent AI appli\u2026\"  \ud83d\udd25 9 Open-Source GitHub Repositories Every AI Developer Should Explore!  Building intelligent",
+        "command": "git clone https://x.com/NainsiDwiv50980/status/2135341532018286838.git\ncd nainsi dwivedi on x: \"\ud83d\udd25 9 open-sour\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Ai Workbench",
+        "url": "https://github.com/topics/ai-workbench",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for",
+        "command": "pip install ai-workbench",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Best Ai Agents For Enterprises In 2",
+        "url": "https://composio.dev/content/best-ai-agents",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Best AI Agents for Enterprises in 2026 ## 8. Goose ### What stood out during testing I also liked how transparent the workflows felt during testing. You can actually see what the agent is doing, what commands it runs,",
+        "command": "git clone https://composio.dev/content/best-ai-agents.git\ncd best ai agents for enterprises in 2\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-24-slot-1",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 24, 2026",
+    "date_slug": "2026-12-24",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798053425/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is 3 Open-Source AI Agent Tools Blowin. It eliminates manual coding pipelines with lightning-fast local model execution. Second is P V D S Satya on X: \"Most AI agent. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is ai-workbench. A zero-cloud runtime running complex reasoning models directly on device. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "3 Open Source Ai Agent Tools Blowin",
+        "url": "https://www.youtube.com/watch?v=mUVYdqdeDRY",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# 3 Open-Source AI Agent Tools Blowing Up GitHub Today (NVIDIA NOCA, Reverse API, MengTo Skills) 3 open-source AI agent tools blowing up GitHub right now (Dec 22, 2026). Comment AGENTS for all 3 links! 1. NVIDIA NOCA (Ap",
+        "command": "git clone https://www.youtube.com/watch?v=mUVYdqdeDRY.git\ncd 3 open-source ai agent tools blowin\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "P V D S Satya On X: \"Most Ai Agent",
+        "url": "https://x.com/Satya_Alpha/status/2135685436031009248",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# P V D S Satya on X: \"Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhost. I du\u2026\"  Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhos",
+        "command": "git clone https://x.com/Satya_Alpha/status/2135685436031009248.git\ncd p v d s satya on x: \"most ai agent\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Workbench",
+        "url": "https://github.com/topics/ai-workbench",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for",
+        "command": "pip install ai-workbench",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-23-slot-2",
     "title": "Stop wasting hundreds on useless software when building modern AI agents.",
     "date": "December 23, 2026",

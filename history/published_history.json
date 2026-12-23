@@ -6890,5 +6890,79 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-23T19:17:34.890939+00:00",
+    "date_ist": "2026-12-24 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b2c1e4d19ced2050a66ce0b",
+    "channel_results": {
+      "instagram": "6b2c1e4d19ced2050a66ce0b",
+      "youtube": "6b2c1e4e3bd26f9f13f1d3e0",
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798053425/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "3 Open-Source AI Agent Tools Blowing Up GitHub Today (NVIDIA NOCA, Reverse API, MengTo Skills)",
+        "name": "3 Open-Source AI Agent Tools Blowin",
+        "description": "# 3 Open-Source AI Agent Tools Blowing Up GitHub Today (NVIDIA NOCA, Reverse API, MengTo Skills) 3 open-source AI agent tools blowing up GitHub right now (Dec 22, 2026). Comment AGENTS for all 3 links! 1. NVIDIA NOCA (Ap",
+        "url": "https://www.youtube.com/watch?v=mUVYdqdeDRY",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "P V D S Satya on X: \"Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhost. I du\u2026\"",
+        "name": "P V D S Satya on X: \"Most AI agent",
+        "description": "# P V D S Satya on X: \"Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhost. I du\u2026\"  Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhos",
+        "url": "https://x.com/Satya_Alpha/status/2135685436031009248",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "ai-workbench \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-workbench",
+        "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for",
+        "url": "https://github.com/topics/ai-workbench",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-23T19:21:19.217173+00:00",
+    "date_ist": "2026-12-24 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b2c1f2e2f4e19e22100e262",
+    "channel_results": {
+      "instagram": "6b2c1f2e2f4e19e22100e262",
+      "youtube": null,
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798053651/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Nainsi Dwivedi on X: \"\ud83d\udd25 9 Open-Source GitHub Repositories Every AI Developer Should Explore! Building intelligent AI appli\u2026\"",
+        "name": "Nainsi Dwivedi on X: \"\ud83d\udd25 9 Open-Sour",
+        "description": "# Nainsi Dwivedi on X: \"\ud83d\udd25 9 Open-Source GitHub Repositories Every AI Developer Should Explore! Building intelligent AI appli\u2026\"  \ud83d\udd25 9 Open-Source GitHub Repositories Every AI Developer Should Explore!  Building intelligent",
+        "url": "https://x.com/NainsiDwiv50980/status/2135341532018286838",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "ai-workbench \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "ai-workbench",
+        "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for",
+        "url": "https://github.com/topics/ai-workbench",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Best AI Agents for Enterprises in 2026 | Composio",
+        "name": "Best AI Agents for Enterprises in 2",
+        "description": "# Best AI Agents for Enterprises in 2026 ## 8. Goose ### What stood out during testing I also liked how transparent the workflows felt during testing. You can actually see what the agent is doing, what commands it runs,",
+        "url": "https://composio.dev/content/best-ai-agents",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]
