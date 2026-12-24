@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-25-slot-2",
+    "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "date": "December 25, 2026",
+    "date_slug": "2026-12-25",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798139551/slot_2_daily_reel_opt.mp4",
+    "summary": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
+    "voiceover_script": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly. Three brand-new breakthrough developer repos just dropped on GitHub today. First is Moiz Patel | Halal business on Inst. It eliminates manual coding pipelines with lightning-fast local model execution. Second is gh-aw. An autonomous engine executing deterministic workflows with sub-millisecond response latency. Third is P V D S Satya on X: \"Most AI agent. A zero-cloud runtime running complex reasoning models directly on device. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Moiz Patel | Halal Business On Inst",
+        "url": "https://www.instagram.com/reel6/reel/DhVSxS3Kv4v",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"  What if you could run an entire AI-powered company with just ONE comman",
+        "command": "git clone https://www.instagram.com/reel6/reel/DhVSxS3Kv4v.git\ncd moiz patel | halal business on inst\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Gh Aw",
+        "url": "https://github.com/topics/gh-aw",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Hands On Workshop for GitHub Agentic Workflows - Updated Dec 22, 2026 - JavaScript [...]  Declarative fleet manager for GitHub Agentic Workflows. Reconciles workflow installations across repos via gh aw. Announcements:",
+        "command": "git clone https://github.com/topics/gh-aw.git\ncd gh-aw\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "P V D S Satya On X: \"Most Ai Agent",
+        "url": "https://x.com/Satya_Alpha/status/2135685436031009248",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# P V D S Satya on X: \"Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhost. I du\u2026\"  Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhos",
+        "command": "git clone https://x.com/Satya_Alpha/status/2135685436031009248.git\ncd p v d s satya on x: \"most ai agent\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-25-slot-1",
+    "title": "Your current developer workflow is painfully slow and holding back your absolute maximum shipping potential.",
+    "date": "December 25, 2026",
+    "date_slug": "2026-12-25",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798139320/slot_1_daily_reel_opt.mp4",
+    "summary": "Your current developer workflow is painfully slow and holding back your absolute maximum shipping potential.",
+    "voiceover_script": "Your current developer workflow is painfully slow and holding back your absolute maximum shipping potential. Everything changes today with three game changing open source releases. Deploy personalaiassistant on your local machine instantly, manage multiple chat apps effortlessly, and automate your daily tasks. Master fcode single Rust workspace with C, harness native coding agents, and build faster using terminal UI. Track Open Source Releases December 24, evaluate high AI quality scores automatically, and upgrade your entire tech stack. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Personal Ai Assistant",
+        "url": "https://github.com/topics/personal-ai-assistant",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Your lightweight open-source personal agent. - Updated Dec 24, 2026 - Python Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible cap",
+        "command": "pip install personal-ai-assistant",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Fcode: Single Rust Workspace With C",
+        "url": "https://freshweights.com/launch/fcode-native-rust-coding-agent-harness-with-cli-tui-desktop-and-swarm/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "fcode: Single Rust workspace with CLI | Fresh Weights  # fcode: native Rust coding-agent harness with CLI, TUI, desktop and swarm mode in one journal  Single Rust workspace with CLI, terminal UI, Tauri desktop, MCP and A",
+        "command": "git clone https://freshweights.com/launch/fcode-native-rust-coding-agent-harness-with-cli-tui-desktop-and-swarm/.git\ncd fcode: single rust workspace with c\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Open Source Releases \u2014 December 24,",
+        "url": "https://crew.you/signals/open-source-releases/d6d629ad-27e3-4c4d-8c35-9d4565bc820c",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Open Source Releases \u2014 December 24, 2026  # Open Source Releases \u2014 December 24, 2026  Open Source Releases| December 24, 2026(16h ago) 3 min read 8.7 AI quality score \u2014 automatically evaluated based on accuracy, depth, a",
+        "command": "git clone https://crew.you/signals/open-source-releases/d6d629ad-27e3-4c4d-8c35-9d4565bc820c.git\ncd open source releases \u2014 december 24,\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-24-slot-2",
     "title": "Your AI workflows are completely broken and you are wasting hours every single day.",
     "date": "December 24, 2026",

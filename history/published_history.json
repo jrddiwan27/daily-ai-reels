@@ -6964,5 +6964,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-24T19:09:10.595444+00:00",
+    "date_ist": "2026-12-25 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b2d6dd517c09749fe15281e",
+    "channel_results": {
+      "instagram": "6b2d6dd517c09749fe15281e",
+      "youtube": "6b2d6dd67d6a8c0c228afe45",
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798139320/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "personal-ai-assistant \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "personal-ai-assistant",
+        "description": "Your lightweight open-source personal agent. - Updated Dec 24, 2026 - Python Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible cap",
+        "url": "https://github.com/topics/personal-ai-assistant",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "fcode: Single Rust workspace with CLI | Fresh Weights",
+        "name": "fcode: Single Rust workspace with C",
+        "description": "fcode: Single Rust workspace with CLI | Fresh Weights  # fcode: native Rust coding-agent harness with CLI, TUI, desktop and swarm mode in one journal  Single Rust workspace with CLI, terminal UI, Tauri desktop, MCP and A",
+        "url": "https://freshweights.com/launch/fcode-native-rust-coding-agent-harness-with-cli-tui-desktop-and-swarm/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "Open Source Releases \u2014 December 24, 2026 | Open Source Releases \u2014 Crew Signals",
+        "name": "Open Source Releases \u2014 December 24,",
+        "description": "Open Source Releases \u2014 December 24, 2026  # Open Source Releases \u2014 December 24, 2026  Open Source Releases| December 24, 2026(16h ago) 3 min read 8.7 AI quality score \u2014 automatically evaluated based on accuracy, depth, a",
+        "url": "https://crew.you/signals/open-source-releases/d6d629ad-27e3-4c4d-8c35-9d4565bc820c",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-24T19:13:01.850382+00:00",
+    "date_ist": "2026-12-25 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b2d6ebcbc1a406ff0ba1c3f",
+    "channel_results": {
+      "instagram": "6b2d6ebcbc1a406ff0ba1c3f",
+      "youtube": null,
+      "twitter": null,
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798139551/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"",
+        "name": "Moiz Patel | Halal business on Inst",
+        "description": "# Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"  What if you could run an entire AI-powered company with just ONE comman",
+        "url": "https://www.instagram.com/reel6/reel/DhVSxS3Kv4v",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "gh-aw \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "gh-aw",
+        "description": "Hands On Workshop for GitHub Agentic Workflows - Updated Dec 22, 2026 - JavaScript [...]  Declarative fleet manager for GitHub Agentic Workflows. Reconciles workflow installations across repos via gh aw. Announcements:",
+        "url": "https://github.com/topics/gh-aw",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "P V D S Satya on X: \"Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhost. I du\u2026\"",
+        "name": "P V D S Satya on X: \"Most AI agent",
+        "description": "# P V D S Satya on X: \"Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhost. I du\u2026\"  Most AI agent repos on GitHub are just wrapper demos that break the moment you leave localhos",
+        "url": "https://x.com/Satya_Alpha/status/2135685436031009248",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]
