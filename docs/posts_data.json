@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-26-slot-2",
+    "title": "You are wasting thousands on subscriptions while open source AI dominates everything.",
+    "date": "December 26, 2026",
+    "date_slug": "2026-12-26",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798225302/slot_2_daily_reel_opt.mp4",
+    "summary": "You are wasting thousands on subscriptions while open source AI dominates everything.",
+    "voiceover_script": "You are wasting thousands on subscriptions while open source AI dominates everything. Everything changed overnight with these three explosive repositories. Top 10 AI Agents Changing How Devel replaces expensive software subscriptions instantly with free developer automation frameworks. Moiz Patel | Halal business on Inst runs entire autonomous companies with just one single prompt command. Nainsi Dwivedi on X: \"\ud83d\udd25 10 Open-Sou builds advanced intelligent web automation tools and next generation agents. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Top 10 Ai Agents Changing How Devel",
+        "url": "https://www.youtube.com/watch?v=PZ_bPiJP-AE",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026) These 10 free, open-source AI tools and developer frameworks can replace expensive paid software subscriptions for coding, automation, workflow",
+        "command": "git clone https://www.youtube.com/watch?v=PZ_bPiJP-AE.git\ncd top 10 ai agents changing how devel\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Moiz Patel | Halal Business On Inst",
+        "url": "https://www.instagram.com/reel6/reel/DhVSxS3Kv4v",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"  What if you could run an entire AI-powered company with just ONE comman",
+        "command": "git clone https://www.instagram.com/reel6/reel/DhVSxS3Kv4v.git\ncd moiz patel | halal business on inst\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Nainsi Dwivedi On X: \"\ud83d\udd25 10 Open Sou",
+        "url": "https://x.com/NainsiDwiv50980/status/2136463795656794315",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Nainsi Dwivedi on X: \"\ud83d\udd25 10 Open-Source GitHub Repositories for Building Advanced AI Agents & Web Automation Tools! Modern \u2026\"  \ud83d\udd25 10 Open-Source GitHub Repositories for Building Advanced AI Agents & Web Automation Tools!",
+        "command": "git clone https://x.com/NainsiDwiv50980/status/2136463795656794315.git\ncd nainsi dwivedi on x: \"\ud83d\udd25 10 open-sou\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-26-slot-1",
+    "title": "Your entire tech stack is completely obsolete right now and you are wasting hours.",
+    "date": "December 26, 2026",
+    "date_slug": "2026-12-26",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798225093/slot_1_daily_reel_opt.mp4",
+    "summary": "Your entire tech stack is completely obsolete right now and you are wasting hours.",
+    "voiceover_script": "Your entire tech stack is completely obsolete right now and you are wasting hours. Open source AI just unlocked infinite free developer power instantly. Top 10 AI Agents Changing How Devel delivers ten free open source frameworks replacing expensive paid software subscriptions. Moiz Patel Halal business on Inst runs your entire automated AI company using just one single terminal command. n8n Werk Fresh Weights launches an open source agent workspace featuring native worktree threads and live code diagrams. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Top 10 Ai Agents Changing How Devel",
+        "url": "https://www.youtube.com/watch?v=PZ_bPiJP-AE",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026) These 10 free, open-source AI tools and developer frameworks can replace expensive paid software subscriptions for coding, automation, workflow",
+        "command": "git clone https://www.youtube.com/watch?v=PZ_bPiJP-AE.git\ncd top 10 ai agents changing how devel\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Moiz Patel | Halal Business On Inst",
+        "url": "https://www.instagram.com/reel6/reel/DhVSxS3Kv4v",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "# Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"  What if you could run an entire AI-powered company with just ONE comman",
+        "command": "git clone https://www.instagram.com/reel6/reel/DhVSxS3Kv4v.git\ncd moiz patel | halal business on inst\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "N8N Werk | Fresh Weights",
+        "url": "https://freshweights.com/launch/n8n-werk-open-source-agent-workspace-with-its-own-harness-any-model/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "n8n Werk | Fresh Weights  # n8n Werk: open-source agent workspace with its own harness, any model provider  Apache-2.0 desktop workspace from n8n Labs: worktree threads, in-thread diagrams and prototypes, structured code",
+        "command": "git clone https://freshweights.com/launch/n8n-werk-open-source-agent-workspace-with-its-own-harness-any-model/.git\ncd n8n werk | fresh weights\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-25-slot-2",
     "title": "Stop paying insane monthly SaaS subscriptions when free open-source AI builds this instantly.",
     "date": "December 25, 2026",

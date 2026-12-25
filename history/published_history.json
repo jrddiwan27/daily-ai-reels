@@ -7038,5 +7038,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-25T18:58:43.403065+00:00",
+    "date_ist": "2026-12-26 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b2ebce16a8dfd2bf7e4cbeb",
+    "channel_results": {
+      "instagram": "6b2ebce16a8dfd2bf7e4cbeb",
+      "youtube": "6b2ebce21190b2fe84b46be6",
+      "twitter": "6b2ebce31190b2fe84b46bf9",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798225093/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026)",
+        "name": "Top 10 AI Agents Changing How Devel",
+        "description": "# Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026) These 10 free, open-source AI tools and developer frameworks can replace expensive paid software subscriptions for coding, automation, workflow",
+        "url": "https://www.youtube.com/watch?v=PZ_bPiJP-AE",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"",
+        "name": "Moiz Patel | Halal business on Inst",
+        "description": "# Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"  What if you could run an entire AI-powered company with just ONE comman",
+        "url": "https://www.instagram.com/reel6/reel/DhVSxS3Kv4v",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "n8n Werk | Fresh Weights",
+        "name": "n8n Werk | Fresh Weights",
+        "description": "n8n Werk | Fresh Weights  # n8n Werk: open-source agent workspace with its own harness, any model provider  Apache-2.0 desktop workspace from n8n Labs: worktree threads, in-thread diagrams and prototypes, structured code",
+        "url": "https://freshweights.com/launch/n8n-werk-open-source-agent-workspace-with-its-own-harness-any-model/",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-25T19:02:11.701771+00:00",
+    "date_ist": "2026-12-26 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b2ebdb19150bd720a5c8916",
+    "channel_results": {
+      "instagram": "6b2ebdb19150bd720a5c8916",
+      "youtube": null,
+      "twitter": "6b2ebdb36a8dfd2bf7e523d3",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798225302/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026)",
+        "name": "Top 10 AI Agents Changing How Devel",
+        "description": "# Top 10 AI Agents Changing How Developers Code - Top 10 GitHub Repos (2026) These 10 free, open-source AI tools and developer frameworks can replace expensive paid software subscriptions for coding, automation, workflow",
+        "url": "https://www.youtube.com/watch?v=PZ_bPiJP-AE",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"",
+        "name": "Moiz Patel | Halal business on Inst",
+        "description": "# Moiz Patel | Halal business on Instagram: \"What if you could run an entire AI-powered company with just ONE command? \ud83e\udd2f Meet Paperclip AI \u2014 an o\u2026\"  What if you could run an entire AI-powered company with just ONE comman",
+        "url": "https://www.instagram.com/reel6/reel/DhVSxS3Kv4v",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Nainsi Dwivedi on X: \"\ud83d\udd25 10 Open-Source GitHub Repositories for Building Advanced AI Agents & Web Automation Tools! Modern \u2026\"",
+        "name": "Nainsi Dwivedi on X: \"\ud83d\udd25 10 Open-Sou",
+        "description": "# Nainsi Dwivedi on X: \"\ud83d\udd25 10 Open-Source GitHub Repositories for Building Advanced AI Agents & Web Automation Tools! Modern \u2026\"  \ud83d\udd25 10 Open-Source GitHub Repositories for Building Advanced AI Agents & Web Automation Tools!",
+        "url": "https://x.com/NainsiDwiv50980/status/2136463795656794315",
+        "source": "Tavily (Real-Time)"
+      }
+    ]
   }
 ]
