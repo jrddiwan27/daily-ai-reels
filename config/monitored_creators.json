@@ -1,0 +1,44 @@
+{
+  "creators": [
+    {
+      "name": "Nate Herk",
+      "handle": "@nateherk",
+      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "subscribers": "1.16M",
+      "niche": "AI Automation, n8n & Autonomous Agents",
+      "preferred_archetype": "eli5_dialogue"
+    },
+    {
+      "name": "Cole Medin",
+      "handle": "@ColeMedin",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "subscribers": "234K",
+      "niche": "AI Coding Agents, MCP & Claude Code",
+      "preferred_archetype": "sketch_paradox"
+    },
+    {
+      "name": "IndyDevDan",
+      "handle": "@indydevdan",
+      "channel_id": "UC_x36zCEGilGpB1m-V4gmjg",
+      "subscribers": "156K",
+      "niche": "Agentic Engineering & Multi-Agent Architecture",
+      "preferred_archetype": "eli5_dialogue"
+    },
+    {
+      "name": "Matthew Berman",
+      "handle": "@matthew_berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "subscribers": "648K",
+      "niche": "AI Tools, Open-Weight Models & Fast Breakdowns",
+      "preferred_archetype": "sketch_paradox"
+    },
+    {
+      "name": "Varun Mayya",
+      "handle": "@VarunMayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "subscribers": "1.19M",
+      "niche": "Practical AI Workflows & Viral Tech Explainers",
+      "preferred_archetype": "eli5_dialogue"
+    }
+  ]
+}

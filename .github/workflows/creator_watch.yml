@@ -1,0 +1,110 @@
+name: Creator Watch 3D Upgrade Pipeline
+
+on:
+  schedule:
+    # Check 5 fast-growing AI creators every 4 hours for new uploads
+    - cron: '15 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run full detection, transcript extraction & 3D rebuild without Buffer upload'
+        type: boolean
+        default: false
+      creator:
+        description: 'Optional creator filter (e.g. Nate Herk, Cole Medin, IndyDevDan, Matthew Berman, Varun Mayya)'
+        type: string
+        default: ''
+      archetype:
+        description: 'Force visual style (optional: eli5_dialogue, sketch_paradox)'
+        type: string
+        default: ''
+
+jobs:
+  watch-and-upgrade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install FFmpeg & Audio Libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libsndfile1
+
+      - name: Cache Kokoro & Whisper Models
+        uses: actions/cache@v4
+        with:
+          path: |
+            assets/kokoro
+            ~/.cache/huggingface
+          key: jds-models-${{ runner.os }}-kokoro-whisper-v1
+
+      - name: Install Python & Three.js Dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Poll 5 Creators & Rebuild New Video in 3D
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+          BUFFER_CHANNEL_IG: ${{ secrets.BUFFER_CHANNEL_IG }}
+          BUFFER_CHANNEL_YT: ${{ secrets.BUFFER_CHANNEL_YT }}
+          BUFFER_CHANNEL_TW: ${{ secrets.BUFFER_CHANNEL_TW }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          MAX_CREATOR_REELS_PER_DAY: "1"
+          RENDER_WIDTH: "1080"
+          RENDER_HEIGHT: "1920"
+          CREATOR_FILTER: ${{ github.event.inputs.creator || '' }}
+          FORCE_ARCHETYPE: ${{ github.event.inputs.archetype || '' }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python scripts/watch_creators.py --dry-run
+          else
+            python scripts/watch_creators.py
+          fi
+
+      - name: Upload 3D Preview Artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jds-creator-upgrade-output
+          path: |
+            out/*.mp4
+            out/boss_review/contact_sheet.jpg
+          retention-days: 7
+
+      - name: Commit Creator Watch State & History
+        if: github.event.inputs.dry_run != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add history/creator_watch_state.json history/published_history.json docs/posts_data.json || true
+          git commit -m "chore: record creator watch upgrade [skip ci]" || echo "No state changes to commit"
+          git pull --rebase origin main || true
+          git push origin main || echo "State push completed"

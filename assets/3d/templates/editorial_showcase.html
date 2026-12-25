@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Editorial Motion + 3D Showcase — JDS</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../../../node_modules/three/build/three.module.js",
+        "three/addons/": "../../../node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    @font-face { font-family: 'GeistLocal'; src: url('../fonts/Geist-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    @font-face { font-family: 'JetBrainsMonoLocal'; src: url('../fonts/JetBrainsMono.woff2') format('woff2'); font-weight: 100 900; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #F4F5F8;
+      font-family: 'GeistLocal', -apple-system, sans-serif;
+    }
+    #canvas-wrap {
+      position: relative;
+      width: var(--w, 1080px);
+      height: var(--h, 1920px);
+      overflow: hidden;
+      background: #F5F6FA;
+    }
+    #canvas-wrap.theme-dark {
+      background: #0B101B;
+    }
+    #webgl {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 1;
+    }
+    #grid-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background-image: radial-gradient(circle, rgba(15, 23, 42, 0.11) calc(2.2px * var(--s, 0.5)), transparent calc(2.2px * var(--s, 0.5)));
+      background-size: calc(46px * var(--s, 0.5)) calc(46px * var(--s, 0.5));
+    }
+    #canvas-wrap.theme-dark #grid-overlay {
+      background-image: radial-gradient(circle, rgba(255, 255, 255, 0.08) calc(2.2px * var(--s, 0.5)), transparent calc(2.2px * var(--s, 0.5)));
+    }
+    #ambient-glow {
+      position: absolute;
+      left: 50%;
+      top: 46%;
+      width: calc(1650px * var(--s, 0.5));
+      height: calc(1650px * var(--s, 0.5));
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      z-index: 2;
+      pointer-events: none;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.16) 0%, rgba(16, 185, 129, 0) 68%);
+    }
+    #canvas-wrap.theme-dark #ambient-glow {
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.24) 0%, rgba(56, 189, 248, 0.08) 45%, rgba(0, 0, 0, 0) 72%);
+    }
+
+    #hud {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Brand pill top */
+    #top-brand {
+      position: absolute;
+      top: calc(96px * var(--s, 0.5));
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: calc(18px * var(--s, 0.5));
+      padding: calc(14px * var(--s, 0.5)) calc(34px * var(--s, 0.5));
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.92);
+      border: calc(2px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 calc(14px * var(--s, 0.5)) calc(36px * var(--s, 0.5)) rgba(2, 6, 23, 0.22);
+      color: #F8FAFC;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(26px * var(--s, 0.5));
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    #canvas-wrap.theme-dark #top-brand {
+      background: rgba(24, 34, 56, 0.94);
+      border-color: rgba(52, 211, 153, 0.35);
+    }
+    .brand-dot {
+      width: calc(18px * var(--s, 0.5));
+      height: calc(18px * var(--s, 0.5));
+      border-radius: 50%;
+      background: #10B981;
+      box-shadow: 0 0 calc(14px * var(--s, 0.5)) #10B981;
+    }
+
+    /* Big Kinetic Top Headline */
+    #act-headline {
+      position: absolute;
+      top: calc(210px * var(--s, 0.5));
+      left: calc(100px * var(--s, 0.5));
+      right: calc(100px * var(--s, 0.5));
+      text-align: center;
+      font-size: calc(106px * var(--s, 0.5));
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #0F172A;
+    }
+    #canvas-wrap.theme-dark #act-headline {
+      color: #F8FAFC;
+    }
+    #act-headline .hl-accent {
+      color: #059669;
+      text-decoration: underline;
+      text-decoration-thickness: calc(9px * var(--s, 0.5));
+      text-underline-offset: calc(14px * var(--s, 0.5));
+    }
+    #canvas-wrap.theme-dark #act-headline .hl-accent {
+      color: #34D399;
+    }
+
+    /* Center 3D-tilted Stage Card Container */
+    #stage-wrap {
+      position: absolute;
+      top: calc(490px * var(--s, 0.5));
+      left: calc(96px * var(--s, 0.5));
+      right: calc(96px * var(--s, 0.5));
+      height: calc(1960px * var(--s, 0.5));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      perspective: calc(2200px * var(--s, 0.5));
+    }
+
+    /* Shared UI window/card styling */
+    .mac-win {
+      width: 100%;
+      background: #0F1420;
+      border-radius: calc(36px * var(--s, 0.5));
+      border: calc(3px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 calc(45px * var(--s, 0.5)) calc(110px * var(--s, 0.5)) rgba(2, 6, 23, 0.36);
+      overflow: hidden;
+    }
+    .mac-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: calc(26px * var(--s, 0.5)) calc(34px * var(--s, 0.5));
+      background: #171D2B;
+      border-bottom: calc(2px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.08);
+    }
+    .mac-dots { display: flex; gap: calc(12px * var(--s, 0.5)); }
+    .mac-dots span { width: calc(20px * var(--s, 0.5)); height: calc(20px * var(--s, 0.5)); border-radius: 50%; }
+    .mac-title {
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(28px * var(--s, 0.5));
+      color: #94A3B8;
+      font-weight: 700;
+    }
+    .mac-badge {
+      padding: calc(8px * var(--s, 0.5)) calc(20px * var(--s, 0.5));
+      border-radius: calc(12px * var(--s, 0.5));
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(24px * var(--s, 0.5));
+      font-weight: 800;
+      background: rgba(239, 68, 68, 0.18);
+      color: #FCA5A5;
+      border: calc(2px * var(--s, 0.5)) solid rgba(239, 68, 68, 0.4);
+    }
+    .code-body {
+      padding: calc(48px * var(--s, 0.5)) calc(46px * var(--s, 0.5));
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(39px * var(--s, 0.5));
+      line-height: 1.72;
+      color: #E2E8F0;
+    }
+    .code-line { display: flex; gap: calc(24px * var(--s, 0.5)); margin-bottom: calc(18px * var(--s, 0.5)); align-items: baseline; }
+    .ln { color: #475569; min-width: calc(56px * var(--s, 0.5)); text-align: right; }
+
+    /* Editorial Research / Report Card (Varun/Berman proof card) */
+    .report-card {
+      width: 100%;
+      background: #FFFFFF;
+      border-radius: calc(40px * var(--s, 0.5));
+      padding: calc(78px * var(--s, 0.5)) calc(68px * var(--s, 0.5));
+      border: calc(3px * var(--s, 0.5)) solid #CBD5E1;
+      box-shadow: 0 calc(40px * var(--s, 0.5)) calc(95px * var(--s, 0.5)) rgba(15, 23, 42, 0.14);
+      color: #0F172A;
+    }
+    .report-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: calc(26px * var(--s, 0.5));
+      margin-bottom: calc(32px * var(--s, 0.5));
+      border-bottom: calc(3px * var(--s, 0.5)) solid #0F172A;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(28px * var(--s, 0.5));
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #334155;
+    }
+    .report-title {
+      font-size: calc(70px * var(--s, 0.5));
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: calc(44px * var(--s, 0.5));
+      letter-spacing: -0.025em;
+    }
+    .report-quote {
+      font-size: calc(50px * var(--s, 0.5));
+      line-height: 1.52;
+      color: #1E293B;
+      font-weight: 500;
+    }
+    .marker-hl {
+      background: linear-gradient(90deg, #FDE047 var(--hl, 0%), rgba(253, 224, 71, 0) var(--hl, 0%));
+      padding: calc(4px * var(--s, 0.5)) calc(8px * var(--s, 0.5));
+      border-radius: calc(8px * var(--s, 0.5));
+      font-weight: 800;
+      color: #0F172A;
+    }
+
+    /* Floating toast chips */
+    .toast-row {
+      display: flex;
+      gap: calc(24px * var(--s, 0.5));
+      margin-top: calc(38px * var(--s, 0.5));
+      width: 100%;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .toast-pill {
+      padding: calc(20px * var(--s, 0.5)) calc(34px * var(--s, 0.5));
+      border-radius: calc(24px * var(--s, 0.5));
+      font-size: calc(32px * var(--s, 0.5));
+      font-weight: 800;
+      background: #FFFFFF;
+      color: #0F172A;
+      border: calc(3px * var(--s, 0.5)) solid #E2E8F0;
+      box-shadow: 0 calc(20px * var(--s, 0.5)) calc(44px * var(--s, 0.5)) rgba(2, 6, 23, 0.14);
+    }
+    #canvas-wrap.theme-dark .toast-pill {
+      background: #161E2E;
+      color: #F8FAFC;
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    /* Conflict Pill Stack (Berman style) */
+    .conflict-stack {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: calc(28px * var(--s, 0.5));
+    }
+    .rule-pill {
+      padding: calc(46px * var(--s, 0.5)) calc(48px * var(--s, 0.5));
+      border-radius: calc(30px * var(--s, 0.5));
+      background: #141C2E;
+      border: calc(3px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: calc(20px * var(--s, 0.5));
+      box-shadow: 0 calc(24px * var(--s, 0.5)) calc(60px * var(--s, 0.5)) rgba(0, 0, 0, 0.45);
+    }
+    .rule-pill.bad { border-color: rgba(248, 113, 113, 0.65); background: rgba(127, 29, 29, 0.36); }
+    .rule-pill.good { border-color: rgba(52, 211, 153, 0.80); background: rgba(6, 78, 59, 0.48); }
+    .rule-txt { font-size: calc(44px * var(--s, 0.5)); font-weight: 800; color: #F8FAFC; line-height: 1.25; }
+    .rule-tag {
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(26px * var(--s, 0.5));
+      font-weight: 800;
+      padding: calc(10px * var(--s, 0.5)) calc(22px * var(--s, 0.5));
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Animated Comparison Bar Chart (Varun style) */
+    .chart-card {
+      width: 100%;
+      background: #FFFFFF;
+      border-radius: calc(38px * var(--s, 0.5));
+      padding: calc(58px * var(--s, 0.5));
+      border: calc(3px * var(--s, 0.5)) solid #E2E8F0;
+      box-shadow: 0 calc(36px * var(--s, 0.5)) calc(90px * var(--s, 0.5)) rgba(15, 23, 42, 0.14);
+      color: #0F172A;
+    }
+    .chart-bars {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-end;
+      height: calc(880px * var(--s, 0.5));
+      padding-top: calc(70px * var(--s, 0.5));
+      border-bottom: calc(4px * var(--s, 0.5)) solid #CBD5E1;
+      margin-bottom: calc(34px * var(--s, 0.5));
+      background-image: linear-gradient(to top, rgba(148, 163, 184, 0.18) 1px, transparent 1px);
+      background-size: 100% 25%;
+    }
+    .bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      width: 40%;
+      height: 100%;
+    }
+    .bar-val {
+      font-size: calc(64px * var(--s, 0.5));
+      font-weight: 900;
+      margin-bottom: calc(18px * var(--s, 0.5));
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+    .bar-fill {
+      width: 100%;
+      border-radius: calc(24px * var(--s, 0.5)) calc(24px * var(--s, 0.5)) 0 0;
+    }
+    .bar-labels {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      font-size: calc(36px * var(--s, 0.5));
+      font-weight: 800;
+      color: #334155;
+    }
+
+    /* Steps Checklist Card */
+    .step-item {
+      width: 100%;
+      background: #FFFFFF;
+      border: calc(3px * var(--s, 0.5)) solid #E2E8F0;
+      border-radius: calc(30px * var(--s, 0.5));
+      padding: calc(38px * var(--s, 0.5)) calc(42px * var(--s, 0.5));
+      display: flex;
+      align-items: center;
+      gap: calc(28px * var(--s, 0.5));
+      box-shadow: 0 calc(20px * var(--s, 0.5)) calc(50px * var(--s, 0.5)) rgba(15, 23, 42, 0.08);
+    }
+    .step-item.active {
+      border-color: #10B981;
+      background: #ECFDF5;
+    }
+    .step-num {
+      width: calc(74px * var(--s, 0.5));
+      height: calc(74px * var(--s, 0.5));
+      border-radius: calc(20px * var(--s, 0.5));
+      background: #0F172A;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(34px * var(--s, 0.5));
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .step-item.active .step-num {
+      background: #059669;
+    }
+    .step-title { font-size: calc(40px * var(--s, 0.5)); font-weight: 800; color: #0F172A; }
+    .step-sub { font-size: calc(30px * var(--s, 0.5)); font-weight: 600; color: #475569; margin-top: calc(6px * var(--s, 0.5)); }
+
+    /* Signature Final CTA Card (@Ripping style) */
+    .cta-hero-card {
+      width: 100%;
+      background: linear-gradient(155deg, #101827 0%, #090D16 100%);
+      border: calc(3px * var(--s, 0.5)) solid rgba(16, 185, 129, 0.55);
+      border-radius: calc(42px * var(--s, 0.5));
+      padding: calc(72px * var(--s, 0.5)) calc(56px * var(--s, 0.5));
+      text-align: center;
+      box-shadow: 0 calc(40px * var(--s, 0.5)) calc(120px * var(--s, 0.5)) rgba(16, 185, 129, 0.22);
+    }
+    .cta-chip {
+      display: inline-block;
+      margin: calc(36px * var(--s, 0.5)) auto;
+      padding: calc(30px * var(--s, 0.5)) calc(62px * var(--s, 0.5));
+      border-radius: calc(28px * var(--s, 0.5));
+      background: #10B981;
+      color: #042F2E;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(62px * var(--s, 0.5));
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      box-shadow: 0 calc(16px * var(--s, 0.5)) calc(46px * var(--s, 0.5)) rgba(16, 185, 129, 0.45);
+    }
+
+    /* Kinetic Bottom Captions cleanly separated */
+    #caption-mount {
+      position: absolute;
+      left: calc(100px * var(--s, 0.5));
+      right: calc(100px * var(--s, 0.5));
+      bottom: calc(250px * var(--s, 0.5));
+      display: flex;
+      justify-content: center;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-wrap">
+    <canvas id="webgl"></canvas>
+    <div id="grid-overlay"></div>
+    <div id="ambient-glow"></div>
+    <div id="hud">
+      <div id="top-brand"><span class="brand-dot"></span><span id="brand-txt">@jayant.digitalstudio</span></div>
+      <div id="act-headline"></div>
+      <div id="stage-wrap"></div>
+      <div id="caption-mount"></div>
+    </div>
+  </div>
+
+  <script src="../shared/kinetic_hud.js"></script>
+  <script type="module">
+    import * as THREE from 'three';
+
+    const params = new URLSearchParams(location.search);
+    const [TL, CFG] = await Promise.all([
+      fetch(params.get('tl') || '../../timeline.json').then((r) => r.json()),
+      fetch(params.get('cfg') || '../../scene_config.json').then((r) => r.json()),
+    ]);
+
+    const W = CFG.width || TL.width || 1080;
+    const H = CFG.height || TL.height || 1920;
+    const S = W / 2160;
+    const wrap = document.getElementById('canvas-wrap');
+    wrap.style.setProperty('--w', W + 'px');
+    wrap.style.setProperty('--h', H + 'px');
+    wrap.style.setProperty('--s', String(S));
+
+    const accentHex = CFG.accent_hex || '#10B981';
+    document.getElementById('brand-txt').textContent = CFG.top_badge || '@jayant.digitalstudio';
+
+    // Subtle 3D Particle Depth Engine behind crisp editorial cards
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('webgl'), antialias: true, alpha: true });
+    renderer.setSize(W, H, false);
+    renderer.setPixelRatio(1);
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(50, W / H, 0.1, 100);
+    camera.position.set(0, 0, 18);
+
+    const P_COUNT = 220;
+    const pos = new Float32Array(P_COUNT * 3);
+    const basePos = [];
+    for (let i = 0; i < P_COUNT; i++) {
+      // Deterministic Halton-like distribution (zero flicker)
+      const a = ((i * 73) % 199) / 199 - 0.5;
+      const b = ((i * 137) % 211) / 211 - 0.5;
+      const c = ((i * 41) % 173) / 173 - 0.5;
+      const x = a * 22, y = b * 36, z = c * 14 - 4;
+      pos[i * 3] = x; pos[i * 3 + 1] = y; pos[i * 3 + 2] = z;
+      basePos.push([x, y, z]);
+    }
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const pMat = new THREE.PointsMaterial({ color: accentHex, size: 0.22, transparent: true, opacity: 0.35 });
+    const points = new THREE.Points(pGeo, pMat);
+    scene.add(points);
+
+    // Subtle 3D wireframe halo ring kept tilted so it never slices vertically across cards
+    const ringGeo = new THREE.TorusGeometry(6.8, 0.04, 16, 90);
+    const ringMat = new THREE.MeshBasicMaterial({ color: accentHex, transparent: true, opacity: 0.09 });
+    const ring = new THREE.Mesh(ringGeo, ringMat);
+    ring.position.set(0, 0.4, -2);
+    scene.add(ring);
+
+    const clamp = (x, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, x));
+    const easeOut = (t) => 1 - Math.pow(1 - clamp(t), 3);
+
+    const META = CFG || {};
+    const beats = TL.beats || [];
+    const esc = (s) => String(s || '').replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+
+    const TERM = META.terminal || {
+      filename: 'CLAUDE.md',
+      status: '480 LINES · CONFLICT',
+      lines: [
+        '## Style Rules',
+        '- Always keep output brief',
+        '- Give exhaustive detail',
+        '- Read 5 docs before edits',
+        '- Verify output every turn',
+      ],
+      toasts: ['Token Bloat: +3.2K', 'Conflicting Rules!'],
+    };
+    const PROOF = META.proof_card || {
+      source: 'ENGINEERING REPORT',
+      date: 'DEC 2026',
+      title: 'Team deleted 80% of system rules',
+      before_txt: 'For frontier models, coding teams stripped ',
+      highlight_txt: 'over 80% of fixed prompt rules with zero quality drop',
+      after_txt: ' — moving verification from prompts to native loops.',
+    };
+    const CONF = META.conflict_card || {
+      headline_prefix: 'Why giant prompts',
+      headline_accent: 'quietly break',
+      bad_rules: [
+        { text: '"Keep answers short"', tag: 'RULE #12' },
+        { text: '"Explain every detail"', tag: 'RULE #84 · CLASH' },
+        { text: '"Read 5 docs every edit"', tag: 'WASTES TOKENS' },
+      ],
+      good_rule: { text: '1 Clear Goal + Automated Tests', tag: 'CLEAN RUN' },
+    };
+    const METRIC = META.metric_card || {
+      headline_prefix: 'Fewer rules,',
+      headline_accent: 'same accuracy',
+      title: 'PROMPT SIZE VS CODING BENCHMARK',
+      bar_1: { label: 'Before (Bloated)', value: 100, display: '100%', color: '#EF4444' },
+      bar_2: { label: 'After (-80% Rules)', value: 20, display: '20%', color: '#10B981' },
+      badges: ['80% Smaller Context', 'Accuracy Held 100%'],
+    };
+    const AB = META.ab_card || {
+      headline_prefix: 'Stop',
+      headline_accent: 'micromanaging',
+      bad_title: 'OLD WAY (FRAGILE)',
+      bad_lines: ['Before editing read 5 files', 'Always check syntax twice', 'Never miss edge cases'],
+      good_title: 'NEW WAY (FRONTIER)',
+      good_lines: ['Goal: Ship working migration', 'Check: Run pytest + linter'],
+    };
+    const STEPS = META.steps_card || {
+      headline_prefix: 'The Prompt',
+      headline_accent: 'Diet Checklist',
+      steps: [
+        { title: 'Delete redundant self-checks', sub: 'Frontier models verify natively' },
+        { title: 'Keep only project-specific rules', sub: 'Architecture & hard constraints only' },
+        { title: 'Test smaller models explicitly', sub: 'Small weights still need step scripts' },
+      ],
+    };
+    const CTA = {
+      headline_prefix: META.cta_kicker || 'Want the checklist?',
+      headline_accent: `Comment ${META.cta_keyword || 'PROMPT'}`,
+      keyword: META.cta_keyword || 'PROMPT',
+      sub: META.cta_sub || 'Follow @jayant.digitalstudio · Daily Tech Teardowns',
+    };
+
+    const headlineEl = document.getElementById('act-headline');
+    const stageEl = document.getElementById('stage-wrap');
+    let lastRenderKey = '';
+
+    function renderAct(actIdx, p, t) {
+      const isDark = (actIdx === 2 || actIdx === 4 || actIdx === 6);
+      wrap.classList.toggle('theme-dark', isDark);
+      scene.background = null;
+      pMat.opacity = isDark ? 0.38 : 0.20;
+      ringMat.opacity = isDark ? 0.11 : 0.07;
+
+      const tiltX = Math.sin(t * 0.9) * 2.0;
+      const tiltY = Math.cos(t * 0.7) * 2.6;
+      const popScale = 0.96 + 0.04 * easeOut(Math.min(1, p * 5.0));
+      const trStyle = `transform: rotateX(${tiltX.toFixed(2)}deg) rotateY(${tiltY.toFixed(2)}deg) scale(${popScale.toFixed(4)});`;
+
+      if (actIdx === 0) {
+        headlineEl.innerHTML = `${esc(META.hook_prefix || '80% of Rules')} <span class="hl-accent">${esc(META.hook_accent || 'Deleted')}</span>`;
+        const visLines = Math.max(2, Math.min((TERM.lines || []).length, Math.ceil(easeOut(p * 2.0 + 0.25) * (TERM.lines || []).length)));
+        const linesHtml = (TERM.lines || []).slice(0, visLines).map((ln, idx) =>
+          `<div class="code-line"><span class="ln">${idx + 1}</span><span style="color:${idx % 2 === 0 ? '#7DD3FC' : '#34D399'}">${esc(ln)}</span></div>`
+        ).join('');
+        const toastsHtml = (TERM.toasts || []).map((ts, ti) => {
+          const op = easeOut(clamp((p + 0.15 - ti * 0.10) * 4.0));
+          return `<div class="toast-pill" style="opacity:${op.toFixed(2)};transform:translateY(${((1-op)*14).toFixed(1)}px)">${esc(ts)}</div>`;
+        }).join('');
+        stageEl.innerHTML = `
+          <div class="mac-win" style="${trStyle}">
+            <div class="mac-bar">
+              <div class="mac-dots"><span style="background:#EF4444"></span><span style="background:#F59E0B"></span><span style="background:#10B981"></span></div>
+              <div class="mac-title">${esc(TERM.filename)}</div>
+              <div class="mac-badge">${esc(TERM.status)}</div>
+            </div>
+            <div class="code-body">${linesHtml}</div>
+          </div>
+          <div class="toast-row">${toastsHtml}</div>
+        `;
+      } else if (actIdx === 1) {
+        headlineEl.innerHTML = `${esc(META.proof_prefix || 'The crazy')} <span class="hl-accent">${esc(META.proof_accent || 'proof')}</span>`;
+        const hlPct = Math.round(easeOut(clamp(p * 1.8 + 0.2)) * 100);
+        stageEl.innerHTML = `
+          <div class="report-card" style="${trStyle}">
+            <div class="report-meta">
+              <span>${esc(PROOF.source)}</span>
+              <span>${esc(PROOF.date)}</span>
+            </div>
+            <div class="report-title">${esc(PROOF.title)}</div>
+            <div class="report-quote">
+              ${esc(PROOF.before_txt)}
+              <span class="marker-hl" style="--hl:${hlPct}%">${esc(PROOF.highlight_txt)}</span>
+              ${esc(PROOF.after_txt)}
+            </div>
+          </div>
+        `;
+      } else if (actIdx === 2) {
+        headlineEl.innerHTML = `${esc(CONF.headline_prefix)} <span class="hl-accent">${esc(CONF.headline_accent)}</span>`;
+        const bads = (CONF.bad_rules || []).map((r, ri) => {
+          const op = easeOut(clamp((p + 0.22 - ri * 0.12) * 3.8));
+          return `
+            <div class="rule-pill bad" style="opacity:${op.toFixed(2)};transform:translateX(${((1-op)*-24).toFixed(1)}px)">
+              <span class="rule-txt">✕ ${esc(r.text)}</span>
+              <span class="rule-tag" style="background:rgba(239,68,68,0.28);color:#FCA5A5">${esc(r.tag)}</span>
+            </div>
+          `;
+        }).join('');
+        const goodOp = easeOut(clamp((p + 0.05) * 2.8));
+        const g = CONF.good_rule || {};
+        stageEl.innerHTML = `
+          <div class="conflict-stack" style="${trStyle}">
+            ${bads}
+            <div style="text-align:center;font-family:'JetBrainsMonoLocal',monospace;font-size:calc(28px * var(--s,0.5));font-weight:800;color:#64748B;letter-spacing:0.14em;opacity:${goodOp.toFixed(2)}">↓ THE FIX</div>
+            <div class="rule-pill good" style="opacity:${goodOp.toFixed(2)};transform:scale(${(0.95 + 0.05 * goodOp).toFixed(3)})">
+              <span class="rule-txt">✓ ${esc(g.text)}</span>
+              <span class="rule-tag" style="background:rgba(16,185,129,0.28);color:#6EE7B7">${esc(g.tag)}</span>
+            </div>
+          </div>
+        `;
+      } else if (actIdx === 3) {
+        headlineEl.innerHTML = `${esc(METRIC.headline_prefix)} <span class="hl-accent">${esc(METRIC.headline_accent)}</span>`;
+        const grow = easeOut(clamp(p * 1.8 + 0.35));
+        const b1 = METRIC.bar_1 || { label: 'Before', value: 100, display: '100%', color: '#EF4444' };
+        const b2 = METRIC.bar_2 || { label: 'After', value: 20, display: '20%', color: '#10B981' };
+        const h1 = Math.max(16, Math.round(clamp(b1.value, 5, 100) * grow));
+        const h2 = Math.max(16, Math.round(clamp(b2.value, 5, 100) * grow));
+        const badges = (METRIC.badges || []).map((bg, bi) => {
+          const op = easeOut(clamp((p + 0.15 - bi * 0.10) * 3.5));
+          return `<div class="toast-pill" style="opacity:${op.toFixed(2)}">${esc(bg)}</div>`;
+        }).join('');
+        stageEl.innerHTML = `
+          <div class="chart-card" style="${trStyle}">
+            <div style="font-family:'JetBrainsMonoLocal',monospace;font-size:calc(28px * var(--s,0.5));font-weight:800;color:#64748B;letter-spacing:0.08em;margin-bottom:calc(18px * var(--s,0.5))">${esc(METRIC.title)}</div>
+            <div class="chart-bars">
+              <div class="bar-col">
+                <div class="bar-val" style="color:${esc(b1.color)}">${esc(b1.display)}</div>
+                <div class="bar-fill" style="height:${h1}%;background:${esc(b1.color)};"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar-val" style="color:${esc(b2.color)}">${esc(b2.display)}</div>
+                <div class="bar-fill" style="height:${h2}%;background:${esc(b2.color)};"></div>
+              </div>
+            </div>
+            <div class="bar-labels">
+              <span style="width:44%">${esc(b1.label)}</span>
+              <span style="width:44%">${esc(b2.label)}</span>
+            </div>
+          </div>
+          <div class="toast-row">${badges}</div>
+        `;
+      } else if (actIdx === 4) {
+        headlineEl.innerHTML = `${esc(AB.headline_prefix)} <span class="hl-accent">${esc(AB.headline_accent)}</span>`;
+        const bLines = (AB.bad_lines || []).map((l) => `<div style="color:#FCA5A5;margin-top:calc(16px * var(--s,0.5));font-size:calc(40px * var(--s,0.5));font-weight:700">✕ ${esc(l)}</div>`).join('');
+        const gLines = (AB.good_lines || []).map((l) => `<div style="color:#6EE7B7;margin-top:calc(16px * var(--s,0.5));font-size:calc(40px * var(--s,0.5));font-weight:800">✓ ${esc(l)}</div>`).join('');
+        const gOp = easeOut(clamp((p + 0.12) * 3.2));
+        stageEl.innerHTML = `
+          <div class="conflict-stack" style="${trStyle}">
+            <div class="mac-win" style="border-color:rgba(248,113,113,0.55);opacity:0.95">
+              <div class="mac-bar"><span class="mac-title" style="color:#FCA5A5">${esc(AB.bad_title)}</span><span class="mac-badge">FRAGILE</span></div>
+              <div class="code-body" style="padding:calc(38px * var(--s,0.5)) calc(46px * var(--s,0.5))">${bLines}</div>
+            </div>
+            <div class="mac-win" style="border-color:rgba(16,185,129,0.75);opacity:${gOp.toFixed(2)};transform:translateY(${((1-gOp)*20).toFixed(1)}px)">
+              <div class="mac-bar" style="background:#064E3B"><span class="mac-title" style="color:#A7F3D0">${esc(AB.good_title)}</span><span class="mac-badge" style="background:rgba(16,185,129,0.25);color:#6EE7B7;border-color:#10B981">VERIFIED</span></div>
+              <div class="code-body" style="padding:calc(38px * var(--s,0.5)) calc(46px * var(--s,0.5))">${gLines}</div>
+            </div>
+          </div>
+        `;
+      } else if (actIdx === 5) {
+        headlineEl.innerHTML = `${esc(STEPS.headline_prefix)} <span class="hl-accent">${esc(STEPS.headline_accent)}</span>`;
+        const rows = (STEPS.steps || []).map((st, si) => {
+          const active = p >= (si * 0.25);
+          return `
+            <div class="step-item ${active ? 'active' : ''}" style="padding:calc(46px * var(--s,0.5)) calc(46px * var(--s,0.5))">
+              <div class="step-num">${active ? '✓' : '0' + (si + 1)}</div>
+              <div>
+                <div class="step-title" style="font-size:calc(44px * var(--s,0.5))">${esc(st.title)}</div>
+                <div class="step-sub" style="font-size:calc(34px * var(--s,0.5))">${esc(st.sub)}</div>
+              </div>
+            </div>
+          `;
+        }).join('');
+        stageEl.innerHTML = `<div class="conflict-stack" style="${trStyle}">${rows}</div>`;
+      } else {
+        headlineEl.innerHTML = `${esc(CTA.headline_prefix)} <span class="hl-accent">${esc(CTA.headline_accent)}</span>`;
+        const pulse = 1 + 0.03 * Math.sin(p * Math.PI * 3);
+        const deliverables = (STEPS.steps || []).slice(0, 3).map((st) =>
+          `<div class="toast-pill" style="background:#162033;color:#E2E8F0;border-color:rgba(52,211,153,0.35)">✓ ${esc(st.title)}</div>`
+        ).join('');
+        stageEl.innerHTML = `
+          <div class="cta-hero-card" style="${trStyle}">
+            <div style="font-family:'JetBrainsMonoLocal',monospace;font-size:calc(34px * var(--s,0.5));font-weight:800;color:#34D399;letter-spacing:0.12em">ARCHITECTURE BLUEPRINT READY</div>
+            <div class="cta-chip" style="transform:scale(${pulse.toFixed(4)})">Comment ${esc(CTA.keyword)}</div>
+            <div style="font-size:calc(42px * var(--s,0.5));font-weight:700;color:#CBD5E1;line-height:1.4;margin-bottom:calc(34px * var(--s,0.5))">${esc(CTA.sub)}</div>
+            <div class="toast-row" style="margin-top:0">${deliverables}</div>
+          </div>
+        `;
+      }
+    }
+
+    window.renderFrameAtTime = function (t) {
+      // Animate Three.js particles + ring deterministically
+      const posArr = pGeo.attributes.position.array;
+      for (let i = 0; i < P_COUNT; i++) {
+        posArr[i * 3] = basePos[i][0] + Math.sin(t * 0.6 + i) * 0.4;
+        posArr[i * 3 + 1] = basePos[i][1] + Math.cos(t * 0.5 + i * 0.3) * 0.5;
+      }
+      pGeo.attributes.position.needsUpdate = true;
+      ring.rotation.x = 0.65 + Math.sin(t * 0.5) * 0.22;
+      ring.rotation.y = 0.45 + Math.sin(t * 0.35) * 0.25;
+
+      // Determine active beat index
+      let curIdx = 0;
+      for (let i = 0; i < beats.length; i++) {
+        if (t >= beats[i].start) curIdx = i;
+      }
+      const cur = beats[curIdx] || { start: 0, end: 5 };
+      const localT = Math.max(0, t - cur.start);
+      const dur = Math.max(0.4, (cur.end || (cur.start + 4)) - cur.start);
+      const p = clamp(localT / dur);
+
+      // Map arbitrary beat count into the 7 editorial acts smoothly (final beat always -> act 6 CTA)
+      const actIdx = curIdx === Math.max(0, beats.length - 1) ? 6 : Math.min(5, curIdx);
+      renderAct(actIdx, p, t);
+      window.KineticHUD.render(document.getElementById('caption-mount'), TL, t, { accent: accentHex, uiScale: S });
+      renderer.render(scene, camera);
+    };
+
+    Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 2500))]).then(() => {
+      window.renderFrameAtTime(0);
+      window.__READY__ = true;
+    });
+  </script>
+</body>
+</html>

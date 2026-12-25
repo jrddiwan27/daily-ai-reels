@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Inside Tech 3D Engine — JDS</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../../../node_modules/three/build/three.module.js",
+        "three/addons/": "../../../node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    @font-face { font-family: 'GeistLocal'; src: url('../fonts/Geist-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    @font-face { font-family: 'JetBrainsMonoLocal'; src: url('../fonts/JetBrainsMono.woff2') format('woff2'); font-weight: 100 900; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #04070B;
+      font-family: 'GeistLocal', -apple-system, sans-serif;
+    }
+    #canvas-wrap {
+      position: relative;
+      width: var(--w, 1080px);
+      height: var(--h, 1920px);
+      overflow: hidden;
+    }
+    #webgl {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    #hud {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    #top-brand {
+      position: absolute;
+      top: calc(140px * var(--s, 0.5));
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: calc(20px * var(--s, 0.5));
+      padding: calc(18px * var(--s, 0.5)) calc(40px * var(--s, 0.5));
+      border-radius: 999px;
+      background: rgba(10, 14, 22, 0.76);
+      border: calc(2px * var(--s, 0.5)) solid var(--accent-border, rgba(0, 255, 170, 0.4));
+      backdrop-filter: blur(calc(18px * var(--s, 0.5)));
+      color: #F8FAFC;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(30px * var(--s, 0.5));
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+    }
+    #telemetry {
+      position: absolute;
+      top: calc(295px * var(--s, 0.5));
+      left: calc(96px * var(--s, 0.5));
+      padding: calc(16px * var(--s, 0.5)) calc(30px * var(--s, 0.5));
+      border-radius: calc(22px * var(--s, 0.5));
+      background: rgba(10, 14, 22, 0.68);
+      border: calc(2px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.14);
+      color: #94A3B8;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(28px * var(--s, 0.5));
+      font-weight: 700;
+    }
+    #caption-mount {
+      position: absolute;
+      left: calc(90px * var(--s, 0.5));
+      right: calc(90px * var(--s, 0.5));
+      top: calc(2680px * var(--s, 0.5));
+      display: flex;
+      justify-content: center;
+    }
+    #cta-card {
+      position: absolute;
+      top: calc(1760px * var(--s, 0.5));
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.85);
+      width: calc(1520px * var(--s, 0.5));
+      padding: calc(64px * var(--s, 0.5)) calc(74px * var(--s, 0.5));
+      border-radius: calc(54px * var(--s, 0.5));
+      background: rgba(10, 15, 24, 0.88);
+      border: calc(3px * var(--s, 0.5)) solid var(--accent, #00FFAA);
+      box-shadow: 0 calc(40px * var(--s, 0.5)) calc(140px * var(--s, 0.5)) rgba(0, 255, 170, 0.22);
+      backdrop-filter: blur(calc(24px * var(--s, 0.5)));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-wrap">
+    <canvas id="webgl"></canvas>
+    <div id="hud">
+      <div id="top-brand">
+        <span id="brand-dot" style="display:inline-block;width:calc(20px * var(--s, 0.5));height:calc(20px * var(--s, 0.5));border-radius:50%;background:#00FFAA;box-shadow:0 0 18px #00FFAA"></span>
+        <span id="top-brand-text">INSIDE AI · MECHANICS</span>
+      </div>
+      <div id="telemetry">STAGE <b id="stage-name" style="color:#00FFAA">01 // TRIGGER</b></div>
+      <div id="cta-card">
+        <div>
+          <div id="cta-kicker" style="font-family:'JetBrainsMonoLocal',monospace;font-size:calc(32px * var(--s, 0.5));font-weight:800;color:#00FFAA;letter-spacing:0.08em">GET THE ARCHITECTURE BREAKDOWN</div>
+          <div style="font-size:calc(70px * var(--s, 0.5));font-weight:900;color:#FFFFFF;margin-top:calc(12px * var(--s, 0.5))">Comment <span id="cta-keyword-pill" style="background:#00FFAA;color:#04100C;padding:calc(4px * var(--s, 0.5)) calc(28px * var(--s, 0.5));border-radius:calc(20px * var(--s, 0.5));font-family:'JetBrainsMonoLocal',monospace">STACK</span></div>
+          <div id="cta-sub" style="font-size:calc(38px * var(--s, 0.5));color:#94A3B8;margin-top:calc(14px * var(--s, 0.5))">@jayant.digitalstudio · Full breakdown in bio</div>
+        </div>
+        <div id="follow-pill" style="padding:calc(30px * var(--s, 0.5)) calc(52px * var(--s, 0.5));border-radius:calc(28px * var(--s, 0.5));background:#00FFAA;color:#04100C;font-size:calc(44px * var(--s, 0.5));font-weight:900;white-space:nowrap">Follow +</div>
+      </div>
+      <div id="caption-mount"></div>
+    </div>
+  </div>
+
+  <script src="../shared/kinetic_hud.js"></script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+    import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+    import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+    import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+    import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+    const params = new URLSearchParams(window.location.search);
+    const tlUrl = params.get('tl') || '../../timeline.json';
+    const cfgUrl = params.get('cfg') || '../../scene_config.json';
+
+    const [TL, CFG] = await Promise.all([
+      fetch(tlUrl).then((r) => r.json()),
+      fetch(cfgUrl).then((r) => r.json()).catch(() => ({}))
+    ]);
+
+    const W = CFG.width || TL.width || 1080;
+    const H = CFG.height || TL.height || 1920;
+    const S = W / 2160;
+    const USE_BLOOM = CFG.enable_bloom !== false;
+    const accentHexStr = CFG.accent_hex || '#00FFAA';
+    const accentNum = parseInt(accentHexStr.replace('#', ''), 16) || 0x00ffaa;
+    const secondaryNum = parseInt((CFG.secondary_hex || '#38BDF8').replace('#', ''), 16) || 0x38bdf8;
+
+    const rootStyle = document.documentElement.style;
+    rootStyle.setProperty('--w', `${W}px`);
+    rootStyle.setProperty('--h', `${H}px`);
+    rootStyle.setProperty('--s', `${S}`);
+    rootStyle.setProperty('--accent', accentHexStr);
+    document.body.style.width = `${W}px`;
+    document.body.style.height = `${H}px`;
+
+    // Populate HUD text cleanly from scene_config
+    document.getElementById('top-brand-text').textContent = CFG.top_badge || 'AI ARCHITECTURE · DEEP DIVE';
+    document.getElementById('brand-dot').style.background = accentHexStr;
+    document.getElementById('brand-dot').style.boxShadow = `0 0 18px ${accentHexStr}`;
+    document.getElementById('stage-name').style.color = accentHexStr;
+    document.getElementById('cta-kicker').textContent = CFG.cta_kicker || 'GET THE FULL STACK + GUIDE';
+    document.getElementById('cta-kicker').style.color = accentHexStr;
+    document.getElementById('cta-keyword-pill').textContent = CFG.cta_keyword || 'STACK';
+    document.getElementById('cta-keyword-pill').style.background = accentHexStr;
+    document.getElementById('follow-pill').style.background = accentHexStr;
+    document.getElementById('cta-sub').textContent = CFG.cta_sub || 'Follow @jayant.digitalstudio for Part 2';
+
+    const STAGES = CFG.stages || [
+      '01 // INPUT TRIGGER',
+      '02 // DECONSTRUCTING',
+      '03 // VECTOR SPACE',
+      '04 // EXECUTION LAYER',
+      '05 // TOOL PLUGINS',
+      '06 // OUTPUT COLLAPSE',
+      '07 // GET THE BLUEPRINT'
+    ];
+
+    const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const smooth = (x) => { const t = clamp(x); return t * t * (3 - 2 * t); };
+    const easeOutBack = (x) => { const t = clamp(x), c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+
+    const CUES = TL.cues || {};
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('webgl'), antialias: true, powerPreference: 'high-performance' });
+    renderer.setSize(W, H, false);
+    renderer.setPixelRatio(1);
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 0.96;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x04070B);
+    scene.fog = new THREE.FogExp2(0x04070B, 0.022);
+
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.45;
+
+    const camera = new THREE.PerspectiveCamera(44, W / H, 0.1, 200);
+    camera.position.set(0, 1.4, 9.5);
+
+    const composer = new EffectComposer(renderer);
+    composer.addPass(new RenderPass(scene, camera));
+    if (USE_BLOOM) {
+      composer.addPass(new UnrealBloomPass(new THREE.Vector2(Math.floor(W / 2), Math.floor(H / 2)), 0.28, 0.45, 0.84));
+    }
+    composer.addPass(new OutputPass());
+
+    // Studio Lights
+    const keyLight = new THREE.SpotLight(accentNum, 95, 45, 0.65, 0.5, 1.5);
+    keyLight.position.set(4, 9, 8);
+    scene.add(keyLight);
+    const rimLight = new THREE.DirectionalLight(secondaryNum, 3.2);
+    rimLight.position.set(-7, 5, -6);
+    scene.add(rimLight);
+
+    // Dynamic Neural Backdrop Plane
+    try {
+      const backdropPath = CFG.backdrop_url || '../backdrops/neural_backdrop.png';
+      const tex = await new THREE.TextureLoader().loadAsync(backdropPath);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      const bgPlane = new THREE.Mesh(
+        new THREE.PlaneGeometry(54, 80),
+        new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.40, depthWrite: false })
+      );
+      bgPlane.position.set(0, 0, -28);
+      scene.add(bgPlane);
+    } catch (_) {}
+
+    // Ambient Deep Particle Starfield
+    const starCount = 1000;
+    const starPos = new Float32Array(starCount * 3);
+    const starPhase = new Float32Array(starCount);
+    for (let i = 0; i < starCount; i++) {
+      starPos[i * 3] = (Math.sin(i * 12.9898) * 43758.5453 % 1 - 0.5) * 26;
+      starPos[i * 3 + 1] = (Math.sin(i * 78.233) * 19341.123 % 1 - 0.5) * 34;
+      starPos[i * 3 + 2] = -24 + ((i * 0.6180339) % 1) * 30;
+      starPhase[i] = i * 0.37;
+    }
+    const starGeo = new THREE.BufferGeometry();
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+    starGeo.setAttribute('aPhase', new THREE.BufferAttribute(starPhase, 1));
+    const accentVec = new THREE.Color(accentNum);
+    const starMat = new THREE.ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      uniforms: { uTime: { value: 0 }, uCol: { value: accentVec } },
+      vertexShader: `
+        attribute float aPhase;
+        uniform float uTime;
+        varying float vAlpha;
+        void main() {
+          vec3 p = position;
+          p.z = mod(p.z + uTime * 2.2 + 24.0, 30.0) - 24.0;
+          vAlpha = 0.35 + 0.65 * abs(sin(uTime * 1.8 + aPhase));
+          vec4 mv = modelViewMatrix * vec4(p, 1.0);
+          gl_PointSize = clamp(${(240.0 * S).toFixed(1)} / -mv.z, 2.0, ${(24.0 * S).toFixed(1)});
+          gl_Position = projectionMatrix * mv;
+        }
+      `,
+      fragmentShader: `
+        uniform vec3 uCol;
+        varying float vAlpha;
+        void main() {
+          float d = length(gl_PointCoord - vec2(0.5));
+          if (d > 0.5) discard;
+          float glow = smoothstep(0.5, 0.0, d);
+          gl_FragColor = vec4(uCol, glow * vAlpha * 0.65);
+        }
+      `,
+    });
+    scene.add(new THREE.Points(starGeo, starMat));
+
+    // ACT 1: 3D Mechanical Hero Keycap + Shockwave Ring
+    const enterGroup = new THREE.Group();
+    const keyBase = new THREE.Mesh(
+      new THREE.BoxGeometry(3.8, 0.55, 2.5),
+      new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.85, roughness: 0.25 })
+    );
+    keyBase.position.y = -0.65;
+    enterGroup.add(keyBase);
+
+    const keyCapMat = new THREE.MeshPhysicalMaterial({
+      color: 0x0b2922,
+      emissive: accentNum,
+      emissiveIntensity: 0.35,
+      metalness: 0.15,
+      roughness: 0.12,
+      transmission: 0.45,
+      thickness: 1.0,
+      clearcoat: 1.0,
+    });
+    const keyCap = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.85, 1.95), keyCapMat);
+
+    const keyLegendCanvas = document.createElement('canvas');
+    keyLegendCanvas.width = 768;
+    keyLegendCanvas.height = 468;
+    const klCtx = keyLegendCanvas.getContext('2d');
+    klCtx.fillStyle = '#061816';
+    klCtx.fillRect(0, 0, 768, 468);
+    klCtx.strokeStyle = accentHexStr;
+    klCtx.lineWidth = 10;
+    klCtx.strokeRect(24, 24, 720, 420);
+    klCtx.fillStyle = accentHexStr;
+    const keyText = CFG.keycap_label || 'RUN ↵';
+    klCtx.font = `900 ${keyText.length > 7 ? 96 : 118}px "GeistLocal", sans-serif`;
+    klCtx.textAlign = 'center';
+    klCtx.textBaseline = 'middle';
+    klCtx.fillText(keyText, 384, 234);
+    const keyLegendTex = new THREE.CanvasTexture(keyLegendCanvas);
+    keyLegendTex.colorSpace = THREE.SRGBColorSpace;
+    const keyTopPlate = new THREE.Mesh(
+      new THREE.PlaneGeometry(3.05, 1.82),
+      new THREE.MeshBasicMaterial({ map: keyLegendTex })
+    );
+    keyTopPlate.rotation.x = -Math.PI / 2;
+    keyTopPlate.position.y = 0.432;
+    keyCap.add(keyTopPlate);
+
+    const keyEdges = new THREE.LineSegments(
+      new THREE.EdgesGeometry(new THREE.BoxGeometry(3.22, 0.87, 1.97)),
+      new THREE.LineBasicMaterial({ color: accentNum })
+    );
+    keyCap.add(keyEdges);
+    enterGroup.add(keyCap);
+
+    const shockRing = new THREE.Mesh(
+      new THREE.TorusGeometry(1.8, 0.05, 16, 80),
+      new THREE.MeshBasicMaterial({ color: accentNum, transparent: true, opacity: 0 })
+    );
+    shockRing.rotation.x = Math.PI / 2;
+    enterGroup.add(shockRing);
+    scene.add(enterGroup);
+
+    // ACT 2: Shattering 27 3D Data/Token Cubes
+    const tokenGroup = new THREE.Group();
+    const tokens = [];
+    const tokenGeo = new THREE.BoxGeometry(0.62, 0.62, 0.62);
+    for (let x = -1; x <= 1; x++) {
+      for (let y = -1; y <= 1; y++) {
+        for (let z = -1; z <= 1; z++) {
+          const isHighlight = (x + y + z) % 3 === 0;
+          const m = new THREE.Mesh(
+            tokenGeo,
+            new THREE.MeshStandardMaterial({
+              color: isHighlight ? accentNum : 0x1e293b,
+              emissive: isHighlight ? accentNum : 0x0f172a,
+              emissiveIntensity: isHighlight ? 0.9 : 0.25,
+              metalness: 0.6,
+              roughness: 0.2,
+            })
+          );
+          const home = new THREE.Vector3(x * 0.66, y * 0.66, z * 0.66);
+          const dir = home.clone().normalize().add(new THREE.Vector3((x - 0.2) * 0.9, (y + 0.3) * 1.1, z * 0.8));
+          m.userData = { home, dir, rot: new THREE.Vector3(x + 1.2, y + 0.8, z + 1.5) };
+          m.position.copy(home);
+          tokenGroup.add(m);
+          tokens.push(m);
+        }
+      }
+    }
+    scene.add(tokenGroup);
+
+    // ACT 3: 3D Neural Lattice + Pulsing Links
+    const attnGroup = new THREE.Group();
+    const nodeGeo = new THREE.OctahedronGeometry(0.24, 1);
+    const attnNodes = [];
+    for (let layer = -1; layer <= 1; layer++) {
+      for (let r = -1; r <= 1; r++) {
+        for (let c = -1; c <= 1; c++) {
+          const n = new THREE.Mesh(
+            nodeGeo,
+            new THREE.MeshStandardMaterial({
+              color: layer === 0 ? accentNum : secondaryNum,
+              emissive: layer === 0 ? accentNum : secondaryNum,
+              emissiveIntensity: 1.05,
+              metalness: 0.4,
+              roughness: 0.15,
+            })
+          );
+          n.position.set(c * 1.45, r * 1.45, layer * 2.1);
+          attnGroup.add(n);
+          attnNodes.push(n);
+        }
+      }
+    }
+    const linePts = [];
+    for (let i = 0; i < 9; i++) {
+      for (let j = 0; j < 9; j++) {
+        if ((i + j) % 2 === 0) {
+          linePts.push(attnNodes[i].position.clone(), attnNodes[9 + j].position.clone());
+          linePts.push(attnNodes[9 + i].position.clone(), attnNodes[18 + j].position.clone());
+        }
+      }
+    }
+    const bridgeMat = new THREE.LineBasicMaterial({ color: accentNum, transparent: true, opacity: 0.42 });
+    attnGroup.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(linePts), bridgeMat));
+    scene.add(attnGroup);
+
+    // ACT 4 & 5: Central 3D Core + Orbital Tool Ports + Iridescent Shader Aura
+    const coreGroup = new THREE.Group();
+    const crystal = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(1.15, 1),
+      new THREE.MeshPhysicalMaterial({ color: 0x061b17, emissive: accentNum, emissiveIntensity: 0.9, roughness: 0.1, metalness: 0.8, flatShading: true })
+    );
+    coreGroup.add(crystal);
+    for (let r = 0; r < 3; r++) {
+      const ring = new THREE.Mesh(
+        new THREE.TorusGeometry(1.55 + r * 0.35, 0.045, 16, 90),
+        new THREE.MeshStandardMaterial({ color: r === 1 ? secondaryNum : accentNum, emissive: r === 1 ? secondaryNum : accentNum, emissiveIntensity: 1.2 })
+      );
+      ring.rotation.set(r * 0.8, r * 1.1, 0);
+      coreGroup.add(ring);
+    }
+
+    const toolPorts = [];
+    [-2.1, 0, 2.1].forEach((ang, idx) => {
+      const px = Math.sin(ang) * 3.1;
+      const py = idx === 1 ? 2.8 : -2.1;
+      const pz = 0.6;
+      const port = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.45, 0.45, 0.3, 6),
+        new THREE.MeshStandardMaterial({ color: accentNum, emissive: accentNum, emissiveIntensity: 1.4, metalness: 0.7, roughness: 0.2 })
+      );
+      port.rotation.x = Math.PI / 2;
+      port.position.set(px, py, pz);
+      coreGroup.add(port);
+      toolPorts.push(port);
+
+      const curve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(0, 0, 0),
+        new THREE.Vector3(px * 0.45, py * 0.8, 1.1),
+        new THREE.Vector3(px, py, pz),
+      ]);
+      coreGroup.add(new THREE.Mesh(
+        new THREE.TubeGeometry(curve, 24, 0.05, 8, false),
+        new THREE.MeshBasicMaterial({ color: secondaryNum, transparent: true, opacity: 0.85 })
+      ));
+    });
+    scene.add(coreGroup);
+
+    const collapseGroup = new THREE.Group();
+    const auraMat = new THREE.ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      side: THREE.DoubleSide,
+      uniforms: { uTime: { value: 0 } },
+      vertexShader: `
+        varying vec2 vUv;
+        varying vec3 vNormal;
+        void main() {
+          vUv = uv;
+          vNormal = normalize(normalMatrix * normal);
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        }
+      `,
+      fragmentShader: `
+        uniform float uTime;
+        varying vec2 vUv;
+        varying vec3 vNormal;
+        float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+        float noise(vec2 p) {
+          vec2 i = floor(p), f = fract(p);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),
+                     mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);
+        }
+        vec3 iridescence(float t) {
+          return 0.5 + 0.5 * cos(6.28318 * (t + vec3(0.0, 0.33, 0.67)));
+        }
+        void main() {
+          float fresnel = pow(max(0.0, 1.0 - abs(normalize(vNormal).z)), 2.5);
+          vec2 p = vUv * 6.0;
+          p += vec2(noise(p + uTime * 0.4), noise(p - uTime * 0.3)) * 1.5;
+          float field = noise(p + uTime * 0.2);
+          float veins = 1.0 - smoothstep(0.0, 0.06, abs(field - 0.5));
+          float pulse = 0.6 + 0.4 * sin(uTime * 2.0 + field * 12.0);
+          float scan  = 0.85 + 0.15 * sin(vUv.y * 300.0 - uTime * 4.0);
+          vec3 col = iridescence(field * 1.5 + fresnel + uTime * 0.1);
+          float intensity = clamp((veins * pulse + fresnel * 0.8 + field * 0.15) * scan, 0.0, 1.8);
+          gl_FragColor = vec4(col * intensity, clamp(intensity * 0.72, 0.0, 1.0));
+        }
+      `,
+    });
+    collapseGroup.add(new THREE.Mesh(new THREE.SphereGeometry(2.15, 48, 48), auraMat));
+    const answerCrystal = new THREE.Mesh(
+      new THREE.OctahedronGeometry(1.55, 0),
+      new THREE.MeshPhysicalMaterial({ color: accentNum, emissive: accentNum, emissiveIntensity: 0.42, transmission: 0.72, roughness: 0.06, metalness: 0.1, clearcoat: 1.0 })
+    );
+    collapseGroup.add(answerCrystal);
+    scene.add(collapseGroup);
+
+    const dur = TL.total_duration || 24.0;
+    const tDive = CUES.b1 ?? dur * 0.14;
+    const tShatter = CUES.b2 ?? dur * 0.25;
+    const tAttn = CUES.b3 ?? dur * 0.42;
+    const tTools = CUES.b4 ?? dur * 0.60;
+    const tCollapse = CUES.b5 ?? dur * 0.72;
+    const tCta = CUES.cta ?? dur * 0.82;
+
+    const stageEl = document.getElementById('stage-name');
+    const ctaEl = document.getElementById('cta-card');
+
+    window.renderFrameAtTime = function (t) {
+      starMat.uniforms.uTime.value = t;
+      auraMat.uniforms.uTime.value = t;
+      enterGroup.visible = false;
+      tokenGroup.visible = false;
+      attnGroup.visible = false;
+      coreGroup.visible = false;
+      collapseGroup.visible = false;
+      ctaEl.style.opacity = '0';
+
+      if (t < tDive) {
+        enterGroup.visible = true;
+        stageEl.textContent = STAGES[0];
+        const pressP = smooth((t - 0.15) / 0.30);
+        const bounce = pressP * (1 - pressP) * 4;
+        keyCap.position.y = lerp(0.0, -0.32, bounce);
+        keyCapMat.emissiveIntensity = lerp(0.35, 1.8, pressP);
+        shockRing.scale.setScalar(1.0 + pressP * 3.8);
+        shockRing.material.opacity = (1.0 - pressP) * 0.9;
+        enterGroup.rotation.set(0.35, Math.sin(t * 1.8) * 0.22, 0);
+        camera.position.set(Math.sin(t * 1.1) * 0.4, 2.2, lerp(6.8, 5.2, clamp(t / Math.max(0.5, tDive))));
+        camera.lookAt(0, 0, 0);
+      } else if (t < tShatter) {
+        enterGroup.visible = true;
+        stageEl.textContent = STAGES[1];
+        const dp = smooth((t - tDive) / Math.max(0.4, tShatter - tDive));
+        enterGroup.rotation.set(lerp(0.35, 1.1, dp), dp * 0.9, 0);
+        keyCapMat.emissiveIntensity = 1.6;
+        camera.position.set(0, lerp(2.2, 0.2, dp), lerp(5.2, 1.6, dp));
+        camera.lookAt(0, 0, 0);
+      } else if (t < tAttn) {
+        tokenGroup.visible = true;
+        stageEl.textContent = STAGES[2];
+        const sp = smooth((t - tShatter) / 0.85);
+        tokens.forEach((m) => {
+          m.position.copy(m.userData.home).addScaledVector(m.userData.dir, sp * 2.1);
+          m.rotation.set(m.userData.rot.x * sp * 1.8, m.userData.rot.y * sp * 1.8, m.userData.rot.z * sp * 1.5);
+        });
+        tokenGroup.rotation.y = (t - tShatter) * 0.65;
+        camera.position.set(Math.sin(t * 0.8) * 1.2, 0.4, lerp(4.8, 7.6, sp));
+        camera.lookAt(0, 0, 0);
+      } else if (t < tTools) {
+        attnGroup.visible = true;
+        stageEl.textContent = STAGES[3];
+        const ap = (t - tAttn);
+        attnGroup.rotation.y = ap * 0.35;
+        attnGroup.rotation.x = Math.sin(ap * 0.6) * 0.15;
+        attnNodes.forEach((n, idx) => {
+          const s = 0.85 + 0.35 * Math.sin(ap * 4.5 + idx * 0.4);
+          n.scale.setScalar(s);
+        });
+        bridgeMat.opacity = 0.25 + 0.35 * Math.abs(Math.sin(ap * 3.0));
+        camera.position.set(Math.sin(ap * 0.7) * 2.2, Math.cos(ap * 0.5) * 1.1, lerp(6.8, 9.2, clamp(ap / Math.max(0.5, tTools - tAttn))));
+        camera.lookAt(0, 0, 0);
+      } else if (t < tCollapse) {
+        coreGroup.visible = true;
+        stageEl.textContent = STAGES[4];
+        const cp = smooth((t - tTools) / 0.65);
+        coreGroup.rotation.y = t * 0.55;
+        coreGroup.children.forEach((ch, idx) => {
+          if (idx > 0 && idx < 4) ch.rotation.z = t * (idx % 2 ? 1.2 : -1.0);
+        });
+        toolPorts.forEach((tp, idx) => {
+          tp.scale.setScalar(easeOutBack(clamp((cp - idx * 0.12) * 1.6)));
+        });
+        camera.position.set(Math.sin(t * 0.9) * 1.6, 0.5, 8.6);
+        camera.lookAt(0, 0, 0);
+      } else {
+        collapseGroup.visible = true;
+        const finP = smooth((t - tCollapse) / 0.75);
+        stageEl.textContent = t >= tCta ? (STAGES[6] || STAGES[STAGES.length - 1]) : STAGES[5];
+        answerCrystal.scale.setScalar(easeOutBack(finP));
+        answerCrystal.rotation.y = t * 1.1;
+        answerCrystal.rotation.x = Math.sin(t * 1.3) * 0.25;
+        camera.position.set(0, lerp(0.5, 0.1, finP), lerp(8.6, 6.2, finP));
+        camera.lookAt(0, 0, 0);
+
+        if (t >= tCta) {
+          const cardP = easeOutBack((t - tCta) / 0.45);
+          ctaEl.style.opacity = clamp((t - tCta) / 0.25).toFixed(2);
+          ctaEl.style.transform = `translate(-50%, -50%) scale(${(0.85 + 0.15 * cardP).toFixed(3)})`;
+        }
+      }
+
+      window.KineticHUD.render(document.getElementById('caption-mount'), TL, t, { accent: accentHexStr, uiScale: S });
+      composer.render();
+    };
+
+    Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 2500))]).then(() => {
+      window.renderFrameAtTime(0);
+      window.__READY__ = true;
+    });
+  </script>
+</body>
+</html>

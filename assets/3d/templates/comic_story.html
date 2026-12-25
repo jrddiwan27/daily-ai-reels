@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Illustrated Comic Story Engine — JDS</title>
+  <style>
+    @font-face { font-family: 'GeistLocal'; src: url('../fonts/Geist-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    @font-face { font-family: 'JetBrainsMonoLocal'; src: url('../fonts/JetBrainsMono.woff2') format('woff2'); font-weight: 100 900; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #07090D;
+      font-family: 'GeistLocal', -apple-system, sans-serif;
+    }
+    #canvas-wrap {
+      position: relative;
+      width: var(--w, 1080px);
+      height: var(--h, 1920px);
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 42%, #131824 0%, #07090D 75%);
+    }
+
+    /* Top Hook Headline (@sochozaratv style) */
+    #top-header {
+      position: absolute;
+      top: calc(145px * var(--s, 0.5));
+      left: calc(90px * var(--s, 0.5));
+      right: calc(90px * var(--s, 0.5));
+      text-align: center;
+      z-index: 6;
+    }
+    #story-kicker {
+      display: inline-block;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(26px * var(--s, 0.5));
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #94A3B8;
+      margin-bottom: calc(12px * var(--s, 0.5));
+      text-transform: uppercase;
+    }
+    #story-title {
+      font-size: calc(92px * var(--s, 0.5));
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: #F8FAFC;
+      text-shadow: 0 calc(10px * var(--s, 0.5)) calc(34px * var(--s, 0.5)) rgba(0, 0, 0, 0.85);
+    }
+    #story-title .gold { color: #FACC15; }
+
+    /* Center Comic Scene Frame */
+    #panel-frame {
+      position: absolute;
+      top: calc(500px * var(--s, 0.5));
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(1880px * var(--s, 0.5));
+      height: calc(2420px * var(--s, 0.5));
+      border-radius: calc(46px * var(--s, 0.5));
+      overflow: hidden;
+      background: #0F141E;
+      border: calc(4px * var(--s, 0.5)) solid rgba(250, 204, 21, 0.28);
+      box-shadow: 0 calc(40px * var(--s, 0.5)) calc(120px * var(--s, 0.5)) rgba(0, 0, 0, 0.72);
+      z-index: 3;
+    }
+    .scene-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      will-change: transform, opacity;
+    }
+    #panel-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+      background:
+        linear-gradient(to bottom, rgba(7, 9, 13, 0.12) 0%, transparent 18%, transparent 72%, rgba(7, 9, 13, 0.62) 100%),
+        radial-gradient(circle at 50% 45%, transparent 56%, rgba(7, 9, 13, 0.45) 100%);
+    }
+    #dust-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 5;
+      pointer-events: none;
+    }
+    #scene-badge {
+      position: absolute;
+      top: calc(34px * var(--s, 0.5));
+      right: calc(34px * var(--s, 0.5));
+      padding: calc(12px * var(--s, 0.5)) calc(26px * var(--s, 0.5));
+      border-radius: 999px;
+      background: rgba(7, 9, 13, 0.72);
+      border: calc(2px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.18);
+      color: rgba(248, 250, 252, 0.85);
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(24px * var(--s, 0.5));
+      font-weight: 800;
+      z-index: 6;
+    }
+
+    /* Bottom Emotional Subtitles */
+    #sub-wrap {
+      position: absolute;
+      top: calc(3020px * var(--s, 0.5));
+      left: calc(110px * var(--s, 0.5));
+      right: calc(110px * var(--s, 0.5));
+      text-align: center;
+      z-index: 7;
+    }
+    #sub-text {
+      font-size: calc(78px * var(--s, 0.5));
+      font-weight: 900;
+      line-height: 1.24;
+      color: #F8FAFC;
+      text-shadow: 0 calc(8px * var(--s, 0.5)) calc(28px * var(--s, 0.5)) rgba(0, 0, 0, 0.95);
+      letter-spacing: -0.015em;
+    }
+    #sub-text .kw {
+      color: #FACC15;
+    }
+    #brand-foot {
+      position: absolute;
+      bottom: calc(125px * var(--s, 0.5));
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(28px * var(--s, 0.5));
+      font-weight: 700;
+      color: rgba(248, 250, 252, 0.52);
+      letter-spacing: 0.08em;
+      z-index: 7;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-wrap">
+    <div id="top-header">
+      <div id="story-kicker">PSYCHOLOGY · MIND TRAPS</div>
+      <div id="story-title">THE <span class="gold">EASY-BUTTON</span> TRAP</div>
+    </div>
+
+    <div id="panel-frame">
+      <img id="img-prev" class="scene-img" style="opacity:0;z-index:1" />
+      <img id="img-cur" class="scene-img" style="opacity:1;z-index:2" />
+      <div id="panel-vignette"></div>
+      <canvas id="dust-canvas"></canvas>
+      <div id="scene-badge">@jayant.digitalstudio</div>
+    </div>
+
+    <div id="sub-wrap">
+      <div id="sub-text"></div>
+    </div>
+    <div id="brand-foot">@jayant.digitalstudio</div>
+  </div>
+
+  <script>
+    (async function () {
+      const params = new URLSearchParams(location.search);
+      const [TL, CFG] = await Promise.all([
+        fetch(params.get('tl') || '../../timeline.json').then((r) => r.json()),
+        fetch(params.get('cfg') || '../../scene_config.json').then((r) => r.json()).catch(() => ({})),
+      ]);
+
+      const W = CFG.width || TL.width || 1080;
+      const H = CFG.height || TL.height || 1920;
+      const S = W / 2160;
+      const wrap = document.getElementById('canvas-wrap');
+      wrap.style.setProperty('--w', W + 'px');
+      wrap.style.setProperty('--h', H + 'px');
+      wrap.style.setProperty('--s', String(S));
+
+      const esc = (s) => String(s || '').replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+      const SC = CFG.story || {};
+      if (SC.kicker) document.getElementById('story-kicker').textContent = SC.kicker;
+      if (SC.title) {
+        const g = SC.title_gold || '';
+        let html = esc(SC.title);
+        if (g) html = html.replace(new RegExp(esc(g), 'i'), (m) => `<span class="gold">${m}</span>`);
+        document.getElementById('story-title').innerHTML = html;
+      }
+      if (CFG.top_badge) {
+        document.getElementById('scene-badge').textContent = CFG.top_badge;
+        document.getElementById('brand-foot').textContent = CFG.top_badge;
+      }
+
+      const sceneUrls = SC.panels || [
+        '../../story_scenes/trap_01.jpg',
+        '../../story_scenes/trap_02.jpg',
+        '../../story_scenes/trap_03.jpg',
+      ];
+
+      // Preload all comic panels cleanly so Playwright seek screenshots never lag
+      const loadedImgs = await Promise.all(sceneUrls.map((u) => new Promise((resolve) => {
+        const im = new Image();
+        im.onload = () => resolve(u);
+        im.onerror = () => resolve(sceneUrls[0]);
+        im.src = u;
+      })));
+
+      const dustCanvas = document.getElementById('dust-canvas');
+      dustCanvas.width = Math.round(1880 * S);
+      dustCanvas.height = Math.round(2420 * S);
+      const dctx = dustCanvas.getContext('2d');
+      const motes = [];
+      for (let i = 0; i < 48; i++) {
+        const a = ((i * 89) % 199) / 199;
+        const b = ((i * 151) % 211) / 211;
+        const r = 1.5 + ((i * 17) % 10) * 0.35;
+        motes.push({ x: a * dustCanvas.width, y: b * dustCanvas.height, r, sp: 0.4 + (i % 5) * 0.15, ph: i * 0.7 });
+      }
+
+      const beats = TL.beats || [];
+      const words = TL.words || [];
+      const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+      const ease = (t) => 1 - Math.pow(1 - clamp(t), 2.2);
+
+      // Motion vectors per panel index (Ken Burns push-in / pan variety)
+      const camMoves = [
+        { s0: 1.00, s1: 1.11, x0: 0, x1: -10, y0: 4, y1: -8 },
+        { s0: 1.06, s1: 1.15, x0: -14, x1: 12, y0: -6, y1: 6 },
+        { s0: 1.01, s1: 1.12, x0: 8, x1: -8, y0: 0, y1: -12 },
+        { s0: 1.08, s1: 1.00, x0: 0, x1: 0, y0: -8, y1: 8 },
+        { s0: 1.00, s1: 1.10, x0: -10, x1: 10, y0: 6, y1: -6 },
+        { s0: 1.02, s1: 1.13, x0: 0, x1: 0, y0: 10, y1: -8 },
+      ];
+
+      function getSubHtml(t) {
+        if (!words.length) {
+          let active = beats[0] || {};
+          for (const b of beats) if (t >= b.start) active = b;
+          return esc(active.text || '');
+        }
+        let wi = 0;
+        for (let i = 0; i < words.length; i++) if (t >= words[i].start) wi = i;
+        const chunk = Math.floor(wi / 4) * 4;
+        return words.slice(chunk, chunk + 4).map((w, j) =>
+          (chunk + j) === wi ? `<span class="kw">${esc(w.word)}</span>` : esc(w.word)
+        ).join(' ');
+      }
+
+      const imgPrev = document.getElementById('img-prev');
+      const imgCur = document.getElementById('img-cur');
+      let lastUrlCur = '', lastUrlPrev = '';
+
+      window.renderFrameAtTime = function (t) {
+        let bIdx = 0;
+        for (let i = 0; i < beats.length; i++) if (t >= beats[i].start) bIdx = i;
+        const curB = beats[bIdx] || { start: 0, end: 4 };
+        const dur = Math.max(0.3, (curB.end || curB.start + 4) - curB.start);
+        const p = clamp((t - curB.start) / dur);
+
+        const pIdx = Math.min(loadedImgs.length - 1, Math.floor((bIdx / Math.max(1, beats.length)) * loadedImgs.length));
+        const prevIdx = Math.max(0, pIdx - 1);
+        const urlCur = loadedImgs[pIdx];
+        const urlPrev = loadedImgs[prevIdx];
+        if (urlCur !== lastUrlCur) { imgCur.src = urlCur; lastUrlCur = urlCur; }
+        if (urlPrev !== lastUrlPrev) { imgPrev.src = urlPrev; lastUrlPrev = urlPrev; }
+
+        const fadeDur = 0.28;
+        const localS = t - curB.start;
+        const fadeMix = (bIdx === 0 || urlCur === urlPrev || localS >= fadeDur) ? 1 : clamp(localS / fadeDur);
+        imgCur.style.opacity = fadeMix.toFixed(3);
+        imgPrev.style.opacity = (1 - fadeMix).toFixed(3);
+
+        const mvList = SC.cam_overrides || camMoves;
+        const mv = mvList[bIdx % mvList.length] || camMoves[pIdx % camMoves.length];
+        const ep = ease(p);
+        const sc = mv.s0 + (mv.s1 - mv.s0) * ep;
+        const tx = mv.x0 + (mv.x1 - mv.x0) * ep;
+        const ty = mv.y0 + (mv.y1 - mv.y0) * ep;
+        imgCur.style.transformOrigin = `${mv.ox || '50%'} ${mv.oy || '50%'}`;
+        imgCur.style.filter = mv.filter || 'none';
+        imgCur.style.transform = `scale(${sc.toFixed(4)}) translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px)`;
+        imgPrev.style.transform = `scale(1.12)`;
+
+        // Deterministic atmospheric warm dust motes
+        dctx.clearRect(0, 0, dustCanvas.width, dustCanvas.height);
+        for (const m of motes) {
+          const mx = (m.x + Math.sin(t * m.sp + m.ph) * 26 + dustCanvas.width) % dustCanvas.width;
+          const my = (m.y - t * m.sp * 18 + dustCanvas.height * 4) % dustCanvas.height;
+          const alpha = 0.16 + 0.18 * Math.sin(t * 1.8 + m.ph);
+          dctx.fillStyle = `rgba(253, 224, 71, ${alpha.toFixed(3)})`;
+          dctx.beginPath();
+          dctx.arc(mx, my, m.r, 0, Math.PI * 2);
+          dctx.fill();
+        }
+
+        document.getElementById('sub-text').innerHTML = getSubHtml(t);
+      };
+
+      Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 2000))]).then(() => {
+        window.renderFrameAtTime(0);
+        window.__READY__ = true;
+      });
+    })();
+  </script>
+</body>
+</html>

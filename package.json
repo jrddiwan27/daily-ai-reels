@@ -1,0 +1,9 @@
+{
+  "name": "daily-automation-engine",
+  "version": "7.0.0",
+  "description": "Autonomous 3D WebGL AI Explainer Reels Engine for Jayant Digital Studio",
+  "private": true,
+  "dependencies": {
+    "three": "^0.186.1"
+  }
+}

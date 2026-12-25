@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>War Room 3D Architecture — JDS</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../../../node_modules/three/build/three.module.js",
+        "three/addons/": "../../../node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    @font-face { font-family: 'GeistLocal'; src: url('../fonts/Geist-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    @font-face { font-family: 'JetBrainsMonoLocal'; src: url('../fonts/JetBrainsMono.woff2') format('woff2'); font-weight: 100 900; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #030509;
+      font-family: 'GeistLocal', -apple-system, sans-serif;
+    }
+    #canvas-wrap {
+      position: relative;
+      width: var(--w, 1080px);
+      height: var(--h, 1920px);
+      overflow: hidden;
+    }
+    #webgl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    #hud { position: absolute; inset: 0; pointer-events: none; }
+    #top-bar {
+      position: absolute;
+      top: calc(140px * var(--s, 0.5));
+      left: calc(100px * var(--s, 0.5));
+      right: calc(100px * var(--s, 0.5));
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: calc(22px * var(--s, 0.5)) calc(36px * var(--s, 0.5));
+      border-radius: calc(28px * var(--s, 0.5));
+      background: rgba(8, 12, 20, 0.78);
+      border: calc(2px * var(--s, 0.5)) solid rgba(56, 189, 248, 0.38);
+      backdrop-filter: blur(calc(18px * var(--s, 0.5)));
+      font-family: 'JetBrainsMonoLocal', monospace;
+      color: #F8FAFC;
+      font-size: calc(28px * var(--s, 0.5));
+      font-weight: 800;
+    }
+    #node-pills {
+      position: absolute;
+      top: calc(315px * var(--s, 0.5));
+      left: calc(100px * var(--s, 0.5));
+      right: calc(100px * var(--s, 0.5));
+      display: flex;
+      justify-content: space-between;
+      gap: calc(18px * var(--s, 0.5));
+    }
+    .npill {
+      flex: 1;
+      padding: calc(16px * var(--s, 0.5)) calc(18px * var(--s, 0.5));
+      border-radius: calc(20px * var(--s, 0.5));
+      background: rgba(10, 14, 22, 0.72);
+      border: calc(2px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.12);
+      color: #64748B;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(22px * var(--s, 0.5));
+      font-weight: 800;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .npill.active {
+      color: #FFFFFF;
+      border-color: #00FFAA;
+      background: rgba(0, 255, 170, 0.16);
+      box-shadow: 0 0 calc(30px * var(--s, 0.5)) rgba(0, 255, 170, 0.28);
+    }
+    .npill.alert {
+      color: #FCA5A5;
+      border-color: #EF4444;
+      background: rgba(239, 68, 68, 0.18);
+    }
+    #caption-mount {
+      position: absolute;
+      left: calc(90px * var(--s, 0.5));
+      right: calc(90px * var(--s, 0.5));
+      top: calc(2680px * var(--s, 0.5));
+      display: flex;
+      justify-content: center;
+    }
+    #cta-overlay {
+      position: absolute;
+      top: calc(1740px * var(--s, 0.5));
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.86);
+      width: calc(1500px * var(--s, 0.5));
+      padding: calc(64px * var(--s, 0.5)) calc(74px * var(--s, 0.5));
+      border-radius: calc(50px * var(--s, 0.5));
+      background: rgba(6, 10, 18, 0.88);
+      border: calc(3px * var(--s, 0.5)) solid #38BDF8;
+      box-shadow: 0 calc(40px * var(--s, 0.5)) calc(140px * var(--s, 0.5)) rgba(56, 189, 248, 0.28);
+      backdrop-filter: blur(calc(24px * var(--s, 0.5)));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-wrap">
+    <canvas id="webgl"></canvas>
+    <div id="hud">
+      <div id="top-bar">
+        <span id="top-title">JDS // WAR ROOM 3D</span>
+        <span id="status-tag" style="color:#EF4444">● SINGLE AGENT OVERLOAD</span>
+      </div>
+      <div id="node-pills">
+        <div class="npill" id="np-0">01 RESEARCH</div>
+        <div class="npill" id="np-1">02 ARCHITECT</div>
+        <div class="npill" id="np-2">03 BUILDER</div>
+        <div class="npill" id="np-3">04 QA AUDIT</div>
+      </div>
+      <div id="cta-overlay">
+        <div>
+          <div id="cta-kicker" style="font-family:'JetBrainsMonoLocal',monospace;font-size:calc(30px * var(--s, 0.5));font-weight:800;color:#38BDF8">STEAL THIS ARCHITECTURE</div>
+          <div style="font-size:calc(70px * var(--s, 0.5));font-weight:900;color:#FFFFFF;margin-top:calc(12px * var(--s, 0.5))">Comment <span id="cta-keyword-pill" style="background:#38BDF8;color:#030712;padding:calc(4px * var(--s, 0.5)) calc(26px * var(--s, 0.5));border-radius:calc(18px * var(--s, 0.5));font-family:'JetBrainsMonoLocal',monospace">WARROOM</span></div>
+          <div id="cta-sub" style="font-size:calc(38px * var(--s, 0.5));color:#94A3B8;margin-top:calc(14px * var(--s, 0.5))">Follow @jayant.digitalstudio · Full code in bio</div>
+        </div>
+        <div style="padding:calc(28px * var(--s, 0.5)) calc(50px * var(--s, 0.5));border-radius:calc(26px * var(--s, 0.5));background:#00FFAA;color:#030712;font-size:calc(42px * var(--s, 0.5));font-weight:900;white-space:nowrap">Follow +</div>
+      </div>
+      <div id="caption-mount"></div>
+    </div>
+  </div>
+
+  <script src="../shared/kinetic_hud.js"></script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+    import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+    import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+    import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+    const params = new URLSearchParams(window.location.search);
+    const tlUrl = params.get('tl') || '../../timeline.json';
+    const cfgUrl = params.get('cfg') || '../../scene_config.json';
+
+    const [TL, CFG] = await Promise.all([
+      fetch(tlUrl).then((r) => r.json()),
+      fetch(cfgUrl).then((r) => r.json()).catch(() => ({}))
+    ]);
+
+    const W = CFG.width || TL.width || 1080;
+    const H = CFG.height || TL.height || 1920;
+    const S = W / 2160;
+    const USE_BLOOM = CFG.enable_bloom !== false;
+    const accentHexStr = CFG.accent_hex || '#38BDF8';
+
+    document.documentElement.style.setProperty('--w', `${W}px`);
+    document.documentElement.style.setProperty('--h', `${H}px`);
+    document.documentElement.style.setProperty('--s', `${S}`);
+    document.body.style.width = `${W}px`;
+    document.body.style.height = `${H}px`;
+
+    document.getElementById('top-title').textContent = CFG.top_badge || 'JDS // SYSTEM ARCHITECTURE';
+    const nodeLabels = CFG.node_labels || ['01 TRIGGER', '02 CONTEXT', '03 EXECUTION', '04 VERIFY'];
+    for (let i = 0; i < 4; i++) {
+      document.getElementById(`np-${i}`).textContent = nodeLabels[i] || `0${i+1} NODE`;
+    }
+    document.getElementById('cta-kicker').textContent = CFG.cta_kicker || 'STEAL THIS 4-NODE ARCHITECTURE';
+    document.getElementById('cta-keyword-pill').textContent = CFG.cta_keyword || 'WORKFLOW';
+    document.getElementById('cta-sub').textContent = CFG.cta_sub || 'Follow @jayant.digitalstudio · Full code in bio';
+
+    const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const smooth = (x) => { const t = clamp(x); return t * t * (3 - 2 * t); };
+    const easeOutBack = (x) => { const t = clamp(x), c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+
+    const CUES = TL.cues || {};
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('webgl'), antialias: true, powerPreference: 'high-performance' });
+    renderer.setSize(W, H, false);
+    renderer.setPixelRatio(1);
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 0.92;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x030509);
+    scene.fog = new THREE.FogExp2(0x030509, 0.025);
+
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.45;
+
+    const camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 120);
+    camera.position.set(0, 1.5, 6.5);
+
+    const composer = new EffectComposer(renderer);
+    composer.addPass(new RenderPass(scene, camera));
+    if (USE_BLOOM) {
+      composer.addPass(new UnrealBloomPass(new THREE.Vector2(Math.floor(W / 2), Math.floor(H / 2)), 0.28, 0.45, 0.86));
+    }
+    composer.addPass(new OutputPass());
+
+    const coreLight = new THREE.PointLight(0xef4444, 8, 18);
+    coreLight.position.set(0, 1.0, 2.0);
+    scene.add(coreLight);
+    const rim = new THREE.DirectionalLight(0x38bdf8, 1.8);
+    rim.position.set(-5, 6, -4);
+    scene.add(rim);
+
+    try {
+      const bgTex = await new THREE.TextureLoader().loadAsync(CFG.backdrop_url || '../backdrops/neural_backdrop.png');
+      bgTex.colorSpace = THREE.SRGBColorSpace;
+      const bgMesh = new THREE.Mesh(
+        new THREE.PlaneGeometry(54, 78),
+        new THREE.MeshBasicMaterial({ map: bgTex, transparent: true, opacity: 0.36, depthWrite: false })
+      );
+      bgMesh.position.set(0, 0, -24);
+      scene.add(bgMesh);
+    } catch (_) {}
+
+    const floorMat = new THREE.ShaderMaterial({
+      transparent: true,
+      uniforms: { uTime: { value: 0 }, uColor: { value: new THREE.Color(0x38bdf8) } },
+      vertexShader: `varying vec2 vUv; void main(){ vUv = uv * 28.0; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+      fragmentShader: `
+        varying vec2 vUv; uniform float uTime; uniform vec3 uColor;
+        void main(){
+          vec2 fw = max(fwidth(vUv), vec2(0.001));
+          vec2 g = abs(fract(vUv - 0.5) - 0.5) / fw;
+          float line = min(g.x, g.y);
+          float grid = 1.0 - min(line, 1.0);
+          float pulse = 0.5 + 0.5 * sin(length(vUv - 14.0) * 1.4 - uTime * 3.5);
+          float fade = smoothstep(14.0, 2.0, length(vUv - 14.0));
+          gl_FragColor = vec4(uColor, clamp(grid * (0.25 + 0.45 * pulse) * fade, 0.0, 1.0));
+        }
+      `,
+    });
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(42, 42), floorMat);
+    floor.rotation.x = -Math.PI / 2;
+    floor.position.y = -2.4;
+    scene.add(floor);
+
+    const centerGroup = new THREE.Group();
+    const helmetGltf = await new GLTFLoader().loadAsync('../models/DamagedHelmet.glb');
+    const helmet = helmetGltf.scene;
+    helmet.scale.setScalar(1.65);
+    centerGroup.add(helmet);
+
+    const shieldMat = new THREE.ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      side: THREE.DoubleSide,
+      uniforms: { uTime: { value: 0 }, uOpacity: { value: 0.0 } },
+      vertexShader: `
+        varying vec2 vUv;
+        varying vec3 vNormal;
+        void main() {
+          vUv = uv;
+          vNormal = normalize(normalMatrix * normal);
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        }
+      `,
+      fragmentShader: `
+        uniform float uTime;
+        uniform float uOpacity;
+        varying vec2 vUv;
+        varying vec3 vNormal;
+        float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+        float noise(vec2 p) {
+          vec2 i = floor(p), f = fract(p);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),
+                     mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);
+        }
+        vec3 iridescence(float t) {
+          return 0.5 + 0.5 * cos(6.28318 * (t + vec3(0.0, 0.33, 0.67)));
+        }
+        void main() {
+          float fresnel = pow(max(0.0, 1.0 - abs(normalize(vNormal).z)), 2.5);
+          vec2 p = vUv * 6.0;
+          p += vec2(noise(p + uTime * 0.4), noise(p - uTime * 0.3)) * 1.5;
+          float field = noise(p + uTime * 0.2);
+          float veins = 1.0 - smoothstep(0.0, 0.06, abs(field - 0.5));
+          float pulse = 0.6 + 0.4 * sin(uTime * 2.0 + field * 12.0);
+          float scan  = 0.85 + 0.15 * sin(vUv.y * 300.0 - uTime * 4.0);
+          vec3 col = iridescence(field * 1.5 + fresnel + uTime * 0.1);
+          float intensity = clamp((veins * pulse + fresnel * 0.8 + field * 0.15) * scan, 0.0, 1.8);
+          gl_FragColor = vec4(col * intensity, clamp(intensity * uOpacity, 0.0, 1.0));
+        }
+      `,
+    });
+    const shieldSphere = new THREE.Mesh(new THREE.SphereGeometry(2.35, 48, 48), shieldMat);
+    centerGroup.add(shieldSphere);
+
+    const gyroRings = [];
+    for (let i = 0; i < 2; i++) {
+      const r = new THREE.Mesh(
+        new THREE.TorusGeometry(2.4 + i * 0.32, 0.035, 16, 100),
+        new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0 })
+      );
+      r.rotation.set(i * 1.1, i * 0.6, 0);
+      centerGroup.add(r);
+      gyroRings.push(r);
+    }
+    scene.add(centerGroup);
+
+    const nodeSpecs = [
+      { pos: [-2.75, 2.1, -0.6], color: 0x38bdf8 },
+      { pos: [2.75, 2.1, -0.6], color: 0xf59e0b },
+      { pos: [-2.75, -1.3, 0.4], color: 0x10b981 },
+      { pos: [2.75, -1.3, 0.4], color: 0xef4444 },
+    ];
+    const agents = [];
+    const beams = [];
+    nodeSpecs.forEach((sp) => {
+      const grp = new THREE.Group();
+      grp.position.set(...sp.pos);
+      grp.add(
+        new THREE.Mesh(
+          new THREE.OctahedronGeometry(0.62, 1),
+          new THREE.MeshStandardMaterial({ color: 0x0f172a, emissive: sp.color, emissiveIntensity: 1.2, metalness: 0.7, roughness: 0.2 })
+        ),
+        new THREE.Mesh(
+          new THREE.TorusGeometry(0.88, 0.04, 12, 60),
+          new THREE.MeshBasicMaterial({ color: sp.color })
+        )
+      );
+      scene.add(grp);
+      agents.push(grp);
+
+      const curve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(...sp.pos),
+        new THREE.Vector3(sp.pos[0] * 0.45, sp.pos[1] * 0.45, 0.8),
+        new THREE.Vector3(0, 0, 0),
+      ]);
+      const beam = new THREE.Mesh(
+        new THREE.TubeGeometry(curve, 24, 0.045, 8, false),
+        new THREE.MeshBasicMaterial({ color: sp.color, transparent: true, opacity: 0 })
+      );
+      scene.add(beam);
+      beams.push(beam);
+    });
+
+    const dur = TL.total_duration || 24.0;
+    const tSplit = CUES.b1 ?? dur * 0.16;
+    const tResearch = CUES.b2 ?? dur * 0.30;
+    const tArch = CUES.b3 ?? dur * 0.44;
+    const tBuildQa = CUES.b4 ?? dur * 0.60;
+    const tLock = CUES.b5 ?? dur * 0.74;
+    const tCta = CUES.cta ?? dur * 0.84;
+
+    const statusTag = document.getElementById('status-tag');
+    const pills = [0, 1, 2, 3].map((i) => document.getElementById(`np-${i}`));
+    const ctaOverlay = document.getElementById('cta-overlay');
+
+    window.renderFrameAtTime = function (t) {
+      floorMat.uniforms.uTime.value = t;
+      shieldMat.uniforms.uTime.value = t;
+      shieldMat.uniforms.uOpacity.value = 0.0;
+      ctaOverlay.style.opacity = '0';
+      pills.forEach((p) => p.classList.remove('active', 'alert'));
+
+      if (t < tSplit) {
+        statusTag.textContent = CFG.status_overload || '● SINGLE AGENT OVERLOAD';
+        statusTag.style.color = '#EF4444';
+        coreLight.color.setHex(0xef4444);
+        floorMat.uniforms.uColor.value.setHex(0xef4444);
+        helmet.position.set(Math.sin(t * 48) * 0.06, Math.cos(t * 42) * 0.05, 0);
+        helmet.rotation.y = Math.sin(t * 4) * 0.25;
+        agents.forEach((a) => (a.visible = false));
+        beams.forEach((b) => (b.material.opacity = 0));
+        camera.position.set(Math.sin(t * 9) * 0.08, 0.2, 4.4);
+        camera.lookAt(0, 0, 0);
+      } else {
+        helmet.position.set(0, Math.sin(t * 2.2) * 0.12, 0);
+        helmet.rotation.y = (t - tSplit) * 0.55;
+        const revP = smooth((t - tSplit) / 0.8);
+        agents.forEach((a, idx) => {
+          a.visible = true;
+          a.scale.setScalar(easeOutBack(revP));
+          a.children[0].rotation.y = t * 1.4 + idx;
+          a.children[1].rotation.x = t * 1.8 + idx;
+        });
+
+        if (t < tResearch) {
+          statusTag.textContent = CFG.status_online || '● 4 SPECIALIST NODES ONLINE';
+          statusTag.style.color = '#38BDF8';
+          coreLight.color.setHex(0x38bdf8);
+          floorMat.uniforms.uColor.value.setHex(0x38bdf8);
+          camera.position.set(0, 0.6, lerp(4.6, 8.6, revP));
+          camera.lookAt(0, 0.2, 0);
+        } else if (t < tArch) {
+          pills[0].classList.add('active');
+          statusTag.textContent = `● ${nodeLabels[0] || 'NODE 01'}`;
+          statusTag.style.color = '#38BDF8';
+          beams[0].material.opacity = 0.88;
+          camera.position.set(-2.4, 1.4, 7.6);
+          camera.lookAt(-0.7, 0.6, 0);
+        } else if (t < tBuildQa) {
+          pills[0].classList.add('active');
+          pills[1].classList.add('active');
+          statusTag.textContent = `● ${nodeLabels[1] || 'NODE 02'}`;
+          statusTag.style.color = '#F59E0B';
+          beams[0].material.opacity = 0.4;
+          beams[1].material.opacity = 0.92;
+          gyroRings.forEach((r, i) => {
+            r.material.opacity = 0.78;
+            r.rotation.z = t * (i === 0 ? 1.1 : -1.4);
+          });
+          camera.position.set(2.5, 1.4, 7.6);
+          camera.lookAt(0.7, 0.6, 0);
+        } else if (t < tLock) {
+          pills[2].classList.add('active');
+          pills[3].classList.add('alert');
+          statusTag.textContent = `● ${nodeLabels[2] || 'BUILD'} + ${nodeLabels[3] || 'AUDIT'}`;
+          statusTag.style.color = '#EF4444';
+          coreLight.color.setHex(0x10b981);
+          beams[2].material.opacity = 0.9;
+          beams[3].material.opacity = 0.95 * (0.4 + 0.6 * Math.abs(Math.sin(t * 16)));
+          gyroRings.forEach((r) => (r.material.opacity = 0.6));
+          camera.position.set(Math.sin((t - tBuildQa) * 1.1) * 2.2, -0.5, 7.4);
+          camera.lookAt(0, -0.2, 0);
+        } else {
+          pills.forEach((p) => p.classList.add('active'));
+          statusTag.textContent = t >= tCta ? (CFG.status_cta || '● STEAL THE ARCHITECTURE') : (CFG.status_locked || '● ZERO HALLUCINATIONS');
+          statusTag.style.color = '#00FFAA';
+          coreLight.color.setHex(0x00ffaa);
+          floorMat.uniforms.uColor.value.setHex(0x00ffaa);
+          beams.forEach((b) => (b.material.opacity = 0.65));
+          shieldMat.uniforms.uOpacity.value = 0.85;
+          shieldSphere.rotation.y = -t * 0.5;
+          camera.position.set(Math.sin(t * 0.5) * 1.4, 0.8, 8.8);
+          camera.lookAt(0, 0.2, 0);
+
+          if (t >= tCta) {
+            const cp = easeOutBack((t - tCta) / 0.45);
+            ctaOverlay.style.opacity = clamp((t - tCta) / 0.25).toFixed(2);
+            ctaOverlay.style.transform = `translate(-50%, -50%) scale(${(0.86 + 0.14 * cp).toFixed(3)})`;
+          }
+        }
+      }
+
+      window.KineticHUD.render(document.getElementById('caption-mount'), TL, t, { accent: accentHexStr, uiScale: S });
+      composer.render();
+    };
+
+    Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 2500))]).then(() => {
+      window.renderFrameAtTime(0);
+      window.__READY__ = true;
+    });
+  </script>
+</body>
+</html>

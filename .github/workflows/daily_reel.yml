@@ -1,21 +1,28 @@
-name: Autonomous 5x Daily Reel Cloud Engine
+name: Autonomous 3D AI Reels Engine
 
 on:
   schedule:
-    # 8:00 AM IST (02:30 UTC): Daily Master Run - Produces & Schedules all 5 slots for the day
-    - cron: '30 2 * * *'
-    # Regular slot checks throughout the day in case of makeups
-    - cron: '30 3 * * *'  # 9:00 AM IST (Slot 1)
-    - cron: '30 6 * * *'  # 12:00 PM IST (Slot 2)
-    - cron: '30 9 * * *'  # 3:00 PM IST (Slot 3)
-    - cron: '30 12 * * *' # 6:00 PM IST (Slot 4)
-    - cron: '30 15 * * *' # 9:00 PM IST (Slot 5)
+    # 12:00 PM UTC (5:30 PM IST) -> generates & schedules crisp 3D episode for 7:00 PM IST prime window
+    - cron: '0 12 * * *'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run end-to-end 3D render + QC without posting to Buffer'
+        type: boolean
+        default: false
+      archetype:
+        description: 'Force visual style (optional: eli5_dialogue, sketch_paradox)'
+        type: string
+        default: ''
+      immediate:
+        description: 'Publish immediately via Buffer shareNow instead of scheduling 7:00 PM IST'
+        type: boolean
+        default: false
 
 jobs:
   run-daily-production:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 35
     permissions:
       contents: write
 
@@ -25,34 +32,38 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Setup Python
+      - name: Setup Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
-      - name: Setup Node.js
+      - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Install System FFmpeg & Audio Libraries
+      - name: Install FFmpeg & Audio Libraries
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg libasound2t64 || sudo apt-get install -y ffmpeg libasound2
+          sudo apt-get install -y ffmpeg libsndfile1
 
-      - name: Install Python Dependencies
+      - name: Cache Kokoro & Whisper Models
+        uses: actions/cache@v4
+        with:
+          path: |
+            assets/kokoro
+            ~/.cache/huggingface
+          key: jds-models-${{ runner.os }}-kokoro-whisper-v1
+
+      - name: Install Python & Three.js Dependencies
         run: |
           pip install --upgrade pip
           pip install -r requirements.txt
-          pip install pynacl
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
 
-      - name: Install HyperFrames CLI & Headless Browser
-        run: |
-          npm install -g hyperframes
-          npx hyperframes browser ensure
-
-      - name: Execute Autonomous Daily Production & Scheduling Engine
+      - name: Execute Autonomous 3D Reel Engine
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -64,24 +75,41 @@ jobs:
           BUFFER_CHANNEL_TW: ${{ secrets.BUFFER_CHANNEL_TW }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
-          NEWSDATA_API_KEY: ${{ secrets.NEWSDATA_API_KEY }}
-          NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
-          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
-          APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
           FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID }}
+          DAILY_SLOTS_MODE: "1"
+          RENDER_WIDTH: "1080"
+          RENDER_HEIGHT: "1920"
+          FORCE_ARCHETYPE: ${{ github.event.inputs.archetype || '' }}
+          IMMEDIATE_POST: ${{ github.event.inputs.immediate == 'true' && '1' || '0' }}
+          FORCE_RESCHEDULE: ${{ github.event.inputs.immediate == 'true' && '1' || '0' }}
         run: |
-          python scripts/schedule_all_today.py
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python scripts/schedule_all_today.py --dry-run
+          else
+            python scripts/schedule_all_today.py
+          fi
+
+      - name: Upload 3D Preview Sheet & Video Artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jds-3d-reel-output
+          path: |
+            out/*.mp4
+            out/boss_review/contact_sheet.jpg
+          retention-days: 7
 
       - name: Commit & Push Publication History
+        if: github.event.inputs.dry_run != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add history/published_history.json history/api_budget_ledger.json history/quality_ledger.json docs/posts_data.json || true
-          git commit -m "chore: record autonomous daily publications [skip ci]" || echo "No changes to commit"
+          git add history/published_history.json docs/posts_data.json || true
+          git commit -m "chore: record autonomous 3D reel publication [skip ci]" || echo "No changes to commit"
           git pull --rebase origin main || true
           git push origin main || echo "History push completed"

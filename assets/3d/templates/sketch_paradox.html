@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hand-Drawn Sketch Paradox Engine — JDS</title>
+  <style>
+    @font-face { font-family: 'GeistLocal'; src: url('../fonts/Geist-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    @font-face { font-family: 'JetBrainsMonoLocal'; src: url('../fonts/JetBrainsMono.woff2') format('woff2'); font-weight: 100 900; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #07080A;
+      font-family: 'GeistLocal', -apple-system, sans-serif;
+    }
+    #canvas-wrap {
+      position: relative;
+      width: var(--w, 1080px);
+      height: var(--h, 1920px);
+      overflow: hidden;
+      background: #07080A;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Black Title Band (Trade-Off Paradox reference) */
+    #top-band {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: calc(560px * var(--s, 0.5));
+      background: #07080A;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: calc(40px * var(--s, 0.5)) calc(90px * var(--s, 0.5));
+      z-index: 4;
+      border-bottom: calc(3px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.14);
+    }
+    #hero-title {
+      text-align: center;
+      font-size: calc(118px * var(--s, 0.5));
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      color: #F8FAFC;
+      text-transform: uppercase;
+      margin-top: calc(36px * var(--s, 0.5));
+    }
+    #hero-title .gold {
+      color: #FACC15;
+    }
+
+    /* Center Warm Parchment Sketch Stage */
+    #paper-wrap {
+      position: absolute;
+      top: calc(560px * var(--s, 0.5));
+      left: 0;
+      right: 0;
+      height: calc(2580px * var(--s, 0.5));
+      overflow: hidden;
+      background: #EAE4D3;
+      z-index: 2;
+    }
+    #paper {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    #paper-vignette {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 50%, rgba(234, 228, 211, 0) 48%, rgba(24, 18, 10, 0.34) 100%);
+    }
+
+    /* Bottom Black Narration Band */
+    #bottom-band {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: calc(700px * var(--s, 0.5));
+      background: #07080A;
+      border-top: calc(3px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: calc(40px * var(--s, 0.5)) calc(110px * var(--s, 0.5));
+      z-index: 4;
+    }
+    #narration-caption {
+      text-align: center;
+      font-size: calc(82px * var(--s, 0.5));
+      font-weight: 800;
+      line-height: 1.24;
+      color: #F8FAFC;
+      letter-spacing: -0.015em;
+    }
+    #narration-caption .kw {
+      color: #FACC15;
+    }
+    #handle-foot {
+      position: absolute;
+      bottom: calc(90px * var(--s, 0.5));
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(28px * var(--s, 0.5));
+      font-weight: 700;
+      color: rgba(248, 250, 252, 0.45);
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-wrap">
+    <div id="top-band">
+      <div id="hero-title">THE <span class="gold">EFFORT</span><br />PARADOX</div>
+    </div>
+
+    <div id="paper-wrap">
+      <canvas id="paper"></canvas>
+      <div id="paper-vignette"></div>
+    </div>
+
+    <div id="bottom-band">
+      <div id="narration-caption"></div>
+      <div id="handle-foot">@jayant.digitalstudio</div>
+    </div>
+  </div>
+
+  <script>
+    (async function () {
+      const params = new URLSearchParams(location.search);
+      const [TL, CFG] = await Promise.all([
+        fetch(params.get('tl') || '../../timeline.json').then((r) => r.json()),
+        fetch(params.get('cfg') || '../../scene_config.json').then((r) => r.json()).catch(() => ({})),
+      ]);
+
+      const W = CFG.width || TL.width || 1080;
+      const H = CFG.height || TL.height || 1920;
+      const S = W / 2160;
+      const wrap = document.getElementById('canvas-wrap');
+      wrap.style.setProperty('--w', W + 'px');
+      wrap.style.setProperty('--h', H + 'px');
+      wrap.style.setProperty('--s', String(S));
+
+      // Header title split (first highlight word in gold)
+      const SK = CFG.sketch || {};
+      const tWhite1 = SK.title_line1 || 'THE EFFORT';
+      const tGold = SK.title_gold || 'EFFORT';
+      const tWhite2 = SK.title_line2 || 'PARADOX';
+      const esc = (s) => String(s || '').replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+      const renderTitle = () => {
+        const l1 = esc(tWhite1).replace(new RegExp(esc(tGold), 'i'), (m) => `<span class="gold">${m}</span>`);
+        const l2 = esc(tWhite2).replace(new RegExp(esc(tGold), 'i'), (m) => `<span class="gold">${m}</span>`);
+        document.getElementById('hero-title').innerHTML = l2 ? `${l1}<br/>${l2}` : l1;
+      };
+      renderTitle();
+      if (CFG.top_badge) {
+        document.getElementById('handle-foot').textContent = CFG.top_badge;
+      }
+
+      const paperWrap = document.getElementById('paper-wrap');
+      const canvas = document.getElementById('paper');
+      const cW = Math.round(W);
+      const cH = Math.round(2580 * S);
+      canvas.width = cW;
+      canvas.height = cH;
+      const ctx = canvas.getContext('2d');
+
+      // Pre-bake seamless subtle organic paper grain tile once (deterministic)
+      const grainCanvas = document.createElement('canvas');
+      grainCanvas.width = 256;
+      grainCanvas.height = 256;
+      const gctx = grainCanvas.getContext('2d');
+      const gImg = gctx.createImageData(256, 256);
+      let seed = 1337;
+      const rand = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+      for (let i = 0; i < gImg.data.length; i += 4) {
+        const v = 228 + Math.round((rand() - 0.5) * 26);
+        gImg.data[i] = v;
+        gImg.data[i + 1] = Math.round(v * 0.975);
+        gImg.data[i + 2] = Math.round(v * 0.90);
+        gImg.data[i + 3] = 255;
+      }
+      gctx.putImageData(gImg, 0, 0);
+      const paperPattern = ctx.createPattern(grainCanvas, 'repeat');
+
+      const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+      const ease = (t) => 1 - Math.pow(1 - clamp(t), 3);
+      const lerp = (a, b, t) => a + (b - a) * t;
+
+      // Hand-drawn ink helpers with deterministic subtle wobble & progressive stroke reveal
+      function hashJitter(n) {
+        const s = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+        return (s - Math.floor(s)) - 0.5;
+      }
+
+      function sketchLine(x1, y1, x2, y2, prog = 1, color = '#1A1916', width = 5, seedId = 1, dashed = false) {
+        if (prog <= 0.01) return;
+        const p = clamp(prog);
+        const ex = lerp(x1, x2, p);
+        const ey = lerp(y1, y2, p);
+        const dist = Math.hypot(ex - x1, ey - y1);
+        const steps = Math.max(2, Math.floor(dist / 14));
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        if (dashed) ctx.setLineDash([10, 9]);
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        for (let i = 1; i <= steps; i++) {
+          const f = i / steps;
+          const jx = (i === steps ? 0 : hashJitter(seedId * 31 + i) * 3.4);
+          const jy = (i === steps ? 0 : hashJitter(seedId * 71 + i) * 3.4);
+          ctx.lineTo(lerp(x1, ex, f) + jx, lerp(y1, ey, f) + jy);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function sketchRect(x, y, w, h, prog = 1, color = '#1A1916', width = 4.5, seedId = 10) {
+        if (prog <= 0.01) return;
+        const p = clamp(prog) * 4;
+        sketchLine(x, y, x + w, y, clamp(p), color, width, seedId + 1);
+        sketchLine(x + w, y, x + w, y + h, clamp(p - 1), color, width, seedId + 2);
+        sketchLine(x + w, y + h, x, y + h, clamp(p - 2), color, width, seedId + 3);
+        sketchLine(x, y + h, x, y, clamp(p - 3), color, width, seedId + 4);
+      }
+
+      function sketchCircle(cx, cy, r, prog = 1, color = '#DC2626', width = 5, seedId = 20, dashed = false) {
+        if (prog <= 0.01) return;
+        const p = clamp(prog);
+        const segs = 36;
+        const maxSeg = Math.max(1, Math.floor(segs * p));
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.lineCap = 'round';
+        if (dashed) ctx.setLineDash([16, 12]);
+        ctx.beginPath();
+        for (let i = 0; i <= maxSeg; i++) {
+          const ang = -Math.PI / 2 + (i / segs) * Math.PI * 2;
+          const wobble = 1 + hashJitter(seedId * 17 + i) * 0.045;
+          const px = cx + Math.cos(ang) * r * wobble;
+          const py = cy + Math.sin(ang) * r * wobble;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function sketchArrow(x1, y1, x2, y2, prog = 1, color = '#DC2626', width = 4.5, seedId = 30) {
+        if (prog <= 0.01) return;
+        sketchLine(x1, y1, x2, y2, clamp(prog * 1.25), color, width, seedId);
+        if (prog > 0.72) {
+          const hp = clamp((prog - 0.72) / 0.28);
+          const ang = Math.atan2(y2 - y1, x2 - x1);
+          const len = 22 * hp;
+          sketchLine(x2, y2, x2 - Math.cos(ang - 0.5) * len, y2 - Math.sin(ang - 0.5) * len, 1, color, width, seedId + 5);
+          sketchLine(x2, y2, x2 - Math.cos(ang + 0.5) * len, y2 - Math.sin(ang + 0.5) * len, 1, color, width, seedId + 6);
+        }
+      }
+
+      function sketchCrossOut(cx, cy, w, prog = 1, color = '#DC2626') {
+        if (prog <= 0.01) return;
+        sketchLine(cx - w / 2, cy - 12, cx + w / 2, cy + 12, clamp(prog * 2), color, 6, 91);
+        sketchLine(cx + w / 2, cy - 10, cx - w / 2, cy + 10, clamp((prog - 0.45) * 2), color, 5.5, 92);
+      }
+
+      function sketchStickman(cx, cy, scale = 1, prog = 1, { color = '#1A1916', dashed = false, mood = 'neutral', armUp = false, prop = '' } = {}) {
+        if (prog <= 0.01) return;
+        const p = clamp(prog);
+        const s = scale;
+        sketchCircle(cx, cy - 58 * s, 24 * s, clamp(p * 3), color, 4.5, 50, dashed);
+        sketchLine(cx, cy - 34 * s, cx, cy + 32 * s, clamp((p - 0.2) * 3), color, 4.5, 51, dashed);
+        // Legs
+        sketchLine(cx, cy + 32 * s, cx - 22 * s, cy + 84 * s, clamp((p - 0.35) * 3), color, 4.5, 52, dashed);
+        sketchLine(cx, cy + 32 * s, cx + 22 * s, cy + 84 * s, clamp((p - 0.40) * 3), color, 4.5, 53, dashed);
+        // Arms
+        const lArmY = armUp ? cy - 28 * s : cy + 6 * s;
+        const rArmY = prop ? cy - 12 * s : (armUp ? cy - 32 * s : cy + 8 * s);
+        sketchLine(cx, cy - 12 * s, cx - 34 * s, lArmY, clamp((p - 0.48) * 3), color, 4.5, 54, dashed);
+        sketchLine(cx, cy - 12 * s, cx + 38 * s, rArmY, clamp((p - 0.52) * 3), color, 4.5, 55, dashed);
+        // Eyes / mood
+        if (p > 0.65 && !dashed) {
+          ctx.save();
+          ctx.fillStyle = color;
+          ctx.beginPath(); ctx.arc(cx - 8 * s, cy - 62 * s, 3 * s, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(cx + 8 * s, cy - 62 * s, 3 * s, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          if (mood === 'sad') ctx.arc(cx, cy - 42 * s, 8 * s, Math.PI * 1.15, Math.PI * 1.85);
+          else if (mood === 'happy') ctx.arc(cx, cy - 52 * s, 9 * s, 0.15 * Math.PI, 0.85 * Math.PI);
+          else { ctx.moveTo(cx - 7 * s, cy - 48 * s); ctx.lineTo(cx + 7 * s, cy - 48 * s); }
+          ctx.stroke();
+          ctx.restore();
+        }
+        // Optional hand prop
+        if (prop === 'phone' && p > 0.6) {
+          sketchRect(cx + 32 * s, rArmY - 18 * s, 20 * s, 32 * s, clamp((p - 0.6) * 3), '#2563EB', 3.5, 66);
+        } else if (prop === 'pencil' && p > 0.6) {
+          sketchLine(cx + 36 * s, rArmY, cx + 62 * s, rArmY - 26 * s, clamp((p - 0.6) * 3), '#D97706', 4.5, 67);
+        }
+      }
+
+      function sketchLabel(txt, x, y, prog = 1, { size = 34, color = '#1A1916', align = 'center', weight = 800, mono = false } = {}) {
+        if (prog <= 0.08) return;
+        ctx.save();
+        ctx.globalAlpha = clamp((prog - 0.08) * 3.5);
+        ctx.fillStyle = color;
+        ctx.font = `${weight} ${size}px ${mono ? '"JetBrainsMonoLocal", monospace' : '"GeistLocal", sans-serif'}`;
+        ctx.textAlign = align;
+        ctx.textBaseline = 'middle';
+        ctx.fillText(String(txt || ''), x, y);
+        ctx.restore();
+      }
+
+      // Scene data driven cleanly from script metadata or smart paradox defaults
+      const S0 = SK.z0 || { actor: 'YOU', action: 'JUST 1 CLICK', struck: 'YOUR EDGE', alt: 'GHOST SKILL' };
+      const S1 = SK.z1 || { left_box: 'EASY OUTPUT', right_box: 'SKIPPED FRICTION', verdict: 'ZERO STRUGGLE = ZERO CONFIDENCE' };
+      const S2 = SK.z2 || { stat: '23 MIN', sub: 'FOCUS COST PER CHECK', crossed: 'FREE MULTITASKING', truth: 'ATTENTION RESIDUE' };
+      const S3 = SK.z3 || { thesis_top: 'THE PARADOX OF', thesis_big: 'EFFORTLESS AI', strike_line: 'growth without friction', stamp: "DOESN'T EXIST" };
+      const S4 = SK.z4 || { left_lbl: 'ANSWERS YOU BORROW', right_lbl: 'REPS YOU KEEP', center_tag: 'OWN YOUR EDGE' };
+
+      // 5 wide spatial zones on virtual world (centered comfortably so zero crop occurs)
+      const camTargets = [
+        { x: 460, y: 390, zoom: 1.18 },   // Beat 0: Zoom in upper-left You + Click + Ghost alternative
+        { x: 1260, y: 390, zoom: 1.18 },  // Beat 1: Pan right across branching consequence
+        { x: 520, y: 940, zoom: 1.16 },   // Beat 2: Pan down-left to big circled metric & crossed illusion
+        { x: 1260, y: 960, zoom: 1.16 },  // Beat 3: Pan right to circled thesis paradox
+        { x: 860, y: 1420, zoom: 1.15 },  // Beat 4: Pan down to contrast split
+        { x: 860, y: 880, zoom: 0.62 },   // Beat 5/CTA: Clean full-sheet overview with generous margins!
+      ];
+
+      const beats = TL.beats || [];
+      const words = TL.words || [];
+
+      function getCaptionPhrase(t) {
+        if (!words.length) {
+          let active = beats[0] || {};
+          for (const b of beats) if (t >= b.start) active = b;
+          return esc(active.text || '');
+        }
+        let wi = 0;
+        for (let i = 0; i < words.length; i++) {
+          if (t >= words[i].start) wi = i;
+        }
+        // Group words cleanly in 5-word readable subtitle windows
+        const chunkIdx = Math.floor(wi / 5);
+        const start = chunkIdx * 5;
+        const slice = words.slice(start, start + 5);
+        return slice.map((w, idx) => {
+          const isCur = (start + idx) === wi;
+          return isCur ? `<span class="kw">${esc(w.word)}</span>` : esc(w.word);
+        }).join(' ');
+      }
+
+      function renderWorld(beatIdx, beatProg, totalBeats) {
+        // Compute time progress inside each of the 6 paper zones
+        const p0 = beatIdx > 0 ? 1 : ease(beatProg * 1.3 + 0.2);
+        const p1 = beatIdx > 1 ? 1 : beatIdx === 1 ? ease(beatProg * 1.3 + 0.15) : 0;
+        const p2 = beatIdx > 2 ? 1 : beatIdx === 2 ? ease(beatProg * 1.3 + 0.15) : 0;
+        const p3 = beatIdx > 3 ? 1 : beatIdx === 3 ? ease(beatProg * 1.3 + 0.15) : 0;
+        const p4 = beatIdx > 4 ? 1 : beatIdx === 4 ? ease(beatProg * 1.3 + 0.15) : 0;
+
+        // Zone 0 (center ~420, 360)
+        sketchLabel(S0.actor, 270, 210, p0, { size: 32, weight: 900 });
+        sketchStickman(270, 340, 1.05, p0, { mood: 'sad', prop: 'phone' });
+        sketchArrow(335, 315, 455, 315, p0, '#DC2626', 4.5, 11);
+        sketchRect(465, 282, 220, 66, p0, '#2563EB', 4.5, 12);
+        sketchLabel(S0.action, 575, 315, p0, { size: 24, color: '#2563EB', weight: 900 });
+        sketchLabel('OR', 380, 440, clamp((p0 - 0.3) * 2), { size: 24, color: '#64748B' });
+        sketchStickman(575, 445, 0.78, clamp((p0 - 0.35) * 2.5), { dashed: true, color: '#475569' });
+        sketchRect(465, 520, 220, 54, clamp((p0 - 0.45) * 2.5), '#DC2626', 3.5, 15);
+        sketchLabel(S0.struck, 575, 547, clamp((p0 - 0.45) * 2.5), { size: 22, weight: 800 });
+        sketchCrossOut(575, 547, 195, clamp((p0 - 0.65) * 3.0), '#DC2626');
+
+        // Zone 1 (center ~1260, 380)
+        sketchStickman(1070, 360, 1.0, p1, { armUp: true, prop: 'pencil' });
+        sketchArrow(1125, 320, 1255, 275, p1, '#16A34A', 4.5, 21);
+        sketchRect(1265, 240, 250, 64, p1, '#16A34A', 4.5, 22);
+        sketchLabel(S1.left_box, 1390, 272, p1, { size: 23, color: '#15803D', weight: 900 });
+        sketchArrow(1125, 360, 1255, 405, clamp((p1 - 0.2) * 2), '#DC2626', 4.5, 23);
+        sketchRect(1265, 372, 250, 64, clamp((p1 - 0.25) * 2), '#DC2626', 4.5, 24);
+        sketchLabel(S1.right_box, 1390, 404, clamp((p1 - 0.25) * 2), { size: 22, color: '#B91C1C', weight: 900 });
+        sketchLabel(S1.verdict, 1270, 520, clamp((p1 - 0.5) * 2.5), { size: 26, color: '#DC2626', weight: 900 });
+        sketchLine(1035, 542, 1505, 542, clamp((p1 - 0.62) * 3), '#DC2626', 4, 25);
+
+        // Zone 2 (center ~520, 940)
+        sketchCircle(520, 895, 130, p2, '#1A1916', 5.5, 31, false);
+        sketchCircle(520, 895, 165, clamp((p2 - 0.2) * 2), '#DC2626', 4, 32, true);
+        sketchLabel(S2.stat, 520, 895, clamp(p2 * 1.6), { size: 60, color: '#DC2626', weight: 900 });
+        sketchLabel(S2.sub, 520, 725, clamp((p2 - 0.1) * 2), { size: 26, color: '#DC2626', weight: 800 });
+        sketchRect(350, 1075, 340, 56, clamp((p2 - 0.35) * 2.5), '#1A1916', 4, 33);
+        sketchLabel(S2.crossed, 520, 1103, clamp((p2 - 0.35) * 2.5), { size: 25, weight: 800 });
+        sketchCrossOut(520, 1103, 300, clamp((p2 - 0.55) * 3), '#DC2626');
+        sketchLabel(S2.truth, 520, 1170, clamp((p2 - 0.68) * 3), { size: 28, color: '#2563EB', weight: 900 });
+
+        // Zone 3 (center ~1260, 960)
+        sketchLabel(S3.thesis_top, 1260, 770, p3, { size: 30, color: '#475569', weight: 800 });
+        sketchCircle(1260, 935, 155, clamp((p3 - 0.12) * 2), '#DC2626', 6, 41, false);
+        sketchLabel(S3.thesis_big, 1260, 935, clamp((p3 - 0.18) * 2), { size: 40, color: '#B45309', weight: 900 });
+        sketchLabel(S3.strike_line, 1260, 1135, clamp((p3 - 0.38) * 2.5), { size: 28, weight: 700 });
+        sketchCrossOut(1260, 1135, 310, clamp((p3 - 0.52) * 3), '#DC2626');
+        sketchLabel(S3.stamp, 1260, 1198, clamp((p3 - 0.66) * 3), { size: 34, color: '#DC2626', weight: 900 });
+
+        // Zone 4 (center ~840, 1440)
+        sketchStickman(630, 1445, 0.95, p4, { mood: 'sad' });
+        sketchLabel(S4.left_lbl, 630, 1315, clamp(p4 * 1.8), { size: 25, color: '#B91C1C', weight: 900 });
+        sketchArrow(710, 1435, 975, 1435, clamp((p4 - 0.2) * 2.5), '#16A34A', 5, 51);
+        sketchRect(760, 1398, 175, 42, clamp((p4 - 0.3) * 2.5), '#16A34A', 3.5, 52);
+        sketchLabel(S4.center_tag, 847, 1419, clamp((p4 - 0.3) * 2.5), { size: 20, color: '#15803D', weight: 900 });
+        sketchStickman(1070, 1445, 1.05, clamp((p4 - 0.4) * 2.5), { mood: 'happy', armUp: true });
+        sketchLabel(S4.right_lbl, 1070, 1315, clamp((p4 - 0.45) * 2.5), { size: 27, color: '#15803D', weight: 900 });
+      }
+
+      window.renderFrameAtTime = function (t) {
+        let bIdx = 0;
+        for (let i = 0; i < beats.length; i++) {
+          if (t >= beats[i].start) bIdx = i;
+        }
+        const cur = beats[bIdx] || { start: 0, end: 4 };
+        const dur = Math.max(0.3, (cur.end || cur.start + 4) - cur.start);
+        const bp = clamp((t - cur.start) / dur);
+
+        // Smooth camera interpolation between zones
+        const total = Math.max(1, beats.length);
+        const camIdx = bIdx >= total - 1 ? 5 : Math.min(4, bIdx);
+        const prevIdx = Math.max(0, camIdx - 1);
+        const moveMix = ease(clamp(bp * 4.2));
+        const cA = camTargets[prevIdx] || camTargets[0];
+        const cB = camTargets[camIdx] || camTargets[0];
+        const camX = lerp(cA.x, cB.x, bIdx === 0 ? 1 : moveMix);
+        const camY = lerp(cA.y, cB.y, bIdx === 0 ? 1 : moveMix);
+        const camZoom = lerp(cA.zoom, cB.zoom, bIdx === 0 ? 1 : moveMix);
+
+        ctx.clearRect(0, 0, cW, cH);
+        ctx.fillStyle = paperPattern || '#EAE4D3';
+        ctx.fillRect(0, 0, cW, cH);
+
+        ctx.save();
+        ctx.translate(cW / 2, cH / 2);
+        ctx.scale(camZoom * (cW / 1080), camZoom * (cW / 1080));
+        ctx.translate(-camX, -camY);
+        renderWorld(bIdx, bp, total);
+        ctx.restore();
+
+        document.getElementById('narration-caption').innerHTML = getCaptionPhrase(t);
+      };
+
+      Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 2000))]).then(() => {
+        window.renderFrameAtTime(0);
+        window.__READY__ = true;
+      });
+    })();
+  </script>
+</body>
+</html>

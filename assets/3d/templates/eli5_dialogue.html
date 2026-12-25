@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ELI5 3D Classroom Dialogue — JDS</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../../../node_modules/three/build/three.module.js",
+        "three/addons/": "../../../node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    @font-face { font-family: 'GeistLocal'; src: url('../fonts/Geist-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    @font-face { font-family: 'JetBrainsMonoLocal'; src: url('../fonts/JetBrainsMono.woff2') format('woff2'); font-weight: 100 900; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #101827;
+      font-family: 'GeistLocal', -apple-system, sans-serif;
+    }
+    #canvas-wrap {
+      position: relative;
+      width: var(--w, 1080px);
+      height: var(--h, 1920px);
+      overflow: hidden;
+    }
+    #webgl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    #hud { position: absolute; inset: 0; pointer-events: none; }
+    #top-pill {
+      position: absolute;
+      top: calc(96px * var(--s, 0.5));
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: calc(18px * var(--s, 0.5));
+      padding: calc(14px * var(--s, 0.5)) calc(36px * var(--s, 0.5));
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      border: calc(2px * var(--s, 0.5)) solid rgba(255, 190, 80, 0.45);
+      backdrop-filter: blur(calc(18px * var(--s, 0.5)));
+      color: #FFFFFF;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(26px * var(--s, 0.5));
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    #speech-bubble {
+      position: absolute;
+      top: calc(208px * var(--s, 0.5));
+      left: 50%;
+      transform: translateX(-50%);
+      max-width: calc(1740px * var(--s, 0.5));
+      padding: calc(30px * var(--s, 0.5)) calc(50px * var(--s, 0.5));
+      border-radius: calc(36px * var(--s, 0.5));
+      background: rgba(20, 28, 42, 0.90);
+      border: calc(3px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 calc(28px * var(--s, 0.5)) calc(70px * var(--s, 0.5)) rgba(0, 0, 0, 0.45);
+      color: #F8FAFC;
+      font-size: calc(54px * var(--s, 0.5));
+      font-weight: 800;
+      line-height: 1.3;
+      text-align: center;
+      backdrop-filter: blur(calc(16px * var(--s, 0.5)));
+    }
+    #speech-bubble .spk-tag {
+      display: block;
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(24px * var(--s, 0.5));
+      font-weight: 800;
+      letter-spacing: 0.10em;
+      margin-bottom: calc(10px * var(--s, 0.5));
+      color: #F59E0B;
+      text-transform: uppercase;
+    }
+    #caption-mount {
+      position: absolute;
+      left: calc(90px * var(--s, 0.5));
+      right: calc(90px * var(--s, 0.5));
+      top: calc(2920px * var(--s, 0.5));
+      display: flex;
+      justify-content: center;
+      opacity: 0.0;
+    }
+    #handle-pill {
+      position: absolute;
+      top: calc(3120px * var(--s, 0.5));
+      left: 50%;
+      transform: translateX(-50%);
+      padding: calc(14px * var(--s, 0.5)) calc(36px * var(--s, 0.5));
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.76);
+      border: calc(2px * var(--s, 0.5)) solid rgba(255, 255, 255, 0.16);
+      color: rgba(255, 255, 255, 0.9);
+      font-family: 'JetBrainsMonoLocal', monospace;
+      font-size: calc(30px * var(--s, 0.5));
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-wrap">
+    <canvas id="webgl"></canvas>
+    <div id="hud">
+      <div id="top-pill">
+        <span id="dot" style="display:inline-block;width:calc(20px * var(--s, 0.5));height:calc(20px * var(--s, 0.5));border-radius:50%;background:#F59E0B"></span>
+        <span id="top-badge-text">EXPLAIN LIKE I'M 5</span>
+      </div>
+      <div id="speech-bubble"><span class="spk-tag" id="spk-tag">CURIOUS</span><span id="speech-text">...</span></div>
+      <div id="caption-mount"></div>
+      <div id="handle-pill">@jayant.digitalstudio</div>
+    </div>
+  </div>
+
+  <script src="../shared/kinetic_hud.js"></script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+    import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+    import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+    const params = new URLSearchParams(window.location.search);
+    const tlUrl = params.get('tl') || '../../timeline.json';
+    const cfgUrl = params.get('cfg') || '../../scene_config.json';
+
+    const [TL, CFG] = await Promise.all([
+      fetch(tlUrl).then((r) => r.json()),
+      fetch(cfgUrl).then((r) => r.json()).catch(() => ({}))
+    ]);
+
+    const W = CFG.width || TL.width || 1080;
+    const H = CFG.height || TL.height || 1920;
+    const S = W / 2160;
+    const accentHexStr = CFG.accent_hex || '#F59E0B';
+
+    document.documentElement.style.setProperty('--w', `${W}px`);
+    document.documentElement.style.setProperty('--h', `${H}px`);
+    document.documentElement.style.setProperty('--s', `${S}`);
+    document.body.style.width = `${W}px`;
+    document.body.style.height = `${H}px`;
+
+    document.getElementById('top-badge-text').textContent = CFG.top_badge || "EXPLAIN LIKE I'M 5 · AI ARCHITECTURE";
+    document.getElementById('dot').style.background = accentHexStr;
+
+    const WB = CFG.whiteboard || {
+      title: 'CHATBOT vs AI AGENT',
+      intro_line1: 'Same AI brain...',
+      intro_line2: 'Totally different power.',
+      problem_badge: '📄 STATIC TEXT ONLY',
+      problem_quote: '"Good luck doing it manually!"',
+      steps: [
+        { icon: '🧠', label: '1. PLAN' },
+        { icon: '🔌', label: '2. TOOLS' },
+        { icon: '⚡', label: '3. EXECUTE' },
+        { icon: '✅', label: '4. VERIFY' },
+      ],
+      summary_old: 'OLD WAY = TALKS',
+      summary_new: 'AGENT = EXECUTES ✓',
+      cta_line: `COMMENT "${CFG.cta_keyword || 'AGENT'}" FOR BLUEPRINT`,
+    };
+
+    const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+    const lerp = (a, b, t) => a + (b - a) * t;
+
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('webgl'), antialias: true, powerPreference: 'high-performance' });
+    renderer.setSize(W, H, false);
+    renderer.setPixelRatio(1);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 0.88;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x162236);
+    scene.fog = new THREE.Fog(0x162236, 14, 38);
+
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.35;
+
+    const camera = new THREE.PerspectiveCamera(36, W / H, 0.1, 100);
+    camera.position.set(0, 2.3, 8.8);
+
+    const composer = new EffectComposer(renderer);
+    composer.addPass(new RenderPass(scene, camera));
+    composer.addPass(new OutputPass());
+
+    const sun = new THREE.DirectionalLight(0xffe6b8, 1.55);
+    sun.position.set(5, 8, 6);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(1024, 1024);
+    scene.add(sun);
+    scene.add(new THREE.HemisphereLight(0x88bbee, 0x3b2a1e, 0.55));
+
+    const floor = new THREE.Mesh(
+      new THREE.PlaneGeometry(30, 30),
+      new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.75 })
+    );
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    const backWall = new THREE.Mesh(
+      new THREE.PlaneGeometry(24, 14),
+      new THREE.MeshStandardMaterial({ color: 0x1b2b44, roughness: 0.85 })
+    );
+    backWall.position.set(0, 5.5, -3.4);
+    backWall.receiveShadow = true;
+    scene.add(backWall);
+
+    // Cityscape Window
+    try {
+      const cityTex = await new THREE.TextureLoader().loadAsync(CFG.backdrop_url || '../backdrops/city_window.png');
+      cityTex.colorSpace = THREE.SRGBColorSpace;
+      const winFrame = new THREE.Mesh(
+        new THREE.BoxGeometry(4.4, 2.7, 0.14),
+        new THREE.MeshStandardMaterial({ color: 0x3b281c, roughness: 0.6 })
+      );
+      winFrame.position.set(-4.3, 3.3, -3.25);
+      scene.add(winFrame);
+      const winGlass = new THREE.Mesh(
+        new THREE.PlaneGeometry(4.05, 2.38),
+        new THREE.MeshBasicMaterial({ map: cityTex })
+      );
+      winGlass.position.set(-4.3, 3.3, -3.17);
+      scene.add(winGlass);
+    } catch (_) {}
+
+    // Desk, Stacked Books & Coffee Mug
+    const deskTop = new THREE.Mesh(
+      new THREE.BoxGeometry(6.8, 0.18, 1.8),
+      new THREE.MeshStandardMaterial({ color: 0x8b5a36, roughness: 0.62 })
+    );
+    deskTop.position.set(0, 1.18, 0.85);
+    deskTop.castShadow = true;
+    deskTop.receiveShadow = true;
+    scene.add(deskTop);
+
+    [0x3b82f6, 0x10b981, 0xf59e0b].forEach((col, i) => {
+      const bk = new THREE.Mesh(
+        new THREE.BoxGeometry(1.05 - i * 0.06, 0.15, 0.80 - i * 0.04),
+        new THREE.MeshStandardMaterial({ color: col, roughness: 0.48 })
+      );
+      bk.position.set(1.52, 1.32 + i * 0.15, 0.78);
+      bk.rotation.y = (i - 1) * 0.12;
+      bk.castShadow = true;
+      bk.receiveShadow = true;
+      scene.add(bk);
+    });
+
+    const mug = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.14, 0.13, 0.28, 24),
+      new THREE.MeshStandardMaterial({ color: 0xdbeafe, roughness: 0.35 })
+    );
+    mug.position.set(-0.15, 1.41, 0.92);
+    mug.castShadow = true;
+    scene.add(mug);
+
+    // Dynamic 1400x820 Whiteboard (elevated cleanly above desk & robot)
+    const wbCanvas = document.createElement('canvas');
+    wbCanvas.width = 1400;
+    wbCanvas.height = 820;
+    const wbCtx = wbCanvas.getContext('2d');
+    const wbTex = new THREE.CanvasTexture(wbCanvas);
+    wbTex.colorSpace = THREE.SRGBColorSpace;
+
+    const boardFrame = new THREE.Mesh(
+      new THREE.BoxGeometry(5.1, 3.0, 0.12),
+      new THREE.MeshStandardMaterial({ color: 0x475569, metalness: 0.5, roughness: 0.3 })
+    );
+    boardFrame.position.set(-0.1, 3.85, -2.1);
+    scene.add(boardFrame);
+
+    const boardFace = new THREE.Mesh(
+      new THREE.PlaneGeometry(4.85, 2.78),
+      new THREE.MeshBasicMaterial({ map: wbTex })
+    );
+    boardFace.position.set(-0.1, 3.85, -2.03);
+    scene.add(boardFace);
+
+    function fitText(ctx, txt, maxW, startSize, fontSuffix, minSize = 18) {
+      let sz = startSize;
+      while (sz >= minSize) {
+        ctx.font = `900 ${sz}px ${fontSuffix}`;
+        if (ctx.measureText(txt).width <= maxW) break;
+        sz -= 2;
+      }
+      if (ctx.measureText(txt).width > maxW) {
+        while (txt.length > 4 && ctx.measureText(txt + '…').width > maxW) {
+          txt = txt.slice(0, -1);
+        }
+        txt += '…';
+      }
+      return txt;
+    }
+
+    function drawDiagramArrow(ctx, x1, y1, x2, y2, color, prog) {
+      if (prog <= 0.02) return;
+      const p = clamp(prog);
+      const ex = lerp(x1, x2, p);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 7;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(ex, y1);
+      ctx.stroke();
+      if (p > 0.75) {
+        const len = 20 * clamp((p - 0.75) * 4);
+        ctx.beginPath();
+        ctx.moveTo(ex - len, y1 - 12);
+        ctx.lineTo(ex, y1);
+        ctx.lineTo(ex - len, y1 + 12);
+        ctx.stroke();
+      }
+    }
+
+    function drawStickFigure(ctx, cx, cy, s, prog, color = '#1E293B') {
+      if (prog <= 0.02) return;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 6;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.arc(cx, cy - 52 * s, 26 * s, 0, Math.PI * 2 * clamp(prog * 2));
+      ctx.stroke();
+      if (prog > 0.25) {
+        ctx.beginPath();
+        ctx.moveTo(cx, cy - 26 * s);
+        ctx.lineTo(cx, cy + 44 * s);
+        ctx.moveTo(cx - 32 * s, cy + 2 * s);
+        ctx.lineTo(cx + 32 * s, cy + 2 * s);
+        ctx.moveTo(cx, cy + 44 * s);
+        ctx.lineTo(cx - 26 * s, cy + 92 * s);
+        ctx.moveTo(cx, cy + 44 * s);
+        ctx.lineTo(cx + 26 * s, cy + 92 * s);
+        ctx.stroke();
+      }
+    }
+
+    function drawWhiteboard(mode, p) {
+      const ctx = wbCtx;
+      ctx.fillStyle = '#F8FAFC';
+      ctx.fillRect(0, 0, 1400, 820);
+      ctx.strokeStyle = '#E2E8F0';
+      ctx.lineWidth = 2;
+      for (let x = 0; x < 1400; x += 70) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 820); ctx.stroke(); }
+      for (let y = 0; y < 820; y += 70) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1400, y); ctx.stroke(); }
+
+      ctx.fillStyle = '#0F172A';
+      ctx.textAlign = 'center';
+      const titleTxt = fitText(ctx, WB.title || 'AI vs YOUR BRAIN', 1240, 56, '"GeistLocal", sans-serif', 30);
+      ctx.fillText(titleTxt, 700, 102);
+      ctx.strokeStyle = '#CBD5E1';
+      ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.moveTo(120, 138); ctx.lineTo(1280, 138); ctx.stroke();
+
+      const jargons = WB.jargon_words || ['shortcuts', 'prompts', 'effortless'];
+      const metaphorNodes = (WB.metaphor_nodes || [
+        { role: 'YOU', eq: 'showed up', color: '#2563EB' },
+        { role: 'ROBOT', eq: 'lifted weight', color: '#EF4444' },
+        { role: 'MUSCLE', eq: 'stayed zero', color: '#0F172A' },
+      ]).slice(0, 3);
+
+      if (mode === 'intro') {
+        const xs = [300, 700, 1100];
+        jargons.slice(0, 3).forEach((jw, i) => {
+          ctx.fillStyle = '#1D4ED8';
+          ctx.font = '800 44px "GeistLocal", sans-serif';
+          ctx.fillText(jw, xs[i], 300);
+          if (p > 0.25 + i * 0.18) {
+            const sp = clamp((p - (0.25 + i * 0.18)) * 4);
+            ctx.strokeStyle = '#DC2626';
+            ctx.lineWidth = 8;
+            ctx.beginPath();
+            ctx.moveTo(xs[i] - 120, 300);
+            ctx.lineTo(lerp(xs[i] - 120, xs[i] + 120, sp), 300);
+            ctx.stroke();
+          }
+        });
+        if (p > 0.55) {
+          ctx.fillStyle = '#0F172A';
+          ctx.font = '900 54px "GeistLocal", sans-serif';
+          ctx.fillText(fitText(ctx, WB.intro_line2 || 'Okay. Imagine a gym.', 1100, 54, '"GeistLocal", sans-serif'), 700, 520);
+        }
+      } else if (mode === 'problem') {
+        drawStickFigure(ctx, 290, 390, 1.25, clamp(p * 1.8), '#1E293B');
+        drawDiagramArrow(ctx, 370, 385, 550, 385, '#16A34A', clamp((p - 0.15) * 2));
+        drawStickFigure(ctx, 680, 390, 1.25, clamp((p - 0.2) * 1.8), '#EF4444');
+        drawDiagramArrow(ctx, 770, 385, 950, 385, '#DC2626', clamp((p - 0.35) * 2));
+        ctx.strokeStyle = '#0F172A';
+        ctx.lineWidth = 7;
+        ctx.strokeRect(980, 310, 240, 165);
+        ctx.fillStyle = '#DC2626';
+        ctx.font = '900 40px "JetBrainsMonoLocal", monospace';
+        ctx.fillText(fitText(ctx, WB.problem_badge || 'OUTSOURCED', 220, 34, '"JetBrainsMonoLocal", monospace'), 1100, 405);
+        ctx.fillStyle = '#334155';
+        ctx.font = '800 36px "GeistLocal", sans-serif';
+        ctx.fillText(fitText(ctx, WB.problem_quote || '"Zero struggle = zero growth"', 1160, 40, '"GeistLocal", sans-serif'), 700, 660);
+      } else if (mode === 'steps') {
+        const xs = [260, 700, 1140];
+        metaphorNodes.forEach((n, idx) => {
+          const sp = idx === 0 ? 1 : clamp(p * 1.8 + (idx === 1 ? 0.55 : 0.25));
+          drawStickFigure(ctx, xs[idx], 335, 1.05, sp, n.color || '#1E293B');
+          ctx.fillStyle = '#0F172A';
+          ctx.font = '900 38px "GeistLocal", sans-serif';
+          ctx.fillText(fitText(ctx, n.role, 260, 38, '"GeistLocal", sans-serif'), xs[idx], 515);
+          ctx.fillStyle = n.color || '#DC2626';
+          ctx.font = '800 34px "JetBrainsMonoLocal", monospace';
+          ctx.fillText(fitText(ctx, `= ${n.eq}`, 290, 32, '"JetBrainsMonoLocal", monospace'), xs[idx], 585);
+          if (idx < 2) {
+            drawDiagramArrow(ctx, xs[idx] + 95, 340, xs[idx + 1] - 95, 340, '#16A34A', sp);
+          }
+        });
+      } else {
+        ctx.fillStyle = '#ECFDF5';
+        ctx.strokeStyle = '#10B981';
+        ctx.lineWidth = 8;
+        ctx.beginPath();
+        ctx.roundRect(140, 210, 1120, 470, 38);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#DC2626';
+        ctx.fillText(fitText(ctx, WB.summary_old || 'SKIP THE WORK = STAY WEAK', 1020, 52, '"GeistLocal", sans-serif', 28), 700, 345);
+        ctx.fillStyle = '#059669';
+        ctx.fillText(fitText(ctx, WB.summary_new || 'KEEP THE REPS = REAL EDGE ✓', 1020, 56, '"GeistLocal", sans-serif', 28), 700, 475);
+        ctx.fillStyle = '#334155';
+        ctx.fillText(fitText(ctx, WB.cta_line || 'FOLLOW FOR DAILY SKITS', 1020, 34, '"JetBrainsMonoLocal", monospace', 22), 700, 600);
+      }
+      wbTex.needsUpdate = true;
+    }
+
+    // Load 3D Skeletal Characters
+    const loader = new GLTFLoader();
+    const [robotGltf, learnerGltf] = await Promise.all([
+      loader.loadAsync('../models/RobotExpressive.glb'),
+      loader.loadAsync('../models/Xbot.glb'),
+    ]);
+
+    const robot = robotGltf.scene;
+    robot.scale.setScalar(0.41);
+    robot.position.set(1.52, 1.62, 0.78);
+    robot.rotation.y = -0.64;
+    robot.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+    scene.add(robot);
+    const robotMixer = new THREE.AnimationMixer(robot);
+    const robotActions = {};
+    robotGltf.animations.forEach((c) => { robotActions[c.name] = robotMixer.clipAction(c); });
+
+    const learner = learnerGltf.scene;
+    learner.scale.setScalar(1.32);
+    learner.position.set(-1.35, 0.0, -0.25);
+    learner.rotation.y = 0.56;
+    learner.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+    scene.add(learner);
+    const learnerMixer = new THREE.AnimationMixer(learner);
+    const learnerActions = {};
+    learnerGltf.animations.forEach((c) => { learnerActions[c.name] = learnerMixer.clipAction(c); });
+
+    function setMixerPose(mixer, actions, clipName, localTime) {
+      Object.values(actions).forEach((a) => a.stop());
+      const act = actions[clipName] || Object.values(actions)[0];
+      if (act) {
+        act.reset().play();
+        mixer.setTime(localTime);
+      }
+    }
+
+    const lines = TL.beats || [];
+    window.renderFrameAtTime = function (t) {
+      if (!lines.length) return;
+      let curIdx = 0;
+      for (let i = 0; i < lines.length; i++) {
+        if (t >= lines[i].start && t <= lines[i].end) { curIdx = i; break; }
+        if (t > lines[i].end) curIdx = i;
+      }
+      const cur = lines[curIdx];
+      const localT = Math.max(0, t - cur.start);
+      const p = clamp(localT / Math.max(0.2, cur.end - cur.start));
+      const spk = cur.speaker || (curIdx % 2 === 0 ? 'learner' : 'mentor');
+      const total = lines.length;
+
+      if (spk === 'mentor') {
+        const anim = curIdx >= total - 2 ? 'ThumbsUp' : curIdx >= Math.floor(total * 0.45) ? 'Yes' : 'Wave';
+        setMixerPose(robotMixer, robotActions, anim, localT);
+        setMixerPose(learnerMixer, learnerActions, 'idle', t);
+      } else {
+        const anim = curIdx >= 3 && curIdx <= 5 ? 'headShake' : curIdx >= total - 4 ? 'agree' : 'idle';
+        setMixerPose(learnerMixer, learnerActions, anim, localT);
+        setMixerPose(robotMixer, robotActions, 'Idle', t);
+      }
+
+      const wbMode = cur.board_mode || (curIdx <= 1 ? 'intro' : curIdx <= 4 ? 'problem' : curIdx <= total - 3 ? 'steps' : 'summary');
+      drawWhiteboard(wbMode, p);
+
+      if (curIdx <= 1) {
+        camera.position.set(lerp(-0.15, 0.15, p), 2.85, 11.8);
+        camera.lookAt(0, 2.75, -0.5);
+      } else if (curIdx === total - 1) {
+        camera.position.set(0.0, 2.85, 11.4);
+        camera.lookAt(0.0, 2.75, -0.8);
+      } else if (wbMode === 'steps') {
+        camera.position.set(-0.08, 3.65, 12.2);
+        camera.lookAt(-0.08, 3.45, -1.8);
+      } else if (spk === 'learner') {
+        camera.position.set(-0.32 + Math.sin(localT * 1.4) * 0.1, 2.18, 4.35);
+        camera.lookAt(-1.35, 1.82, -0.25);
+      } else {
+        camera.position.set(0.48 - Math.sin(localT * 1.2) * 0.1, 2.65, 6.2);
+        camera.lookAt(1.52, 2.28, 0.78);
+      }
+
+      const spkTagEl = document.getElementById('spk-tag');
+      const speechTextEl = document.getElementById('speech-text');
+      if (spkTagEl && speechTextEl) {
+        spkTagEl.textContent = spk === 'learner' ? 'YOU ASKING' : 'MENTOR EXPLAINS';
+        spkTagEl.style.color = spk === 'learner' ? '#38BDF8' : accentHexStr;
+        speechTextEl.textContent = cur.text || '';
+      }
+      window.KineticHUD.render(document.getElementById('caption-mount'), TL, t, { accent: accentHexStr, uiScale: S });
+      composer.render();
+    };
+
+    Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 2500))]).then(() => {
+      window.renderFrameAtTime(0);
+      window.__READY__ = true;
+    });
+  </script>
+</body>
+</html>
