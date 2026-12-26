@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-27-slot-2",
+    "title": "Your AI coding setup is officially obsolete and completely wasting your time right now.",
+    "date": "December 27, 2026",
+    "date_slug": "2026-12-27",
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "badge": "AI RADAR",
+    "cta_keyword": "WORKFLOW",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798313929/slot_2_daily_reel_opt.mp4",
+    "summary": "Your AI coding setup is officially obsolete and completely wasting your time right now.",
+    "voiceover_script": "Your AI coding setup is officially obsolete and completely wasting your time right now. Stop manual prompting and upgrade your entire development stack instantly today. dynamic-workflows orchestrates multi model LLM pipelines, manages stateful sessions, and enforces strict tool governance seamlessly. OpenClaw Releases v2026.12.21 with self repairing automations and secure SSH collaboration features built right in. AI Agent News This Week Updated D drops Baidu desktop betas for proactive workplace assistants. Comment WORKFLOW below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Dynamic Workflows",
+        "url": "https://github.com/topics/dynamic-workflows",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance, traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, Kimi, GLM, and MiniMax.",
+        "command": "pip install dynamic-workflows",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Openclaw Releases V2026.12.21 With",
+        "url": "https://www.vsnews.ai/news/ai/101987?lang=en",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "OpenClaw Releases v2026.12.21 with Self-Repairing Automations and SSH Collaboration | VsNews AI  AI X\u00b7 2026-12-25 23:36:45  # OpenClaw Releases v2026.12.21 with Self-Repairing Automations and SSH Collaboration  The offic",
+        "command": "git clone https://www.vsnews.ai/news/ai/101987?lang=en.git\ncd openclaw releases v2026.12.21 with\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Ai Agent News This Week \u2014 Updated D",
+        "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "AI Agent News This Week \u2014 Updated December 26, 2026  # AI Agent News This Week  Updated December 26, 2026 \u00b7 Last 7 days  Jump to a daily lead story  - Dec 26 Baidu opens a desktop beta for Xiaoda, its proactive workplace",
+        "command": "git clone https://aiagentstore.ai/ai-agent-news/this-week.git\ncd ai agent news this week \u2014 updated d\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'WORKFLOW'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
+    "id": "2026-12-27-slot-1",
+    "title": "Stop coding solo because multi agent fleets are dominating GitHub right now.",
+    "date": "December 27, 2026",
+    "date_slug": "2026-12-27",
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "REPOS",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798313706/slot_1_daily_reel_opt.mp4",
+    "summary": "Stop coding solo because multi agent fleets are dominating GitHub right now.",
+    "voiceover_script": "Stop coding solo because multi agent fleets are dominating GitHub right now. Deploy these three open source tools to instantly automate your workflow. A Complete Breakdown of 6 Viral AI unleashes six powerhouse agent projects to build your ultimate autonomous developer fleet. Emergent.FM: what changed in AI too ranks elite builder tools, shipping native GitHub Copilot and secret management instantly. inclusionAI open-sources Ling-Harne delivering an MIT terminal coding agent engineered for hours long autonomous engineering runs. Comment REPOS below, and I will DM you the exact setup code right now.",
+    "items": [
+      {
+        "number": 1,
+        "name": "A Complete Breakdown Of 6 Viral Ai",
+        "url": "https://www.aiposthub.com/en/6-viral-ai-agent-projects-on-github-don-t-just-keep-one-assistant-start-building-your-agent-fleet-en-4267f5",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Open-source AI, MCP and Skills  # 6 Viral AI Agent Projects on GitHub: Don't Just Keep One Assistant, Start Building Your Agent Fleet  Six popular GitHub AI Agent projects, each filling a different gap: code context, exp",
+        "command": "git clone https://www.aiposthub.com/en/6-viral-ai-agent-projects-on-github-don-t-just-keep-one-assistant-start-building-your-agent-fleet-en-4267f5.git\ncd a complete breakdown of 6 viral ai\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 2,
+        "name": "Emergent.Fm: What Changed In Ai Too",
+        "url": "https://emergent.fm/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Emergent.FM: what changed in AI tools, ranked for builders  Saturday, 26 December 2026 \u00b7 Updated 11:20 a.m. ET  # T3 Code v0.1.18 ships 2,398 changes  The stable release adds native GitHub Copilot, /secret with 1Password",
+        "command": "git clone https://emergent.fm/.git\ncd emergent.fm: what changed in ai too\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      },
+      {
+        "number": 3,
+        "name": "Inclusionai Open Sources Ling Harne",
+        "url": "https://aialternativeto.com/en/news/inclusionai-ling-harness-v1-0-0-mit-terminal-coding-agent-pi-long-runs",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "inclusionAI open-sources Ling-Harness v1.0.0, an MIT terminal coding agent built on pi for hours-long runs | AI AlternativeTo  Dec 24, 2026 inclusionAI  # inclusionAI open-sources Ling-Harness v1.0.0, an MIT terminal cod",
+        "command": "git clone https://aialternativeto.com/en/news/inclusionai-ling-harness-v1-0-0-mit-terminal-coding-agent-pi-long-runs.git\ncd inclusionai open-sources ling-harne\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'REPOS'.",
+    "tags": [
+      "#ai",
+      "#automation",
+      "#tech",
+      "#softwareengineer",
+      "#workflow"
+    ]
+  },
+  {
     "id": "2026-12-26-slot-2",
     "title": "You are wasting thousands on subscriptions while open source AI dominates everything.",
     "date": "December 26, 2026",

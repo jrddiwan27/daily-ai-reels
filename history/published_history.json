@@ -7112,5 +7112,79 @@
         "source": "Tavily (Real-Time)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Morning Breakthrough (Slot 1)",
+    "timestamp_utc": "2026-12-26T19:35:35.715154+00:00",
+    "date_ist": "2026-12-27 9:00 AM IST (Scheduled for 03:30 UTC)",
+    "buffer_post_id": "6b3017069150bd720ad4271a",
+    "channel_results": {
+      "instagram": "6b3017069150bd720ad4271a",
+      "youtube": "6b301706b240e18b87153814",
+      "twitter": "6b30170708ffecf39e9a06f0",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798313706/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "A Complete Breakdown of 6 Viral AI Agent Projects on GitHub",
+        "name": "A Complete Breakdown of 6 Viral AI",
+        "description": "Open-source AI, MCP and Skills  # 6 Viral AI Agent Projects on GitHub: Don't Just Keep One Assistant, Start Building Your Agent Fleet  Six popular GitHub AI Agent projects, each filling a different gap: code context, exp",
+        "url": "https://www.aiposthub.com/en/6-viral-ai-agent-projects-on-github-don-t-just-keep-one-assistant-start-building-your-agent-fleet-en-4267f5",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "Emergent.FM: what changed in AI tools, ranked for builders",
+        "name": "Emergent.FM: what changed in AI too",
+        "description": "Emergent.FM: what changed in AI tools, ranked for builders  Saturday, 26 December 2026 \u00b7 Updated 11:20 a.m. ET  # T3 Code v0.1.18 ships 2,398 changes  The stable release adds native GitHub Copilot, /secret with 1Password",
+        "url": "https://emergent.fm/",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "inclusionAI open-sources Ling-Harness v1.0.0, an MIT terminal coding agent built on pi for hours-long runs | AI AlternativeTo",
+        "name": "inclusionAI open-sources Ling-Harne",
+        "description": "inclusionAI open-sources Ling-Harness v1.0.0, an MIT terminal coding agent built on pi for hours-long runs | AI AlternativeTo  Dec 24, 2026 inclusionAI  # inclusionAI open-sources Ling-Harness v1.0.0, an MIT terminal cod",
+        "url": "https://aialternativeto.com/en/news/inclusionai-ling-harness-v1-0-0-mit-terminal-coding-agent-pi-long-runs",
+        "source": "Exa (24h Index)"
+      }
+    ]
+  },
+  {
+    "slot_id": 2,
+    "slot_name": "Evening AI Toolkit (Slot 2)",
+    "timestamp_utc": "2026-12-26T19:39:53.996208+00:00",
+    "date_ist": "2026-12-27 7:00 PM IST (Scheduled for 13:30 UTC)",
+    "buffer_post_id": "6b30180808ffecf39e9a564d",
+    "channel_results": {
+      "instagram": "6b30180808ffecf39e9a564d",
+      "youtube": null,
+      "twitter": "6b301809eecc05c0d3a4b394",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798313929/slot_2_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_2_daily_reel_opt.mp4",
+    "items": [
+      {
+        "title": "dynamic-workflows \u00b7 GitHub Topics \u00b7 GitHub",
+        "name": "dynamic-workflows",
+        "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance, traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, Kimi, GLM, and MiniMax.",
+        "url": "https://github.com/topics/dynamic-workflows",
+        "source": "Tavily (Real-Time)"
+      },
+      {
+        "title": "OpenClaw Releases v2026.12.21 with Self-Repairing Automations and SSH Collaboration",
+        "name": "OpenClaw Releases v2026.12.21 with",
+        "description": "OpenClaw Releases v2026.12.21 with Self-Repairing Automations and SSH Collaboration | VsNews AI  AI X\u00b7 2026-12-25 23:36:45  # OpenClaw Releases v2026.12.21 with Self-Repairing Automations and SSH Collaboration  The offic",
+        "url": "https://www.vsnews.ai/news/ai/101987?lang=en",
+        "source": "Exa (24h Index)"
+      },
+      {
+        "title": "AI Agent News This Week \u2014 Updated December 26, 2026",
+        "name": "AI Agent News This Week \u2014 Updated D",
+        "description": "AI Agent News This Week \u2014 Updated December 26, 2026  # AI Agent News This Week  Updated December 26, 2026 \u00b7 Last 7 days  Jump to a daily lead story  - Dec 26 Baidu opens a desktop beta for Xiaoda, its proactive workplace",
+        "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+        "source": "Exa (24h Index)"
+      }
+    ]
   }
 ]
