@@ -94,7 +94,7 @@ def run_visual_agent(
                 story_meta["panels"] = existing_traps[:6]
         if script_data.get("scene_meta") is not None:
             script_data["scene_meta"]["story"] = story_meta
-    elif archetype not in ("editorial_showcase", "sketch_paradox") and os.getenv("DISABLE_FLUX_BACKDROP") != "1":
+    elif archetype not in ("editorial_showcase", "sketch_paradox", "eli5_dialogue", "comic_story") and os.getenv("DISABLE_FLUX_BACKDROP") != "1":
         if archetype == "eli5_dialogue":
             bd_prompt = (
                 "futuristic dark twilight city skyline viewed from a minimalist window, "
@@ -138,20 +138,23 @@ def run_visual_agent(
     # Generate synchronized SFX cue list aligned with timeline cues & bursts
     cues = tl.get("cues") or {}
     beats = tl.get("beats") or []
-    soft_story = archetype in ("comic_story", "sketch_paradox")
+    soft_story = archetype in ("comic_story", "sketch_paradox", "eli5_dialogue")
     sfx_cues = [{"time": 0.02, "type": "tick" if soft_story else "boom"}]
     for key, ct in cues.items():
         if ct > 0.2:
-            sfx_cues.append({"time": round(max(0.0, ct - 0.14), 3), "type": "whoosh"})
-            if not soft_story and key in ("b2", "b4"):
-                sfx_cues.append({"time": round(ct, 3), "type": "crack" if archetype == "inside_tech" else "glitch"})
-            elif key in ("b5", "cta"):
-                sfx_cues.append({"time": round(ct, 3), "type": "sparkle" if key == "b5" else "notify"})
-            elif not soft_story:
-                sfx_cues.append({"time": round(ct, 3), "type": "pop"})
+            if archetype == "eli5_dialogue":
+                sfx_cues.append({"time": round(ct, 3), "type": "tick"})
+            else:
+                sfx_cues.append({"time": round(max(0.0, ct - 0.14), 3), "type": "whoosh"})
+                if not soft_story and key in ("b2", "b4"):
+                    sfx_cues.append({"time": round(ct, 3), "type": "crack" if archetype == "inside_tech" else "glitch"})
+                elif key in ("b5", "cta"):
+                    sfx_cues.append({"time": round(ct, 3), "type": "sparkle" if key == "b5" else "notify"})
+                elif not soft_story:
+                    sfx_cues.append({"time": round(ct, 3), "type": "pop"})
 
     for i, b in enumerate(beats[1:], 1):
-        if i % 2 == 1:
+        if i % 2 == 1 and len(sfx_cues) < 16:
             sfx_cues.append({"time": round(b["start"], 3), "type": "tick"})
 
     with open("assets/sfx_cues.json", "w") as f:

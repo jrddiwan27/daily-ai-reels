@@ -129,40 +129,31 @@ def _build_archetype_prompt(archetype: str, clean_kw: str) -> str:
         )
     if archetype == "eli5_dialogue":
         return (
-            "You write hilarious, super relatable 22-26 second 3D character dialogue skits ('learner' asking blunt human questions + 'mentor' explaining with an unforgettable everyday analogy on a whiteboard, @canwebuildthis style).\n"
+            "Write a hilarious, rapid-fire 28-40 second 2-character ELI5 skit ('learner' + 'mentor', EXACT @canwebuildthis comedy cadence).\n"
             + style_ban +
-            "GOLD REFERENCE TONE (@canwebuildthis energy — casual, funny, ZERO dry SaaS jargon):\n"
-            "  learner: \"Wait, if AI writes all my ideas, am I getting twice as smart?\"\n"
-            "  mentor: \"Easy question. Imagine going to the gym and letting a robot lift your barbell.\"\n"
-            "  learner: \"Hey, no sweat, heavier weights, right?\"\n"
-            "  mentor: \"Sure, until the barbell moves... and your arms stay the same size.\"\n"
-            "  learner: \"Wait, what happens when a real problem shows up?\"\n"
-            "  mentor: \"Your brain never practiced the friction. Use the tool to coach your form, never skip the lift.\"\n"
-            "  learner: \"So skip the struggle and lose the muscle?\"\n"
-            "  mentor: \"Exactly. Keep the hard reps yours, and follow for part two.\"\n"
-            "Return ONLY valid JSON matching ALL keys cleanly (8 dialogue items totaling 60-85 words):\n"
-            "  'dialogue': [\n"
-            "    {'id':'d0','speaker':'learner','board_mode':'intro','text':'curious funny opening question'},\n"
-            "    {'id':'d1','speaker':'mentor','board_mode':'intro','text':'punchy everyday analogy opener'},\n"
-            "    {'id':'d2','speaker':'learner','board_mode':'problem','text':'cheeky naive assumption'},\n"
-            "    {'id':'d3','speaker':'mentor','board_mode':'problem','text':'sharp humorous reality check'},\n"
-            "    {'id':'d4','speaker':'learner','board_mode':'steps','text':'curious follow-up question'},\n"
-            "    {'id':'d5','speaker':'mentor','board_mode':'steps','text':'vivid explanation of the analogy'},\n"
-            "    {'id':'d6','speaker':'learner','board_mode':'summary','text':'short realization contrast'},\n"
-            "    {'id':'d7','speaker':'mentor','board_mode':'summary','text':'clean punchline + follow Jayant Digital Studio'}\n"
-            "  ],\n"
+            "GOLD EXAMPLE (FOLLOW THIS EXACT NATURAL STYLE — adapt 100% of words/metaphor to the given topic, ZERO brackets or slashes!):\n"
+            "  d0 (learner, wide, title): \"Explain APIs like I'm five.\"\n"
+            "  d1 (mentor, wide, jargon1): \"Easy! It's an interface that lets two systems-\"\n"
+            "  d2 (learner, learner, strike1): \"No. Simpler.\"\n"
+            "  d3 (mentor, wide, jargon2): \"It is a way for software to-\"\n"
+            "  d4 (learner, wide, strike2): \"I'm five.\"\n"
+            "  d5 (mentor, mentor, strike3): \"Can I say computer?\" | d6 (learner, learner, strike3): \"No.\"\n"
+            "  d7 (mentor, mentor, metaphor): \"Okay. Imagine a restaurant. The food is in the kitchen, you're not allowed in.\"\n"
+            "  d8 (learner, learner, metaphor): \"Why not?\" | d9 (mentor, wide, node1): \"You'd touch everything. So there is a waiter.\"\n"
+            "  d10 (mentor, wide, node2): \"You order, he goes inside, and brings the food back.\"\n"
+            "  d11 (learner, learner, node2): \"That's actually good.\"\n"
+            "  d12 (mentor, wide, labels): \"You are the front end, the kitchen is the back end, and the waiter is the API.\"\n"
+            "  d13 (learner, learner, labels): \"What if the waiter brings the wrong dish?\"\n"
+            "  d14 (mentor, mentor, punch): \"That's a bug. Follow for part two.\"\n"
+            "STRICT ANTI-PLACEHOLDER RULE: NEVER output brackets `[` `]`, slashes `/`, `Role 1`, `Role 2`, or `Analogy Figure` in spoken lines! Write 100% real speakable English words!\n"
+            "Return ONLY valid JSON (13-15 lines in 'dialogue', total 75-120 spoken words):\n"
+            "  'dialogue': [{'id':'d0','speaker':'learner','cam':'wide','wb':'title','text':'...'}, ...],\n"
             "  'whiteboard': {\n"
-            "    'title': 'SHORT ANALOGY HEADER',\n"
+            "    'title': 'Short 3-6 word question title',\n"
             "    'jargon_words': ['buzzword1', 'buzzword2', 'buzzword3'],\n"
-            "    'intro_line2': 'Okay. Think of a gym.',\n"
-            "    'problem_badge': 'OUTSOURCED',\n"
-            "    'problem_quote': '\"Zero sweat = zero strength\"',\n"
-            "    'metaphor_nodes': [{'role':'YOU','eq':'watched','color':'#2563EB'},{'role':'ROBOT','eq':'lifted','color':'#EF4444'},{'role':'EDGE','eq':'zero','color':'#0F172A'}],\n"
-            "    'summary_old': 'SKIP THE WORK = STAY WEAK',\n"
-            "    'summary_new': 'KEEP THE REPS = REAL EDGE ✓',\n"
-            "    'cta_line': 'FOLLOW FOR PART 2'\n"
+            "    'nodes': [{'role':'YOU','eq':'watched','kind':'person'},{'role':'ROBOT','eq':'did lifts','kind':'person'},{'role':'MUSCLE','eq':'zero gain','kind':'box'}]\n"
             "  },\n"
-            "  'top_badge': 'ELI5 · MIND TRAPS', 'cta_keyword': 'MINDSET',\n"
+            "  'top_badge': '@jayant.digitalstudio', 'cta_keyword': 'EXPLAIN',\n"
             "  'youtube_title': 'Relatable curiosity title under 56 chars', 'instagram_summary': '2 clear engaging sentences', 'hashtags': ['#psychology','#aithinking','#explained','#mindset']"
         )
     elif archetype == "warroom_arch":
@@ -286,20 +277,20 @@ def run_script_agent(
         f"DETAILS: {topic_desc}\n"
         f"CTA KEYWORD: {clean_kw}\n"
         f"{creator_ctx}"
-        f"Remember: fluid natural spoken English totaling {'85 to 115' if archetype == 'editorial_showcase' else '56 to 76'} words."
+        f"Remember: fluid natural spoken English totaling {'80 to 115' if archetype in ('editorial_showcase', 'eli5_dialogue') else '56 to 76'} words."
     )
 
     llm_out = call_json_llm(sys_p, usr_p, temperature=0.6)
     list_key = "dialogue" if archetype == "eli5_dialogue" else "beats"
     raw_items = (llm_out or {}).get(list_key) if isinstance(llm_out, dict) else None
 
-    min_wc = 55 if archetype == "editorial_showcase" else 42
+    min_wc = 55 if archetype in ("editorial_showcase", "eli5_dialogue") else 42
     # Enforce rich spoken script range directly before falling back
-    if not raw_items or _count_beats_words(raw_items) < min_wc or len(raw_items) < 6:
+    if not raw_items or _count_beats_words(raw_items) < min_wc or len(raw_items) < (10 if archetype == "eli5_dialogue" else 6):
         cur_w = _count_beats_words(raw_items or [])
         print(f"[!] LLM draft too short ({cur_w}w / {len(raw_items or [])} items). Requesting full bespoke spoken expansion...")
-        need_count = 8 if archetype == "eli5_dialogue" else 7
-        target_wc = "85 to 115" if archetype == "editorial_showcase" else "60 to 75"
+        need_count = 14 if archetype == "eli5_dialogue" else 7
+        target_wc = "80 to 115" if archetype in ("editorial_showcase", "eli5_dialogue") else "60 to 75"
         expand_p = (
             f"TOPIC: {topic_name}\n"
             f"ANGLE: {topic_angle}\n"
@@ -315,10 +306,15 @@ def run_script_agent(
             llm_out = llm_retry
             raw_items = llm_retry.get(list_key)
 
+    raw_blob = " ".join(str(x.get("text", "")).lower() for x in (raw_items or []))
     has_weak_filler = bool(
-        raw_items and any(wf in " ".join(str(x.get("text", "")).lower() for x in raw_items) for wf in WEAK_FILLERS)
+        raw_items and (
+            any(wf in raw_blob for wf in WEAK_FILLERS)
+            or any(ph in raw_blob for ph in ("[", "]", " / ", "role 1", "role 2", "analogy figure"))
+        )
     )
-    use_llm = bool(raw_items and len(raw_items) >= 6 and not has_weak_filler and 42 <= _count_beats_words(raw_items) <= 135)
+    min_items = 10 if archetype == "eli5_dialogue" else 6
+    use_llm = bool(raw_items and len(raw_items) >= min_items and not has_weak_filler and 42 <= _count_beats_words(raw_items) <= 155)
     if not use_llm:
         print("[*] Using calibrated 62-word spoken architecture fallback tailored to topic.")
 
@@ -447,57 +443,47 @@ def run_script_agent(
         }
     elif archetype == "eli5_dialogue":
         dlg = raw_items if use_llm else [
-            {"id": "d0", "speaker": "learner", "board_mode": "intro", "text": "Wait, if AI writes all my ideas, am I getting twice as smart?"},
-            {"id": "d1", "speaker": "mentor", "board_mode": "intro", "text": "Easy question. Imagine going to the gym and letting a robot lift your barbell."},
-            {"id": "d2", "speaker": "learner", "board_mode": "problem", "text": "Hey, zero sweat and heavier weights sounds great right?"},
-            {"id": "d3", "speaker": "mentor", "board_mode": "problem", "text": "Sure, until the barbell moves while your own arms stay tiny."},
-            {"id": "d4", "speaker": "learner", "board_mode": "steps", "text": "Wait, so what breaks when a hard problem shows up?"},
-            {"id": "d5", "speaker": "mentor", "board_mode": "steps", "text": "Your brain never practiced the friction. Let AI spot your form, never skip the lift."},
-            {"id": "d6", "speaker": "learner", "board_mode": "summary", "text": "So skipping the struggle just kills the muscle?"},
-            {"id": "d7", "speaker": "mentor", "board_mode": "summary", "text": "Exactly. Keep the hard reps yours, and follow Jayant Digital Studio for part two."},
+            {"id": "d0", "speaker": "learner", "cam": "wide", "wb": "title", "text": "Explain how AI changes thinking like I am five."},
+            {"id": "d1", "speaker": "mentor", "cam": "wide", "wb": "jargon1", "text": "Easy. It is cognitive offloading via generative synthesis."},
+            {"id": "d2", "speaker": "learner", "cam": "learner", "wb": "strike1", "text": "No. Simpler."},
+            {"id": "d3", "speaker": "mentor", "cam": "wide", "wb": "jargon2", "text": "It is automated leverage that replaces friction."},
+            {"id": "d4", "speaker": "learner", "cam": "wide", "wb": "strike2", "text": "I am five."},
+            {"id": "d5", "speaker": "mentor", "cam": "mentor", "wb": "strike3", "text": "Can I say productivity?"},
+            {"id": "d6", "speaker": "learner", "cam": "learner", "wb": "strike3", "text": "No."},
+            {"id": "d7", "speaker": "mentor", "cam": "mentor", "wb": "metaphor", "text": "Okay. Imagine a gym. You cannot touch the barbell."},
+            {"id": "d8", "speaker": "learner", "cam": "learner", "wb": "node1", "text": "Wait, why not?"},
+            {"id": "d9", "speaker": "mentor", "cam": "wide", "wb": "node1", "text": "Because you hired a robot to lift every single weight for you."},
+            {"id": "d10", "speaker": "mentor", "cam": "wide", "wb": "node2", "text": "The weights still go up, while you just watch from the bench."},
+            {"id": "d11", "speaker": "learner", "cam": "learner", "wb": "node2", "text": "Hey, zero sweat sounds great actually."},
+            {"id": "d12", "speaker": "mentor", "cam": "wide", "wb": "labels", "text": "Sure. You watched, the robot got stronger, and your edge stayed zero."},
+            {"id": "d13", "speaker": "learner", "cam": "learner", "wb": "punch", "text": "Wait, what if the power goes out before a real fight?"},
+            {"id": "d14", "speaker": "mentor", "cam": "mentor", "wb": "punch", "text": "Look at your arms. Too soon?"},
         ]
         beats = [
             {
                 "id": d.get("id", f"d{i}"),
                 "speaker": d.get("speaker", "mentor" if i % 2 else "learner"),
-                "board_mode": d.get("board_mode", "intro"),
+                "cam": d.get("cam"),
+                "wb": d.get("wb"),
                 "text": _clean_spoken(d.get("text", "")),
             }
             for i, d in enumerate(dlg)
         ]
         wb = (llm_out or {}).get("whiteboard") or {}
-        if not wb.get("title"):
+        if not wb.get("title") or not wb.get("nodes"):
             wb = {
-                "title": topic_name.upper()[:24],
-                "jargon_words": ["shortcuts", "prompts", "autopilot"],
-                "intro_line2": "Okay. Think of a gym.",
-                "problem_badge": "OUTSOURCED",
-                "problem_quote": '"Zero sweat = zero growth"',
-                "metaphor_nodes": [
-                    {"role": "YOU", "eq": "watched", "color": "#2563EB"},
-                    {"role": "ROBOT", "eq": "lifted", "color": "#EF4444"},
-                    {"role": "EDGE", "eq": "zero", "color": "#0F172A"},
+                "title": f"Why {topic_name} Tricks You" if len(topic_name) < 22 else topic_name[:32],
+                "jargon_words": ["cognitive load", "prompts", "leverage"],
+                "nodes": [
+                    {"role": "YOU", "eq": "watched", "kind": "person"},
+                    {"role": "ROBOT", "eq": "lifted", "kind": "person"},
+                    {"role": "MUSCLE", "eq": "zero gain", "kind": "box"},
                 ],
-                "summary_old": "SKIP FRICTION = STAY WEAK",
-                "summary_new": "KEEP REPS = REAL EDGE ✓",
-                "cta_line": "FOLLOW @JAYANT.DIGITALSTUDIO",
             }
-        else:
-            pq = str(wb.get("problem_quote", ""))
-            if not pq.strip() or "short sharp" in pq.lower() or "contrast" == pq.lower().strip():
-                wb["problem_quote"] = '"Manual prompting breaks"'
-            default_icons = ["🧠", "🔌", "⚡", "✅"]
-            steps = wb.get("steps") or []
-            seen_ic = set()
-            for idx, st in enumerate(steps[:4]):
-                ic = str(st.get("icon", "")).strip()
-                if not ic or ic in seen_ic:
-                    st["icon"] = default_icons[idx % len(default_icons)]
-                seen_ic.add(st["icon"])
         scene_meta = {
             "archetype": "eli5_dialogue",
             "accent_hex": "#F59E0B",
-            "top_badge": (llm_out or {}).get("top_badge") or f"ELI5 // {topic_name.upper()[:16]}",
+            "top_badge": "@jayant.digitalstudio",
             "whiteboard": wb,
         }
     elif archetype == "warroom_arch":

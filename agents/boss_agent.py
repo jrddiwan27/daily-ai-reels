@@ -28,8 +28,9 @@ class BossAgent:
                 with open("assets/timeline.json") as f:
                     tl = json.load(f)
                 beats = tl.get("beats") or []
-                for idx, b in enumerate(beats[:8]):
-                    t_mid = min(max(0.2, duration - 0.3), b["start"] + min(0.45, max(0.15, b.get("duration", 1.0) * 0.45)))
+                picked = beats if len(beats) <= 12 else [beats[round(i * (len(beats) - 1) / 11)] for i in range(12)]
+                for idx, b in enumerate(picked):
+                    t_mid = min(max(0.2, duration - 0.3), b["start"] + min(0.45, max(0.12, b.get("duration", 1.0) * 0.45)))
                     sample_times.append((f"{idx:02d}_{b.get('id', 'beat')}", round(t_mid, 2)))
             except Exception:
                 sample_times = []

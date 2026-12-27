@@ -196,8 +196,8 @@ def run_voiceover_agent(script_path: str = "assets/viral_script.json", script_da
 
         if kokoro is not None:
             if archetype == "eli5_dialogue":
-                voice = "af_heart" if spk == "learner" else "am_fenrir"
-                speed = 1.08 if spk == "learner" else 1.04
+                voice = "af_heart" if spk == "learner" else "am_puck"
+                speed = 1.07 if spk == "learner" else 1.05
             elif archetype in ("comic_story", "sketch_paradox"):
                 voice = "am_onyx"
                 speed = 0.97
@@ -222,7 +222,7 @@ def run_voiceover_agent(script_path: str = "assets/viral_script.json", script_da
         if archetype in ("comic_story", "sketch_paradox"):
             pause = 0.14 if i < len(beats) - 1 else 0.50
         elif archetype == "eli5_dialogue":
-            pause = 0.06 if i < len(beats) - 1 else 0.42
+            pause = (0.02 if len(clean_text.split()) <= 3 else 0.06) if i < len(beats) - 1 else 0.42
         else:
             pause = (0.02 if archetype == "editorial_showcase" else 0.08) if i < len(beats) - 1 else 0.40
 
@@ -247,6 +247,10 @@ def run_voiceover_agent(script_path: str = "assets/viral_script.json", script_da
         }
         if spk:
             beat_info["speaker"] = spk
+        if b.get("cam"):
+            beat_info["cam"] = b["cam"]
+        if b.get("wb"):
+            beat_info["wb"] = b["wb"]
         if b.get("board_mode"):
             beat_info["board_mode"] = b["board_mode"]
         beat_timings.append(beat_info)

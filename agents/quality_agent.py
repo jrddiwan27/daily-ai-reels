@@ -56,8 +56,8 @@ class QualityAgent:
             sd = json.load(f)
         full = sd.get("full_script", "")
         wc = len(full.split())
-        if wc < 45 or wc > 140:
-            return {"passed": False, "score": 8, "reason": f"Word count {wc} outside 45-140 viral window."}
+        if wc < 45 or wc > 165:
+            return {"passed": False, "score": 8, "reason": f"Word count {wc} outside 45-165 viral window."}
         low = full.lower()
         for cl in BANNED_CLICHES:
             if cl in low or cl in sd.get("youtube_title", "").lower():
@@ -77,8 +77,8 @@ class QualityAgent:
                 text=True,
             ).strip()
         )
-        if dur < 16.0 or dur > 45.0:
-            return {"passed": False, "score": 10, "reason": f"Duration {dur:.1f}s outside 16-45s target."}
+        if dur < 16.0 or dur > 58.0:
+            return {"passed": False, "score": 10, "reason": f"Duration {dur:.1f}s outside 16-58s target."}
         ebur = subprocess.run(["ffmpeg", "-i", video_path, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
         m_i = re.findall(r"I:\s+([-\d\.]+)\s+LUFS", ebur)
         lufs = float(m_i[-1]) if m_i else -14.0
