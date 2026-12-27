@@ -7186,5 +7186,36 @@
         "source": "Exa (24h Index)"
       }
     ]
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "archetype": "sketch_paradox",
+    "lead_topic": "The Infinite Choice Paralysis",
+    "youtube_title": "Why Endless Choices Leave You Paralyzed",
+    "timestamp_utc": "2026-12-27T18:36:45.280166+00:00",
+    "date_ist": "2026-12-28 7:00 PM IST (Immediate)",
+    "buffer_post_id": "6b315aab65381f754b50b24b",
+    "channel_results": {
+      "instagram": "6b315aab65381f754b50b24b",
+      "youtube": "6b315ab6becfa98201946bc1",
+      "twitter": "6b315ab84276e63d63a65046",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798396576/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "name": "The Infinite Choice Paralysis",
+        "title": "Why having every option available leaves you empty and paralyzed.",
+        "description": "When algorithms serve up endless perfect matches for your entertainment, you stop discovering what you actually love and settle into a state of numb consumption. The illusion of infinite freedom ends up locking your curiosity inside a golden cage.",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "concept_slug": "infinite-choice-paralysis",
+        "story_seed": "A person spends two hours scrolling through a streaming service with thousands of movies, feels exhausted, and goes to sleep without watching anything, feeling lonelier than before.",
+        "source": "LLM Mind-Trap Curator",
+        "archetype": "sketch_paradox"
+      }
+    ],
+    "mode": "github_hn",
+    "source_creator": null
   }
 ]

@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-28-slot-1",
+    "title": "Why Endless Choices Leave You Paralyzed",
+    "date": "December 28, 2026",
+    "date_slug": "2026-12-28",
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "MINDSET",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798396576/slot_1_daily_reel_opt.mp4",
+    "summary": "You tell yourself more options create absolute freedom.",
+    "voiceover_script": "You tell yourself more options create absolute freedom. So you scroll through endless feeds curated just for you. Yet choosing between a thousand paths leaves you paralyzed and numb. Algorithms feed your endless appetite while your true curiosity quietly dies. Infinite convenience looks like a playground until it becomes a golden cage. Comment MINDSET to break free from the choice trap.",
+    "items": [
+      {
+        "number": 1,
+        "name": "The Infinite Choice Paralysis",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "When algorithms serve up endless perfect matches for your entertainment, you stop discovering what you actually love and settle into a state of numb consumption. The illusion of infinite freedom ends up locking your curiosity inside a golden cage.",
+        "command": "git clone https://jrddiwan27.github.io/daily-ai-reels/.git\ncd the infinite choice paralysis\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'MINDSET'.",
+    "tags": [
+      "#psychology",
+      "#focus",
+      "#mindtraps",
+      "#selfimprovement"
+    ]
+  },
+  {
     "id": "2026-12-27-slot-2",
     "title": "Your AI coding setup is officially obsolete and completely wasting your time right now.",
     "date": "December 27, 2026",
