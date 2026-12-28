@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-29-slot-1",
+    "title": "Why AI Makes You Weak Explained Simply",
+    "date": "December 29, 2026",
+    "date_slug": "2026-12-29",
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "MINDSET",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798496262/slot_1_daily_reel_opt.mp4",
+    "summary": "Explain why AI makes you weak like I am five.",
+    "voiceover_script": "Explain why AI makes you weak like I am five. Easy! Cognitive offloading creates a deficit in neural plasticity when-. No. Simpler. It is automated dependency that diminishes your critical thinking skills. I am five. Can I use the gym? Fine. Imagine hiring a guy to lift heavy dumbbells for you while you sit on the bench. Sounds efficient. Except he gets all the muscle gains and you get weaker. Because I did not lift anything. Exactly. AI is the guy lifting your mental weights, leaving your brain totally flabby. What if I just ask the AI to think for me forever? Then you lose your mind. Comment MINDSET for part two.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Why Ai Makes You Weak",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "Outsourcing struggle feels efficient on paper, yet friction is the exact resistance that builds judgment and skill.",
+        "command": "git clone https://jrddiwan27.github.io/daily-ai-reels/.git\ncd why ai makes you weak\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'MINDSET'.",
+    "tags": [
+      "#psychology",
+      "#aithinking",
+      "#explained",
+      "#mindset"
+    ]
+  },
+  {
     "id": "2026-12-28-slot-1",
     "title": "Why Endless Choices Leave You Paralyzed",
     "date": "December 28, 2026",

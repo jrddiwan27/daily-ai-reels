@@ -7217,5 +7217,35 @@
     ],
     "mode": "github_hn",
     "source_creator": null
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "archetype": "eli5_dialogue",
+    "lead_topic": "Why AI Makes You Weak",
+    "youtube_title": "Why AI Makes You Weak Explained Simply",
+    "timestamp_utc": "2026-12-28T22:17:46.641856+00:00",
+    "date_ist": "2026-12-29 7:00 PM IST (Scheduled 13:30 UTC)",
+    "buffer_post_id": "6b32e00961da62bb5d3a4f4f",
+    "channel_results": {
+      "instagram": "6b32e00961da62bb5d3a4f4f",
+      "youtube": null,
+      "twitter": "6b32e00a61da62bb5d3a5026",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798496262/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "name": "Why AI Makes You Weak",
+        "title": "If a robot lifts your weights at the gym, do you get stronger?",
+        "description": "Outsourcing struggle feels efficient on paper, yet friction is the exact resistance that builds judgment and skill.",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "archetype": "eli5_dialogue",
+        "concept_slug": "why-ai-makes-you-weak",
+        "source": "Curated Mind-Trap Backlog"
+      }
+    ],
+    "mode": "github_hn",
+    "source_creator": null
   }
 ]
