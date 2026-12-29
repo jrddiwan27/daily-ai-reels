@@ -7277,5 +7277,43 @@
     ],
     "mode": "github_hn",
     "source_creator": null
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Creator Upgrade (Matthew Berman) (Slot 1)",
+    "archetype": "eli5_dialogue",
+    "lead_topic": "The Savior Trap",
+    "youtube_title": "Why Protectors Spy On You",
+    "timestamp_utc": "2026-12-29T22:34:12.965184+00:00",
+    "date_ist": "2026-12-30 Creator Watch Trigger (Immediate)",
+    "buffer_post_id": "6b3435538c7ad6599ffb8cb4",
+    "channel_results": {
+      "instagram": "6b3435538c7ad6599ffb8cb4",
+      "youtube": null,
+      "twitter": "6b34355e929979eff779f64e",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798583631/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "name": "The Savior Trap",
+        "title": "Why the Most Dangerous People Always Claim to Protect You",
+        "description": "When an institution convinces itself it is preventing the apocalypse, any violation of your trust becomes morally justified in their eyes. This psychological trap turns self-proclaimed protectors into the very danger they swore to prevent.",
+        "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+        "concept_slug": "the-savior-trap",
+        "source": "Creator Watch: Matthew Berman",
+        "archetype": "eli5_dialogue"
+      }
+    ],
+    "mode": "creator_upgrade",
+    "source_creator": {
+      "name": "Matthew Berman",
+      "handle": "@matthew_berman",
+      "video_id": "X0w_iz7OM_o",
+      "original_title": "What Anthropic Hid Inside Claude Desktop",
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "published_utc": "2026-12-29T16:13:51+00:00",
+      "transcript_words": 1268
+    }
   }
 ]

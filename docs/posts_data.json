@@ -1,34 +1,34 @@
 [
   {
     "id": "2026-12-30-slot-1",
-    "title": "The Hidden Cost of Three-Second Checks",
+    "title": "Why Protectors Spy On You",
     "date": "December 30, 2026",
     "date_slug": "2026-12-30",
     "slot_id": 1,
-    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "slot_name": "Creator Upgrade (Matthew Berman) (Slot 1)",
     "badge": "AI RADAR",
-    "cta_keyword": "MINDSET",
-    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798572524/slot_1_daily_reel_opt.mp4",
-    "summary": "You tell yourself checking one message only takes three seconds.",
-    "voiceover_script": "You tell yourself checking one message only takes three seconds. So you pick the easy path and let the algorithm interrupt. Twenty-three minutes of deep focus quietly bleed away into nothing. Psychologists call it attention residue, your brain stays trapped behind. A life with zero friction sounds free until your edge fades. Protect your attention like your life depends on it.",
+    "cta_keyword": "STACK",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798583631/slot_1_daily_reel_opt.mp4",
+    "summary": "Explain the savior trap like I am five.",
+    "voiceover_script": "Explain the savior trap like I am five. When institutions think they prevent disaster, ethical rules simply vanish. No. Simpler. It is noble cause corruption disguised as total security. I am five. Can I say catastrophe? No. Imagine a guard who burns the house down to stop a thief. Why would he do that? Because he convinced himself nothing matters except the mission. So he steals your private files and calls it safety. That is just spying. You are the citizen, the threat is the excuse, and the trap is the protector. What if the protector becomes the danger? That is the trap. Comment STACK for the breakdown.",
     "items": [
       {
         "number": 1,
-        "name": "The Attention Residue Trap",
-        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "name": "The Savior Trap",
+        "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
         "stars": "\u2605 10,000",
         "badge": "AI TOOL",
-        "description": "Switching tasks leaves part of your brain stuck on the screen you just closed, quietly sabotaging deep focus.",
-        "command": "git clone https://jrddiwan27.github.io/daily-ai-reels/.git\ncd the attention residue trap\n./setup.sh",
+        "description": "When an institution convinces itself it is preventing the apocalypse, any violation of your trust becomes morally justified in their eyes. This psychological trap turns self-proclaimed protectors into the very danger they swore to prevent.",
+        "command": "git clone https://www.youtube.com/watch?v=X0w_iz7OM_o.git\ncd the savior trap\n./setup.sh",
         "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
       }
     ],
-    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'MINDSET'.",
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'STACK'.",
     "tags": [
       "#psychology",
-      "#focus",
-      "#mindtraps",
-      "#selfimprovement"
+      "#security",
+      "#explained",
+      "#mindset"
     ]
   },
   {
