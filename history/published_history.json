@@ -7247,5 +7247,35 @@
     ],
     "mode": "github_hn",
     "source_creator": null
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "archetype": "sketch_paradox",
+    "lead_topic": "The Attention Residue Trap",
+    "youtube_title": "The Hidden Cost of Three-Second Checks",
+    "timestamp_utc": "2026-12-29T19:28:48.774958+00:00",
+    "date_ist": "2026-12-30 7:00 PM IST (Scheduled 13:30 UTC)",
+    "buffer_post_id": "6b3409ef816c717eb744edd4",
+    "channel_results": {
+      "instagram": "6b3409ef816c717eb744edd4",
+      "youtube": null,
+      "twitter": "6b3409f0816c717eb744ee80",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798572524/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "name": "The Attention Residue Trap",
+        "title": "Why checking one message for three seconds steals twenty-three minutes",
+        "description": "Switching tasks leaves part of your brain stuck on the screen you just closed, quietly sabotaging deep focus.",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "archetype": "sketch_paradox",
+        "concept_slug": "the-attention-residue-trap",
+        "source": "Curated Mind-Trap Backlog"
+      }
+    ],
+    "mode": "github_hn",
+    "source_creator": null
   }
 ]
