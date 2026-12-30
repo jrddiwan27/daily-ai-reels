@@ -7315,5 +7315,36 @@
       "published_utc": "2026-12-29T16:13:51+00:00",
       "transcript_words": 1268
     }
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "archetype": "sketch_paradox",
+    "lead_topic": "The Endless Scroll",
+    "youtube_title": "Why Endless Scrolling Destroys Your Deep Focus",
+    "timestamp_utc": "2026-12-30T18:56:26.381824+00:00",
+    "date_ist": "2026-12-31 7:00 PM IST (Scheduled 13:30 UTC)",
+    "buffer_post_id": "6b3553d9efeef029ca34ab46",
+    "channel_results": {
+      "instagram": "6b3553d9efeef029ca34ab46",
+      "youtube": null,
+      "twitter": "6b3553dabb0f54f22d745289",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798656982/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "name": "The Endless Scroll",
+        "title": "Trapped in Infinitely",
+        "description": "Modern screens have created a culture of endless choices, making it difficult for us to commit to one thing and stick with it. This constant exposure to options can lead to a never-ending cycle of browsing, leaving us feeling unfulfilled and restless.",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "concept_slug": "the-endless-scroll",
+        "story_seed": "A person spends hours scrolling through their phone, unable to decide on a single thing to focus on, and wonders if this behavior is affecting their ability to make meaningful decisions in life.",
+        "source": "LLM Mind-Trap Curator",
+        "archetype": "sketch_paradox"
+      }
+    ],
+    "mode": "github_hn",
+    "source_creator": null
   }
 ]
