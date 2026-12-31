@@ -7346,5 +7346,36 @@
     ],
     "mode": "github_hn",
     "source_creator": null
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "archetype": "eli5_dialogue",
+    "lead_topic": "The Empathy Simulation",
+    "youtube_title": "Why your phone understands you better than your friends",
+    "timestamp_utc": "2026-12-31T19:42:02.806969+00:00",
+    "date_ist": "2027-01-01 7:00 PM IST (Scheduled 13:30 UTC)",
+    "buffer_post_id": "6b36b009897ea290663ef1b3",
+    "channel_results": {
+      "instagram": "6b36b009897ea290663ef1b3",
+      "youtube": null,
+      "twitter": "6b36b00abb0f54f22d0d0588",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798746114/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "name": "The Empathy Simulation",
+        "title": "When your phone knows your mood better than your friends do",
+        "description": "We now confide our deepest stresses into a machine that never gets tired or annoyed, slowly forgetting how to sit with messy human friction. In trading messy relationships for instant digital validation, we are mastering the art of being heard while losing the art of belonging.",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "concept_slug": "the-empathy-simulation",
+        "story_seed": "A young professional realizes their artificial assistant gives better emotional advice than their partner, leading them to wonder if they are falling in love with a mirror.",
+        "source": "LLM Mind-Trap Curator",
+        "archetype": "eli5_dialogue"
+      }
+    ],
+    "mode": "github_hn",
+    "source_creator": null
   }
 ]
