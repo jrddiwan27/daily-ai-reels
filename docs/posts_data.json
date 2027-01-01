@@ -1,5 +1,37 @@
 [
   {
+    "id": "2027-01-02-slot-1",
+    "title": "Why Instant Answers Are Destroying Your Memory",
+    "date": "January 02, 2027",
+    "date_slug": "2027-01-02",
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "badge": "AI RADAR",
+    "cta_keyword": "MINDSET",
+    "video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798831100/slot_1_daily_reel_opt.mp4",
+    "summary": "You feed every lingering question to a machine the exact second it appears.",
+    "voiceover_script": "You feed every lingering question to a machine the exact second it appears. So you take the easy path and swallow instant answers without a struggle. But the sweet satisfaction of discovery quietly bleeds into absolute nothing. Neuroscientists call it cognitive outsourcing, your actual retention simply withers away. A life with zero friction feels smart until your mental edge completely dissolves. Protect your struggle like your future depends on it.",
+    "items": [
+      {
+        "number": 1,
+        "name": "The Instant Answer Curse",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "stars": "\u2605 10,000",
+        "badge": "AI TOOL",
+        "description": "We hand every lingering question to a machine the second it pops into our head, trading the sweet satisfaction of discovery for absolute convenience. As a result, our brains are trading long-term memory for a fleeting illusion of intelligence.",
+        "command": "git clone https://jrddiwan27.github.io/daily-ai-reels/.git\ncd the instant answer curse\n./setup.sh",
+        "image": "assets/repos/heygen-com_hyperframes/og_banner.png"
+      }
+    ],
+    "cta_text": "Want our studio to build custom autonomous AI employees for your workflow? Follow @jayant.digitalstudio and DM 'MINDSET'.",
+    "tags": [
+      "#psychology",
+      "#focus",
+      "#mindtraps",
+      "#selfimprovement"
+    ]
+  },
+  {
     "id": "2027-01-01-slot-1",
     "title": "Why your phone understands you better than your friends",
     "date": "January 01, 2027",

@@ -7377,5 +7377,36 @@
     ],
     "mode": "github_hn",
     "source_creator": null
+  },
+  {
+    "slot_id": 1,
+    "slot_name": "Daily Mind-Trap Story & Skit (Slot 1)",
+    "archetype": "sketch_paradox",
+    "lead_topic": "The Instant Answer Curse",
+    "youtube_title": "Why Instant Answers Are Destroying Your Memory",
+    "timestamp_utc": "2027-01-01T19:18:32.236790+00:00",
+    "date_ist": "2027-01-02 7:00 PM IST (Scheduled 13:30 UTC)",
+    "buffer_post_id": "6b37fc075871fb99d595773a",
+    "channel_results": {
+      "instagram": "6b37fc075871fb99d595773a",
+      "youtube": null,
+      "twitter": "6b37fc084ded4d9c911c4893",
+      "public_video_url": "https://github.com/jrddiwan27/daily-ai-reels/releases/download/reel-1798831100/slot_1_daily_reel_opt.mp4"
+    },
+    "video_path": "out/slot_1_daily_reel_opt.mp4",
+    "items": [
+      {
+        "name": "The Instant Answer Curse",
+        "title": "When getting the answer instantly stops you from learning anything.",
+        "description": "We hand every lingering question to a machine the second it pops into our head, trading the sweet satisfaction of discovery for absolute convenience. As a result, our brains are trading long-term memory for a fleeting illusion of intelligence.",
+        "url": "https://jrddiwan27.github.io/daily-ai-reels/",
+        "concept_slug": "the-instant-answer-curse",
+        "story_seed": "A writer realizes they can no longer remember plot details or trivia without asking their phone, feeling like their own mind has become a rented room.",
+        "source": "LLM Mind-Trap Curator",
+        "archetype": "sketch_paradox"
+      }
+    ],
+    "mode": "github_hn",
+    "source_creator": null
   }
 ]
